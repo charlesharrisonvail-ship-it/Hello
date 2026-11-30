@@ -44,3 +44,11 @@ LinkedIn and Instagram copy) was drafted and NOT posted.
 Earlier versions were built in the session scratchpad; nothing published. The house,
 rooms and square footage are samples and the page says so. Next step to a 10 is a real
 project's floor plans and photos. Publishing it on harrisondev.org only on his say.
+
+2026-11-30: Charles rejected the long stair ("looks like shit") and asked for wildflowers below the
+wall. Now: four solid 7" Siloam steps with coursed cheek walls racking back, a landing stone, flush
+steppers, and a native wildflower meadow on the slope. Photoreal stills are rendered free in
+Blender/Cycles (tools/residence-explorer/blender-render.py; golden hour reads best). A 30-second 4:5
+promo MP4 was built and sent (not posted); the same edit lives in his Stewdio file
+"Harrison Development - Residence Explorer promo". PRO Landscape: set aside by Charles ("you are
+doing better than them"). Mobbin needs a paid plan, so it is not used. Live on harrisondev.org.
