@@ -18,6 +18,7 @@ Recruit conversations booked per week.
 One line each: the lesson, then the evidence. Three weeks holding = move it into the agent file.
 
 - Free national recruit data: RealTrends Verified profiles give sides and volume; MLS only covers the Vail board, Apollo search is not on the free plan, Homes.com/Zillow block automated reading (2026-11-23).
+- Park City agents publish no email; first touch is a LinkedIn DM or the office line. Sotheby's roster pages block automated checks, so Charles confirms the roster in his browser (2026-11-30).
 
 ## This week's experiment
 
