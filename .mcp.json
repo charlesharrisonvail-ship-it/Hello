@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mobbin": {
+      "type": "http",
+      "url": "https://api.mobbin.com/mcp"
+    },
+    "stewdio": {
+      "type": "http",
+      "url": "https://mcp.stewdio.ai/mcp"
+    }
+  }
+}
