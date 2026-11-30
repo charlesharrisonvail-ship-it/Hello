@@ -4,7 +4,7 @@ This is a draft for Charles to approve before posting. The video is `tools/vail-
 
 ## Short (under 400 characters)
 
-> Ski village to village at Beaver Creek. ❄️ Ride Strawberry Park out of Beaver Creek Village, ski down to Bachelor Gulch, ride back up, and glide into Arrowhead. That's 3 villages, 1 mountain, about 6.6 miles of ski-in, ski-out. If one of these villages is calling your name, I'd be honored to help.
+> Ski village to village at Beaver Creek. ❄️ Ride Strawberry Park out of Beaver Creek Village, ski down to Bachelor Gulch, ride back up, and glide into Arrowhead. That's 3 villages, 1 mountain, about 6.6 miles of ski-in, ski-out. If one is calling your name, I'd be honored to help.
 >
 > Charles Harrison, Epique Area/Growth Leader
 > #BeaverCreek #BachelorGulch #Arrowhead #SkiInSkiOut #EpiVail
