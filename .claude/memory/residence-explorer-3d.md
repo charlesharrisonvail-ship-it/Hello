@@ -52,3 +52,5 @@ Blender/Cycles (tools/residence-explorer/blender-render.py; golden hour reads be
 promo MP4 was built and sent (not posted); the same edit lives in his Stewdio file
 "Harrison Development - Residence Explorer promo". PRO Landscape: set aside by Charles ("you are
 doing better than them"). Mobbin needs a paid plan, so it is not used. Live on harrisondev.org.
+
+2026-12-01: At Charles's request ("put the new video on the website too") the Residence Explorer card on harrisondev.org now plays the approved 40-second 4:5 HD-frame video (assets/explorer/residence-explorer-promo-4x5.mp4/.webm, poster from the 3/4 cover) in place of the 16:9 walk-through. Commit 3eff57c, deployed and verified live.
