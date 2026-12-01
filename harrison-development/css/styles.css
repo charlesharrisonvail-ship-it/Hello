@@ -652,6 +652,8 @@ h3{letter-spacing:-.015em}
 @media (hover:none){.motion-toggle:hover{border-color:var(--line-light);color:var(--paper)}}
 /* Residence Explorer: walk-through video in the concepts section, live 3D model in an in-page overlay */
 .rx-video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0E1114}
+.rx-promo{max-width:500px;margin:0 auto;border-radius:12px;overflow:hidden;background:#000;border:1px solid var(--line-light);box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.rx-video-4x5{aspect-ratio:4/5;background:#000}
 .rx-open{margin-top:14px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 20px;border-radius:4px;border:2px solid var(--accent);background:var(--accent);color:#0E1114;font:600 15px/1 var(--sans);cursor:pointer}
 .rx-open:hover{filter:brightness(1.06)}
 .rx-open:focus-visible,.rx-close:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
