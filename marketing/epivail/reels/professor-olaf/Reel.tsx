@@ -11,26 +11,26 @@ const c = {navy: '#0a1628', navyMid: '#0f1f3d', navyLight: '#172847', gold: '#c9
 const FPS = 30;
 const s = (t: number) => Math.round(t * FPS);
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
-const VO_END = 34.7;
-const END = 34.65;
+const VO_END = 33.1;
+const END = 34.1;
 const TOTAL = END + 5;
 const shadow = '0 4px 24px rgba(0,0,0,0.75), 0 2px 4px rgba(0,0,0,0.6)';
 
 // ── visuals ──
 type Shot = {a: number; b: number; src: string; kind: 'video' | 'photo' | 'grid'; from?: number; focus?: [number, number]; zoom?: [number, number]};
 const SHOTS: Shot[] = [
-  {a: 0, b: 4.35, src: 'talk1', kind: 'video', from: 0},
-  {a: 4.35, b: 6.45, src: 'oglasses', kind: 'photo', focus: [0.5, 0.4], zoom: [1.0, 1.08]},
-  {a: 6.45, b: 9.95, src: 'gluehwein', kind: 'video', from: 0},
-  {a: 9.95, b: 11.75, src: 'bootmug', kind: 'video', from: 1.5},
-  {a: 11.75, b: 13.95, src: 'oyard', kind: 'video', from: 0.5},
-  {a: 13.95, b: 17.45, src: 'kinderpunsch', kind: 'photo', focus: [0.735, 0.745], zoom: [1.0, 2.6]},
-  {a: 17.45, b: 19.1, src: 'olake', kind: 'photo', focus: [0.5, 0.4], zoom: [1.0, 1.08]},
-  {a: 19.1, b: 22.35, src: 'otug', kind: 'video', from: 1.0},
-  {a: 22.35, b: 25.75, src: 'mug_tree', kind: 'video', from: 0},
-  {a: 25.75, b: 27.5, src: 'mug_sh', kind: 'video', from: 0.5},
-  {a: 27.5, b: 29.65, src: 'grid', kind: 'grid'},
-  {a: 29.65, b: END, src: 'talk2', kind: 'video', from: 0},
+  {a: 0, b: 4.4, src: 'talk1', kind: 'video', from: 0},
+  {a: 4.4, b: 6.7, src: 'oglasses', kind: 'photo', focus: [0.5, 0.4], zoom: [1.0, 1.08]},
+  {a: 6.7, b: 10.25, src: 'gluehwein', kind: 'video', from: 0},
+  {a: 10.25, b: 11.9, src: 'bootmug', kind: 'video', from: 1.5},
+  {a: 11.9, b: 14.0, src: 'oyard', kind: 'video', from: 0.5},
+  {a: 14.0, b: 17.7, src: 'kinderpunsch', kind: 'photo', focus: [0.735, 0.745], zoom: [1.0, 2.6]},
+  {a: 17.7, b: 19.1, src: 'olake', kind: 'photo', focus: [0.5, 0.4], zoom: [1.0, 1.08]},
+  {a: 19.1, b: 21.7, src: 'otug', kind: 'video', from: 1.0},
+  {a: 21.7, b: 25.1, src: 'mug_tree', kind: 'video', from: 0},
+  {a: 25.1, b: 27.0, src: 'mug_sh', kind: 'video', from: 0.5},
+  {a: 27.0, b: 29.1, src: 'grid', kind: 'grid'},
+  {a: 29.1, b: END, src: 'talk2', kind: 'video', from: 0},
 ];
 const XF = 8;
 
@@ -62,7 +62,7 @@ const Grid: React.FC = () => {
   const frame = useCurrentFrame();
   return (
     <AbsoluteFill style={{background: `radial-gradient(100% 70% at 50% 40%, #1d2f52, ${c.navyMid} 55%, ${c.navy})`}}>
-      <div style={{position: 'absolute', top: 250, width: '100%', textAlign: 'center', fontFamily: stamp, fontSize: 64, letterSpacing: '0.18em', color: c.goldBright}}>EXHIBIT A: ZE COLLECTION</div>
+      <div style={{position: 'absolute', top: 250, width: '100%', textAlign: 'center', fontFamily: stamp, fontSize: 64, letterSpacing: '0.18em', color: c.goldBright}}>EXHIBIT A: THE COLLECTION</div>
       <div style={{position: 'absolute', top: 380, left: 60, right: 60, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 34}}>
         {MUGS.map((m, i) => {
           const p = spring({frame: frame - i * 9, fps: FPS, config: {damping: 16, stiffness: 140}});
@@ -95,19 +95,19 @@ const ShotView: React.FC<{sh: Shot; i: number}> = ({sh, i}) => {
 // ── captions: what Olaf says, phrase by phrase ──
 const LINES: [number, number, string][] = [
   [0.0, 1.0, 'Guten Tag!'],
-  [1.0, 4.35, 'I am Olaf, your official Weihnachtsmarkt expert.'],
-  [4.35, 6.45, 'Lesson number vun: Glühwein.'],
-  [6.45, 9.95, 'Hot red vine, viz cinnamon, cloves und orange.'],
-  [9.95, 11.75, 'Zis is for ze grown-ups, ja?'],
-  [11.75, 13.95, 'Lesson number two: Kinderpunsch.'],
-  [13.95, 17.45, 'Hot fruit punch, same spices, zero alcohol.'],
-  [17.45, 19.1, 'Zis is for ze kinder…'],
-  [19.1, 22.35, '…und for ze designated drivers. Like me.'],
-  [22.35, 25.75, 'Und ze mug? You pay a little Pfand. A deposit.'],
-  [25.75, 27.5, 'Bring it back, you get your money.'],
-  [27.5, 29.65, 'Or you keep it… like Charles.'],
-  [29.65, 32.65, 'He has… how you say… a problem.'],
-  [32.65, VO_END + 0.4, 'Prost!'],
+  [1.0, 4.4, 'I am Olaf, your official Weihnachtsmarkt expert.'],
+  [4.4, 6.7, 'Lesson number one: Glühwein.'],
+  [6.7, 10.25, 'Hot red wine, with cinnamon, cloves and orange.'],
+  [10.25, 11.9, 'This is for the grown-ups, ja?'],
+  [11.9, 14.0, 'Lesson number two: Kinderpunsch.'],
+  [14.0, 17.7, 'Hot fruit punch, same spices, zero alcohol.'],
+  [17.7, 19.1, 'This is for the Kinder…'],
+  [19.1, 21.7, '…und for the designated drivers. Like me.'],
+  [21.7, 25.1, 'Und the mug? You pay a little Pfand. A deposit.'],
+  [25.1, 27.0, 'Bring it back, you get your money.'],
+  [27.0, 29.1, 'Or you keep it… like Charles.'],
+  [29.1, 32.05, 'He has… how you say… a problem.'],
+  [32.05, VO_END + 0.4, 'Prost!'],
 ];
 const Captions: React.FC = () => {
   const frame = useCurrentFrame();
@@ -156,7 +156,7 @@ const Reel: React.FC = () => {
     <AbsoluteFill style={{background: c.navy}}>
       <Audio src={staticFile('music.mp3')} volume={vol} />
       <Audio src={staticFile('vo.wav')} />
-      {[[4.35, 'typewriter-hit-hard', 0.5], [11.75, 'typewriter-hit-hard', 0.5], [19.1, 'vinyl-scratch-small', 0.45], [29.65, 'typewriter-hit-hard', 0.6], [32.65, 'clap-single', 0.6]].map(([t, f, v], i) => (
+      {[[4.4, 'typewriter-hit-hard', 0.5], [11.9, 'typewriter-hit-hard', 0.5], [19.1, 'vinyl-scratch-small', 0.45], [31.2, 'typewriter-hit-hard', 0.6], [32.14, 'clap-single', 0.6]].map(([t, f, v], i) => (
         <Sequence key={i} from={s(t as number)} durationInFrames={60}><Audio src={staticFile(`sfx/${f}.mp3`)} volume={v as number} /></Sequence>
       ))}
       {SHOTS.map((sh, i) => {
@@ -165,13 +165,13 @@ const Reel: React.FC = () => {
       })}
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(10,22,40,0.55) 0%, rgba(10,22,40,0) 25%, rgba(10,22,40,0) 62%, rgba(10,22,40,0.55) 100%)', opacity: frame < s(END) ? 1 : 0}} />
 
-      <Title a={0} b={4.35} kicker="WEIHNACHTSMARKT 101" title="PROFESSOR OLAF" top={1060} />
-      <Title a={4.35} b={6.45} kicker="LESSON 1" title="GLÜHWEIN" />
-      <Stamp a={9.95} b={11.75} text="GROWN-UPS ONLY" />
-      <Title a={11.75} b={13.95} kicker="LESSON 2" title="KINDERPUNSCH" />
-      <Stamp a={19.1} b={22.35} text="DESIGNATED DRIVER" rot={-8} />
-      <Title a={22.35} b={25.75} kicker="BONUS LESSON" title="ZE PFAND" />
-      <Stamp a={30.9} b={32.65} text="A PROBLEM." rot={-12} top={1080} />
+      <Title a={0} b={4.4} kicker="WEIHNACHTSMARKT 101" title="PROFESSOR OLAF" top={1060} />
+      <Title a={4.4} b={6.7} kicker="LESSON 1" title="GLÜHWEIN" />
+      <Stamp a={10.25} b={11.9} text="GROWN-UPS ONLY" />
+      <Title a={11.9} b={14.0} kicker="LESSON 2" title="KINDERPUNSCH" />
+      <Stamp a={19.1} b={21.7} text="DESIGNATED DRIVER" rot={-8} />
+      <Title a={21.7} b={25.1} kicker="BONUS LESSON" title="DAS PFAND" />
+      <Stamp a={31.2} b={32.05} text="A PROBLEM." rot={-12} top={1080} />
       
       {frame < s(END) && <Captions />}
 
