@@ -40,6 +40,7 @@ and the site is plain HTML.
 - `tools/cli-anything/` — setup notes for CLI-Anything's CLI-Hub (`pip install cli-anything-hub`; ready-made CLIs for GIMP, Blender, ComfyUI, LibreOffice and more) and its Claude Code plugin; skip hub CLIs that wrap paid services; source is not vendored
 - `tools/claude-web-kit/` — free setup notes for anime.js, Bklit UI and Kokonut UI (all MIT; from Ben Kimball's "5 websites for Claude" reel); Manus is paid and closed, so skipped; source is not vendored
 - `tools/browser-harness/` — free Windows setup notes for Browser Harness (browser-use/browser-harness, MIT; lets Claude Code drive Charles's own logged-in Chrome); telemetry and recordings off; paid Browser Use Cloud skipped; source is not vendored
+- `tools/free-saas-swaps/` — notes for the nine free repos in Anthony Britton's reel (Open Higgsfield, VoiceStudio, OpenSEO, AppFlowy, OpenWhispr, OpenProject, Cal.diy, Chatwoot, Cap): install the four Windows desktop apps; the three servers wait for Charles; OpenSEO skipped (paid DataForSEO key); source is not vendored
 - `tools/lucide/` — setup notes for Lucide (lucide-icons/lucide, ISC, free; 2,098 line icons for websites — inline SVG for the plain-HTML sites, `lucide-react` for React); no brand logos; its MCP server is waitlist-only; source is not vendored
 - `is-this-for-you-script.md` — script for the Lead to Keys screening video
 
@@ -48,6 +49,11 @@ and the site is plain HTML.
 - Agents and skills use YAML frontmatter (`name`, `description`) followed by Markdown instructions.
 - Work on a feature branch and merge through a pull request.
 - Never overwrite `.claude/settings.json`; it holds the Superpowers, Ponytail, and ECC plugins and the Continuity hooks, so merge into it.
+
+## Images and video: Open Higgsfield first
+
+- For any image or video, **Open Higgsfield (Open Generative AI, ⚡ Local) is the first route** because it is free: write a paste-ready prompt for it using the Cinema Studio cheat sheet in `tools/open-generative-ai/README.md`.
+- The paid Higgsfield MCP comes last, only for what the free app cannot do or when Charles says the free result will not do: quote the credits first and spend nothing without his "go". Details: `.claude/memory/open-higgsfield-first.md`.
 
 ## EpiVail conventions
 
