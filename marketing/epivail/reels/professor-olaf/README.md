@@ -21,3 +21,9 @@ normal English spelling, Charles's choice; generated once after his HeyGen credi
 Captions, shots and stamps re-timed to its word timings; the talk2 clip's "Prost!" lands on the
 new audio within a few hundredths of a second. Declined: cloning a celebrity's voice (no consent;
 right-of-publicity risk in business marketing).
+
+2026-12-02: Charles turned down Albrecht ("sounds British") and a designed voice, then saved his
+own HeyGen voice "Olaf v2 - German" (id 944a118e6682414c94c12d7e30000af3) in another thread.
+The voiceover is now that voice (32.8 s). Shots, captions, titles, stamps and sound effects are
+re-timed to its word timings; talk2 starts 3.04 s before "Prost!" so the lip-sync lands on it.
+Intro still + fade, mastered to -14 LUFS, 39.9 s.
