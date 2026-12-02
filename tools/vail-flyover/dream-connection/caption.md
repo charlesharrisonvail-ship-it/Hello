@@ -1,6 +1,6 @@
 # Social caption — Breckenridge to Arrowhead "dream connection" reel (EpiVail draft)
 
-This is a draft for Charles to approve before posting. The video is `tools/vail-flyover/output/breckenridge-to-arrowhead-dream.mp4` (0:45, 1080×1920). The Lofty thumbnail is `breckenridge-to-arrowhead-thumbnail.jpg`.
+This is a draft for Charles to approve before posting. The video is `tools/vail-flyover/output/breckenridge-to-arrowhead-dream.mp4` (1:20, 1080×1920). The Lofty thumbnail is `breckenridge-to-arrowhead-thumbnail.jpg`.
 
 It was inspired by a follower's comment. The caption says "a friend" and does not name him, because he hasn't given permission to be named.
 
