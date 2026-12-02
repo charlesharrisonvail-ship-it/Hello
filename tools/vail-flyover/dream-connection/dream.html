@@ -27,16 +27,26 @@
   .brand div{display:inline-block;background:rgba(10,30,60,.6);color:#fff;font:700 38px Inter;padding:14px 30px;border-radius:40px;
     text-shadow:0 2px 6px rgba(0,0,0,.6);border:2px solid rgba(255,255,255,.35)}
   #shade{position:absolute;left:0;right:0;top:820px;height:700px;background:radial-gradient(ellipse at center,rgba(0,0,0,.36) 0%,rgba(0,0,0,0) 65%);opacity:0}
+  .pb{position:absolute;transform:translate(-50%,-100%);text-align:center;opacity:0;display:flex;flex-direction:column;align-items:center}
+  .pb .pill{font:900 44px Inter;color:#fff;padding:12px 26px;border-radius:40px;border:4px solid #fff;box-shadow:0 4px 18px rgba(0,0,0,.55);white-space:nowrap}
+  .pb .st{width:5px;height:90px;background:#fff;box-shadow:0 0 6px rgba(0,0,0,.7)}
+  .pb .dot{width:30px;height:30px;border-radius:50%;border:5px solid #fff;box-shadow:0 0 10px rgba(0,0,0,.7);margin-bottom:-15px}
+  #prog{position:absolute;left:50px;right:50px;bottom:255px;height:70px;opacity:0}
+  #prog .track{position:absolute;left:230px;right:180px;top:40px;height:12px;border-radius:6px;background:rgba(255,255,255,.55);box-shadow:0 0 6px rgba(0,0,0,.5)}
+  #pfill{height:100%;width:0;border-radius:6px;background:#e8352b}
+  #pdot{position:absolute;top:-11px;width:24px;height:24px;margin-left:-17px;border-radius:50%;background:#fff;border:5px solid #e8352b}
+  #prog .pl,#prog .pr{position:absolute;top:26px;font:800 30px Inter;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.9)}#prog .pl{left:0}#prog .pr{right:0}
+  #pmile{position:absolute;top:-52px;transform:translateX(-50%);font:800 30px Inter;color:#fff;white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.9)}
 </style></head>
 <body>
 <div id="shade"></div>
 <div class="pin">📍 Summit County to the Vail Valley, Colorado</div><div id="steps"></div><div class="brand" id="brand"><div>Charles Harrison - Epique Realty Vail</div></div>
-<div class="legend" id="legend"><div><i style="background:#e8352b"></i>Ski route</div><div><i style="background:#ffb21a"></i>Chairlift</div><div><i style="background:#3fd0ff"></i>Dream gondola</div></div><div id="runs"></div><div id="labels"></div><div id="titles"></div>
+<div class="legend" id="legend"><div><i style="background:#e8352b"></i>Ski route</div><div><i style="background:#ffb21a"></i>Chairlift</div><div><i style="background:#3fd0ff"></i>Dream gondola</div></div><div id="runs"></div><div id="labels"></div><div id="titles"></div><div id="pins"></div><div id="prog"><div class="pl">Breckenridge</div><div class="track"><div id="pfill"></div><div id="pdot"></div><div id="pmile"></div></div><div class="pr">Arrowhead</div></div>
 <script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
 <script type="module">
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
-const TOTAL=1350, BASE=1350;
+const TOTAL=2400, BASE=2400;
 const f32=async f=>new Float32Array(await (await fetch(f)).arrayBuffer());
 const tex=async f=>{const t=await new THREE.TextureLoader().loadAsync(f);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;return t;};
 const scene=new THREE.Scene();
@@ -131,6 +141,17 @@ function tube(pts,lift,r,color,opacity){
 }
 const tubes=[];
 ROUTE.forEach((sg,i)=>{if(sg.kind!=='ski')return;tubes.push({core:tube(sg.pts,12,9,0xe8352b,1),glow:tube(sg.pts,12,18,0xffffff,0.35),w:REVEAL[i]});});
+const OVM=[];ROUTE.forEach(sg=>{const c=sg.kind==='ski'?0xe8352b:sg.dream?0x3fd0ff:0xffb21a;
+  const curve=new THREE.CatmullRomCurve3(sg.pts.map(([e,n])=>v3(e,n,elev(e,n)+90)));
+  const m=new THREE.Mesh(new THREE.TubeGeometry(curve,Math.max(40,sg.pts.length*3),75,8,false),new THREE.MeshBasicMaterial({color:c,transparent:true,opacity:1}));scene.add(m);OVM.push(m);});
+const CUM=[0];ROUTE.forEach(sg=>{let L=0;for(let k=1;k<sg.pts.length;k++)L+=Math.hypot(sg.pts[k][0]-sg.pts[k-1][0],sg.pts[k][1]-sg.pts[k-1][1]);CUM.push(CUM[CUM.length-1]+L);});
+function segAt(pts,u){let L=[0];for(let k=1;k<pts.length;k++)L.push(L[k-1]+Math.hypot(pts[k][0]-pts[k-1][0],pts[k][1]-pts[k-1][1]));
+  const t=u*L[L.length-1];let k=1;while(k<L.length-1&&L[k]<t)k++;const q=(t-L[k-1])/Math.max(1e-6,L[k]-L[k-1]);const a=pts[k-1],b=pts[k];return [a[0]+(b[0]-a[0])*q,a[1]+(b[1]-a[1])*q,t];}
+function headAt(f){for(let i=0;i<REVEAL.length;i++){const [a,b]=REVEAL[i];
+  if(f<=b||i===REVEAL.length-1){if(f<a&&i>0){const P=ROUTE[i-1].pts;return [P[P.length-1][0],P[P.length-1][1],CUM[i]];}
+    let u=Math.min(1,Math.max(0,(f-a)/(b-a)));u=u*u*(3-2*u);const r=segAt(ROUTE[i].pts,u);return [r[0],r[1],CUM[i]+r[2]];}}}
+const HM=new THREE.Group();{const w=new THREE.Mesh(new THREE.SphereGeometry(1,20,14),new THREE.MeshBasicMaterial({color:0xffffff}));
+  const r=new THREE.Mesh(new THREE.SphereGeometry(1.6,20,14),new THREE.MeshBasicMaterial({color:0xe8352b,transparent:true,opacity:0.55,depthWrite:false}));HM.add(w);HM.add(r);scene.add(HM);}
 function reveal(f){tubes.forEach(({core,glow,w:[a,b]})=>{let u=Math.min(1,Math.max(0,(f-a)/(b-a)));u=u*u*(3-2*u);
   for(const t of [core,glow]){t.m.visible=u>0;t.m.geometry.setDrawRange(0,Math.floor(u*t.segs)*10*6);}});}
 // real chairlifts on the lift legs: towers set to the terrain, sagging haul rope, gold chairs moving
@@ -183,13 +204,13 @@ function cr(arr,f){let i=0;while(i<KF.length-2&&f>KF[i+1])i++;
   const p0=arr[Math.max(0,i-1)],p1=arr[i],p2=arr[i+1],p3=arr[Math.min(arr.length-1,i+2)],c=new THREE.Vector3(),t=u,t2=t*t,t3=t2*t;
   for(const a of ['x','y','z']) c[a]=0.5*((2*p1[a])+(-p0[a]+p2[a])*t+(2*p0[a]-5*p1[a]+4*p2[a]-p3[a])*t2+(-p0[a]+3*p1[a]-3*p2[a]+p3[a])*t3);return c;}
 // place labels: [name, [e,n], height above ground, windows, big]
-const LB=[["Breckenridge", [49781, -9115], 120, [[150, 260]], 1], ["Copper Mountain", [40499, -7431], 150, [[330, 560]], 1], ["Top of Imperial · 12,848 ft", [45147, -10468], 2, [[280, 370]], 2], ["Tenmile Range", [43000, -10250], 400, [[372, 425]], 1], ["Vail Pass", [35268, -3917], 200, [[540, 640]], 1], ["Blue Sky Basin", [27539, 903], 200, [[620, 740]], 1], ["Vail", [22018, 8343], 150, [[790, 900]], 1], ["Eagle's Nest", [20877, 6022], 120, [[830, 880]], 1], ["Minturn", [17000, 2546], 150, [[870, 950]], 1], ["Beaver Creek", [9786, 4718], 150, [[940, 1060]], 1], ["Bachelor Gulch", [7552, 6734], 120, [[1060, 1150]], 1], ["Arrowhead", [5771, 7859], 120, [[1140, 1215]], 1]];
+const LB=[["Top of Imperial · 12,848 ft", [45147, -10468], 2, [[520, 600]], 2], ["Tenmile Range", [43000, -10250], 400, [[605, 700]], 1], ["Copper Mountain", [40499, -7431], 150, [[700, 840]], 1], ["Vail Pass", [35268, -3917], 200, [[880, 1000]], 1], ["Blue Sky Basin", [27539, 903], 200, [[1080, 1250]], 1], ["Vail", [22018, 8343], 150, [[1270, 1340]], 1], ["Eagle's Nest", [20877, 6022], 120, [[1345, 1400]], 1], ["Minturn", [17000, 2546], 150, [[1430, 1520]], 1], ["Beaver Creek", [9786, 4718], 150, [[1580, 1720]], 1], ["Bachelor Gulch", [7552, 6734], 120, [[1790, 1880]], 1]];
 const lbox=document.getElementById('labels');
 const lels=LB.map(([t,,,,big])=>{const d=document.createElement('div');d.className='lbl'+(big===1?' big':'');d.textContent=t;if(big>1){d.className='lbl stem';d.innerHTML=t+`<div class=st style=height:${big===3?170:70}px></div><div class=dot></div>`;}lbox.appendChild(d);return d;});
-const ST=[[175, 425, "<b>①</b> Breckenridge: BreckConnect Gondola up to Imperial, then a dream gondola over the Tenmile Range to Copper"], [445, 705, "<b>②</b> Ski Copper, then a dream gondola over Vail Pass to Blue Sky Basin"], [715, 985, "<b>③</b> Across Vail to Eagle's Nest, down the Minturn Mile, then a dream gondola to Beaver Creek"], [995, 1205, "<b>④</b> Real lifts and runs today: Strawberry Park and Bachelor Gulch to Arrowhead"]];
+const ST=[[300, 730, "<b>①</b> START in Breckenridge: BreckConnect Gondola up to Imperial, then a dream gondola over the Tenmile Range to Copper"], [745, 1150, "<b>②</b> Ski Copper, then a dream gondola over Vail Pass to Blue Sky Basin"], [1165, 1650, "<b>③</b> Across Vail to Eagle's Nest, down the Minturn Mile, then a dream gondola to Beaver Creek"], [1665, 1990, "<b>④</b> Real lifts today: Strawberry Park and Bachelor Gulch to the FINISH in Arrowhead"]];
 const sbox=document.getElementById('steps');
 const sels=ST.map(([a,b,h])=>{const d=document.createElement('div');d.className='step';d.innerHTML=h;sbox.appendChild(d);return d;});
-const T=[[14,140,'Breckenridge to Arrowhead','The dream connection'],[1215,1350,'Breckenridge to Arrowhead.','One dream ski day, about 40 miles',true]];
+const T=[[14,250,'Breckenridge to Arrowhead','The dream connection'],[2150,2400,'Breckenridge to Arrowhead.','One dream ski day, about 40 miles',true]];
 const SYM={easy:['●','#3fbf5a'],novice:['●','#3fbf5a'],intermediate:['■','#2f8cff'],advanced:['◆','#111'],expert:['◆◆','#111'],freeride:['◆◆','#111']};
 const RUNS=[];{const seen=new Set();for(const [n,d,e,nn] of await (await fetch('runs_dream.json')).json()){
   const nm=n.replace(/ - (Upper|Lower|Middle|East|West)$/,'');if(seen.has(nm))continue;seen.add(nm);
@@ -197,7 +218,7 @@ const RUNS=[];{const seen=new Set();for(const [n,d,e,nn] of await (await fetch('
   el.innerHTML=(sy?`<span style="color:${co};${co==='#111'?'text-shadow:0 0 3px #fff,0 0 6px #fff':''}">${sy}</span>`:'')+nm;
   document.getElementById('runs').appendChild(el);RUNS.push({el,p:[e,nn],o:0,w:(nm.length*17+50)});}}
 function runLabels(f,tgt){
-  const on=(f>200&&f<420)||(f>1030&&f<1200),placed=[];
+  const on=(f>330&&f<560)||(f>1690&&f<1975),placed=[];
   const cand=RUNS.map(r=>{const z=elev(...r.p);const v=v3(r.p[0],r.p[1],z+40).project(cam);
     const d=Math.hypot(r.p[0]-tgt.x,r.p[1]+tgt.z);
     let vis=v.z<1&&Math.abs(v.x)<0.85&&v.y>-0.55&&v.y<0.6&&d<1300;
@@ -211,20 +232,30 @@ function runLabels(f,tgt){
   for(const r of RUNS){const goal=show.has(r)?1:0;r.o+=(goal-r.o)*0.18;if(r.o<0.02&&!goal){r.el.style.opacity=0;continue;}
     if(show.has(r)){r.el.style.left=r.x+'px';r.el.style.top=r.y+'px';}r.el.style.opacity=r.o.toFixed(2);}
 }
+const PINS=[['START · Breckenridge','#1fa64a',[49781,-9115]],['🏁 FINISH · Arrowhead','#e8352b',[5771,7859]]].map(([t,c,pos])=>{const d=document.createElement('div');d.className='pb';
+  d.innerHTML=`<div class=pill style="background:${c}">${t}</div><div class=st></div><div class=dot style="background:${c}"></div>`;document.getElementById('pins').appendChild(d);return {d,pos};});
 const box=document.getElementById('titles');
-const els=T.map(([a,b,big,small,sig])=>{const d=document.createElement('div');d.className='title';
+const els=T.map(([a,b,big,small,sig])=>{const d=document.createElement('div');d.className='title';d.style.top=a>2000?'150px':'300px';
   d.innerHTML=(big?`<div class="big">${big}</div>`:'')+(small?`<div class="small">${small}</div>`:'')+(sig?`<div class="sig">Charles Harrison - Epique Realty Vail</div>`:'');box.appendChild(d);return d;});
-const shade=document.getElementById('shade');
+const shade=document.getElementById('shade');const pinT=document.querySelector('.pin');
 window.renderFrame=F=>{const f=F*BASE/TOTAL;
   const p=cr(KP,f),t=cr(KT,f); const g=elev(p.x,-p.z)+120; if(p.y<g)p.y=g;
   reveal(f); LIFTS.forEach(l=>l(f));
+  {const ov=f<300?1:f<330?1-(f-300)/30:f>1990?Math.min(1,(f-1990)/40):0;OVM.forEach(m=>{m.visible=ov>0.01;m.material.opacity=ov;});
+   const h=headAt(f),act=f>=312&&f<=1990;HM.visible=act;if(act){const z=elev(h[0],h[1])+20;HM.position.copy(v3(h[0],h[1],z));HM.scale.setScalar(Math.max(18,p.distanceTo(HM.position)*0.011));}
+   const pr=document.getElementById('prog');pr.style.opacity=f<300||f>2000?0:Math.min(1,(f-300)/20,(2000-f)/20);
+   const fr=Math.min(1,h[2]/CUM[CUM.length-1]);document.getElementById('pfill').style.width=(fr*100)+'%';document.getElementById('pdot').style.left=(fr*100)+'%';
+   const pm=document.getElementById('pmile');pm.style.left=(fr*100)+'%';pm.textContent='Mile '+Math.max(0,Math.round(h[2]/1609))+' of 40';}
   cam.position.copy(p); cam.lookAt(t); TREECH.forEach(c=>{const o=Math.min(1,Math.max(0,(3200-Math.hypot(c.e-p.x,c.n+p.z,p.y-elev(c.e,c.n)))/1200));c.m.visible=o>0.01;c.m.material.opacity=o;}); cam.updateMatrixWorld(); renderer.render(scene,cam); runLabels(f,t);
+  pinT.style.opacity=f>2140?Math.max(0,1-(f-2140)/14):1;
   let any=0;
   T.forEach(([a,b],i)=>{let o=0;if(f>=a&&f<=b)o=Math.min(1,(f-a)/14,b>=BASE-1?1:(b-f)/14);
     els[i].style.opacity=o;els[i].style.transform=`translateY(${(1-o)*24}px)`;any=Math.max(any,o);});
-  shade.style.opacity=any; document.getElementById('runs').style.opacity=(1-any).toFixed(2); document.getElementById('brand').style.opacity=f>1205?Math.max(0,1-(f-1205)/14):1;
-  document.getElementById('legend').style.opacity=f<200?0:f>1200?Math.max(0,1-(f-1200)/14):Math.min(1,(f-200)/14);
+  shade.style.opacity=any; document.getElementById('runs').style.opacity=(1-any).toFixed(2); document.getElementById('brand').style.opacity=f>2140?Math.max(0,1-(f-2140)/14):1;
+  document.getElementById('legend').style.opacity=f<20?0:f>2140?Math.max(0,1-(f-2140)/14):Math.min(1,(f-20)/14);
   ST.forEach(([a,b],i)=>{let o=0;if(f>=a&&f<=b)o=Math.min(1,(f-a)/14,(b-f)/14);sels[i].style.opacity=o;});
+  PINS.forEach(({d,pos})=>{const v=v3(pos[0],pos[1],elev(pos[0],pos[1])+30).project(cam);d.style.left=((v.x+1)/2*1080)+'px';d.style.top=((1-v.y)/2*1920)+'px';
+    d.style.opacity=(v.z<1&&Math.abs(v.x)<1.05&&v.y>-1&&v.y<((f>300&&f<2000)?0.5:0.75))?1:0;});
   LB.forEach(([t,c,hh,W],i)=>{let o=0;for(const [a,b] of W) if(f>=a&&f<=b)o=Math.min(1,(f-a)/12,(b-f)/12);
     const v=v3(c[0],c[1],elev(c[0],c[1])+hh).project(cam);
     lels[i].style.left=((v.x+1)/2*1080)+'px'; lels[i].style.top=((1-v.y)/2*1920)+'px'; lels[i].style.opacity=v.z<1?o:0;});

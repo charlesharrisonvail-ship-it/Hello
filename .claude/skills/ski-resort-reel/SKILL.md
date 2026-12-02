@@ -69,6 +69,9 @@ from a smoothed DEM), a 50 m backdrop, camera keys aimed at the **head of the li
 Imagined links are **cyan "Dream gondola"** in the legend and step banners; never present them as real.
 Gotchas: cap the lift-tower solver (long spans hang), load big tree lists with `concat` not `push(...)`
 (stack overflow), and run the wide backdrop texture alone (memory).
+**Clarity rule (Charles, 2026-12-02): long reels must be followable.** ~75–80 s (2,400 frames, music
+`atrim=58:138`), camera ≤ ~60 m/frame in the steps, opening + closing full-route overview with a green
+**START** and checkered red **FINISH** pin, a moving head marker, and a bottom progress bar "Mile X of N".
 
 ## Encode, review, deliver
 
