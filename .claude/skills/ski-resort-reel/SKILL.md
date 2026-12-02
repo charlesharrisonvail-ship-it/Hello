@@ -61,6 +61,15 @@ Scene coordinates: metres east/north of UTM 13N (360123, 4380285).
 - Expect ~15–22 s/frame on SwiftShader. `render.js` screenshot `timeout: 240000`. Three parallel batches of 450
   with `SKIP=1`; background jobs stop at 2 h — just relaunch the same command and it resumes.
 
+## Long multi-resort reels ("dream connection")
+
+`tools/vail-flyover/dream-connection/` (Breckenridge → Arrowhead, ~40 mi) is the template for corridors too big
+for one texture: 72 NAIP tiles of 4096 m at 2 m/px (stylized with margins + one shared forest threshold, hillshade
+from a smoothed DEM), a 50 m backdrop, camera keys aimed at the **head of the line as it draws in** (`follow2`).
+Imagined links are **cyan "Dream gondola"** in the legend and step banners; never present them as real.
+Gotchas: cap the lift-tower solver (long spans hang), load big tree lists with `concat` not `push(...)`
+(stack overflow), and run the wide backdrop texture alone (memory).
+
 ## Encode, review, deliver
 
 - Two-pass x264 3500k, `unsharp=5:5:0.6`, music as above → `tools/vail-flyover/output/<resort>-winter.mp4`.
