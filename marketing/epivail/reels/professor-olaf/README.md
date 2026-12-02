@@ -27,3 +27,9 @@ own HeyGen voice "Olaf v2 - German" (id 944a118e6682414c94c12d7e30000af3) in ano
 The voiceover is now that voice (32.8 s). Shots, captions, titles, stamps and sound effects are
 re-timed to its word timings; talk2 starts 3.04 s before "Prost!" so the lip-sync lands on it.
 Intro still + fade, mastered to -14 LUFS, 39.9 s.
+
+2026-12-02 (later): Charles wanted Olaf deeper, monotone, harder accent ("W is V"). Same Olaf v2
+voice re-generated with pitch -3 semitones, pitch variance 0.6 (flat), expressiveness 0.3,
+speed 0.95, and an IPA pronunciation dictionary: wine/with -> vine/vis, the/this -> ze/zis,
+German Weihnachtsmarkt, Glühwein, zero (tsero), Charles (Tscharls), problem (pro-BLEHM),
+devoiced cloves/drivers. 33.8 s voice; everything re-timed; 40.9 s with intro.
