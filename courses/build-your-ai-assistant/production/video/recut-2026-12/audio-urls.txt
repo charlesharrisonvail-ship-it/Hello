@@ -1,0 +1,7 @@
+lm4 https://resource2.heygen.ai/text_to_speech/b4dc84fd624640d09c4e6211a7825d42/b5bd92d295f34bc4aa1496105d476570/id=33cd9805d8c948fdae50454874f57cc6.wav
+lk3 https://resource2.heygen.ai/text_to_speech/b4dc84fd624640d09c4e6211a7825d42/b5bd92d295f34bc4aa1496105d476570/id=e01fee57d9364734a478d3c381c88b8a.wav
+lk4 https://resource2.heygen.ai/text_to_speech/b4dc84fd624640d09c4e6211a7825d42/b5bd92d295f34bc4aa1496105d476570/id=c0529eecd3d746f9a1ffe95a1322a66f.wav
+lk5 https://resource2.heygen.ai/text_to_speech/b4dc84fd624640d09c4e6211a7825d42/b5bd92d295f34bc4aa1496105d476570/id=eae13c84d4554c6db1fb6c7576425217.wav
+lk6 https://resource2.heygen.ai/text_to_speech/b4dc84fd624640d09c4e6211a7825d42/b5bd92d295f34bc4aa1496105d476570/id=077b6b02cc484fda803d900f7ae4883c.wav
+lk7 https://resource2.heygen.ai/text_to_speech/b4dc84fd624640d09c4e6211a7825d42/b5bd92d295f34bc4aa1496105d476570/id=a7b759a904a6464ea1f3d2ca49b20ff6.wav
+lkc https://resource2.heygen.ai/text_to_speech/b4dc84fd624640d09c4e6211a7825d42/b5bd92d295f34bc4aa1496105d476570/id=b6dee4ba5f6041e995f1b71c6f5491db.wav

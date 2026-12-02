@@ -1,0 +1,35 @@
+Let's make a drone shot. Here's what that normally costs you. Aerial stills from a licensed operator run about 150 to 350 dollars. Add a video flyover and you're realistically at 250 to 550, and a premium aerial package goes higher. You'll hear people quote 500 for a drone shoot. That's the top of the range, not the middle. In a lot of markets it's closer to 200.
+
+But it isn't only the money. You schedule around their calendar and around the weather. You wait for the footage, and if the light was wrong that morning, you do it again.
+
+What we're about to do costs a few dollars of credits at most, takes about 90 seconds, and you can redo it tonight. One photograph, about 90 seconds.
+
+Step one, pick the right photo. This matters more than anything else in the module, so listen close. You want an exterior shot taken from a slight angle, not straight on, so the house has some depth. Good light, sharp focus, no motion blur. A flat, badly lit photo gives you a flat, badly lit video. The tool amplifies what you give it. It does not rescue it.
+
+Step two, draw the flight path. This part comes straight from a live AiRE class, so watch how it's done, then do it yourself. On Windows, Paint works fine. On a Mac, use the markup tool in Preview.
+
+Open your photo and draw one line for where you want the drone to fly. Most programs have ready-made arrows you can drop in, so you don't have to draw them by hand. I use red for the flight path, and white arrows for where the camera looks and how it pans. The colors don't matter. It's basic on purpose. It just shows the tool what you mean.
+
+Step three, write the prompt. Now you have two pictures, the original and your marked-up copy. Upload both to your chat app, ChatGPT or the Claude app, and ask it to write the prompt. Tell it you'll run it in Higgsfield.
+
+In class, I asked ChatGPT to write an expert cinematic drone prompt for my photo, following the red line for the flight path and the white arrows for the camera. You can add a style too, like a bird in flight, an animated look, or more realism. Each tool reads the same request a little differently, so it's worth trying more than one.
+
+Step four, make the video. Paste that prompt where the work happens, the Claude Code window. Ask Claude Code to use Higgsfield on your photo, with Seedance 2.0 if your plan includes it, or Kling 3.0 if it doesn't, and paste the prompt after it. Claude Code sends it to Higgsfield, and the flight comes back to your AiRE folder.
+
+Here's what came back from that one photograph. It understood the path and it looked cinematic, and it used very few credits. You can take the sound out if you don't want it. In that class, from the same simple request, ChatGPT wrote the strongest prompt, Google Flow came second, and Claude came third.
+
+So here's the takeaway. Whichever app writes the prompt, the video gets made in Claude Code through Higgsfield. Then ask Claude Code to reframe it to nine by sixteen for Reels and TikTok. Same clip, one more sentence.
+
+One note on that example. The Paris photo was itself AI generated for practice, and no real view of Paris looks quite like it. That's fine for a lesson. On a listing it isn't, and that's the next part.
+
+Now the honest part. Hear this one clearly, because it's the difference between a great marketing tool and a complaint to your commission. These models invent detail. They'll occasionally add a window that isn't there, smooth out a roof line, or invent a view past the tree line. That's fine on a lifestyle post. It is not fine in a property advertisement. So watch the finished clip before you post it, every single time. If the tool added something the house doesn't have, throw the clip out and make another one.
+
+You are licensed. Advertising a property with features it doesn't have is misrepresentation, and it doesn't matter that a computer made it up. Remember what this is: an illustration made from one photo, not a survey. Never use it to show lot lines, views, or the neighbors. Keep it out of the MLS photos unless your MLS allows AI media, and get your seller's okay before you post it.
+
+Now the part that changed this year. Being accurate isn't enough anymore. You also have to say that it's AI. California passed a law that took effect this January. If you publish a digitally altered listing image there, you have to say so, and online you have to show the original photo too. Routine lighting and color fixes don't count. Other states are looking at the same thing. If you're a Realtor, the Code of Ethics already requires you to present a true picture, and many MLSs have their own rules on altered images.
+
+So here's the rule I want you to follow everywhere. Whatever your state says today, label it every time. Put the words on the clip itself, in the caption, and in the MLS remarks: AI generated from listing photography. It takes ten seconds, and it removes the whole problem.
+
+And check two things before your first listing goes out: your state's disclosure law, and your MLS's rule on altered images. They are not the same rule, and you have to satisfy both. If you're not sure what yours require, ask a local attorney. It's a short conversation, and a lot cheaper than a complaint.
+
+I'm not trying to scare you off this. Agents who use it well use it on every listing. I'm telling you because the agents who get hurt by this in the next two years will be the ones who didn't know there was anything to disclose. Do it right, and this is the cheapest, fastest listing asset you'll ever produce. Next module, we do the whole house.
