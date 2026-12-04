@@ -6,7 +6,8 @@ description: How to make Charles's viral-format, all-winter 3D flyover reels of 
 # Ski resort reel: the house format
 
 Charles's reels in this format went viral (50k+ views each). Copy what worked; do not reinvent it.
-Working examples, newest first: `tools/vail-flyover/keystone/` (first with 3D trees — copy this one),
+Working examples, newest first: `tools/vail-flyover/telluride/` (60 s, 9.1 mi, own UTM origin 250000/4200000,
+START & FINISH pin + mile bar), `keystone/` (first with 3D trees),
 `arapahoe-basin/`, `breckenridge/`, `copper/`, `beaver-creek-villages/`, `connect/` (the original viral reel).
 Finished videos and thumbnails: `tools/vail-flyover/output/`.
 
@@ -69,6 +70,8 @@ from a smoothed DEM), a 50 m backdrop, camera keys aimed at the **head of the li
 Imagined links are **cyan "Dream gondola"** in the legend and step banners; never present them as real.
 Gotchas: cap the lift-tower solver (long spans hang), load big tree lists with `concat` not `push(...)`
 (stack overflow), and run the wide backdrop texture alone (memory).
+Routes of ~8–10 mi get 60 s (1,800 frames, music `atrim=58:118`) with the same START/FINISH pin and mile bar (`telluride/`).
+Link `node_modules` relative to the scene folder (a wrong link hangs the scene at load with only 404s in the log).
 **Clarity rule (Charles, 2026-12-02): long reels must be followable.** ~75–80 s (2,400 frames, music
 `atrim=58:138`), camera ≤ ~60 m/frame in the steps, opening + closing full-route overview with a green
 **START** and checkered red **FINISH** pin, a moving head marker, and a bottom progress bar "Mile X of N".
