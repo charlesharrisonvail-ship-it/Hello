@@ -17,7 +17,7 @@ t=Transformer.from_crs(4326,26913,always_xy=True)
 B=json.load(open('ski/stb_buildings.json'))
 ROWS=[r for r in csv.DictReader(open('roads.csv'))]
 RIV=json.load(open('rivers.json'))
-WID={'motorway':12,'trunk':11,'primary':10,'secondary':9,'tertiary':8,'residential':7,'unclassified':7,'living_street':6,'service':5,'pedestrian':6,'unknown':5}
+WID={'motorway':12,'trunk':11,'primary':10,'secondary':9,'tertiary':8,'residential':7,'unclassified':7,'living_street':6,'service':3,'pedestrian':6,'unknown':5}
 RL=[]
 for row in ROWS:
     if row['class'] not in WID: continue
@@ -54,9 +54,9 @@ for key,(E0,N0,E1,N1) in PATCH.items():
     pave=np.clip((0.12-sat)/0.06,0,1)*np.clip((v-0.25)/0.1,0,1)*(1-bm)*blur(np.clip(rm*4,0,1),6)
     road=np.clip(np.maximum(rm,pave*0.8),0,1)*(1-bm)
     snow=np.stack([0.93+0.05*lum,0.945+0.045*lum,0.98+0.02*lum],-1)
-    roof=np.clip((a*0.62+snow*0.38-0.5)*1.08+0.52,0,1)
+    roof=np.clip((a*0.2+snow*0.8-0.5)*1.08+0.55,0,1)
     tree=a*np.array([0.98,1.12,1.05])+0.075
-    lq=np.clip(lum,0.30,0.62); st=(0.50+0.35*(lq-0.45))[...,None]*np.array([0.97,0.99,1.04])
+    lq=np.clip(lum,0.30,0.62); st=(0.70+0.25*(lq-0.45))[...,None]*np.array([0.97,0.99,1.04])
     # bare aspen groves: grey twig texture over snow
     det=np.clip((lum-blur(lum,3))*3+0.5,0,1)
     asp=snow*0.86+(0.06+0.10*det)[...,None]*np.array([0.66,0.60,0.55])

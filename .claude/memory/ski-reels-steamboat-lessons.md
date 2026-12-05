@@ -13,3 +13,7 @@ What went wrong, so it is checked on every new resort before the full render:
   gondola line, so red, gold and labels piled up. Cap run labels to ~4 near the route, hide labels for runs not skied,
   and pick routes and camera sides that keep the red line clear of the lift line.
 - Compare a test contact sheet side by side with the last good reel (Snowmass) before rendering all frames.
+- The real cause of the flat buildings: `zb()` in the copied scene still used Snowmass's DEM origin offsets
+  (+4500/5788), so the village ground mesh sat at the wrong height and buried the buildings. When copying a scene from
+  an earlier resort, grep it for every hard-coded origin/offset (`zb`, DEM index maths, label and pin coordinates) and
+  fix each one to the new resort's grid before any test render.

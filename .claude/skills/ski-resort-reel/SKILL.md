@@ -68,7 +68,7 @@ Scene coordinates: metres east/north of UTM 13N (360123, 4380285).
 for one texture: 72 NAIP tiles of 4096 m at 2 m/px (stylized with margins + one shared forest threshold, hillshade
 from a smoothed DEM), a 50 m backdrop, camera keys aimed at the **head of the line as it draws in** (`follow2`).
 Imagined links are **cyan "Dream gondola"** in the legend and step banners; never present them as real.
-Gotchas: cap the lift-tower solver (long spans hang), load big tree lists with `concat` not `push(...)`
+Gotchas: cap the lift-tower solver (long spans hang), load big tree lists with `concat` not `push(...)` Grep every scene copied from an earlier resort for hard-coded DEM origin offsets (`zb()` and the like); Steamboat kept Snowmass offsets and buried its buildings.
 (stack overflow), and run the wide backdrop texture alone (memory).
 Routes of ~8–10 mi get 60 s (1,800 frames, music `atrim=58:118`) with the same START/FINISH pin and mile bar (`telluride/`).
 Link `node_modules` relative to the scene folder (a wrong link hangs the scene at load with only 404s in the log).

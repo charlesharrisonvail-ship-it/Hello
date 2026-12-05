@@ -45,7 +45,7 @@
  .badge{position:absolute;right:48px;bottom:34px;background:#e8352b;color:#fff;font:800 28px Inter;padding:12px 24px;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.4)}</style></head>
 <body>
 <div class="ov"><h1>Steamboat</h1><h2>Wild Blue Gondola to 10,367 feet and home</h2></div>
-<div class="tag">Charles Harrison - Epique Realty Vail</div><div class="badge">▶ Top to Gondola Square · 6.4 miles</div>
+<div class="tag">Charles Harrison - Epique Realty Vail</div><div class="badge">▶ Top to Gondola Square · 8.3 miles</div>
 <div id="shade"></div>
 <div class="pin">📍 Steamboat Springs, Colorado</div><div id="steps"></div><div class="brand" id="brand"><div>Charles Harrison - Epique Realty Vail</div></div>
 <div class="legend" id="legend"><div><i style="background:#e8352b"></i>Ski route</div><div><i style="background:#ffb21a"></i>Gondola</div></div><div id="runs"></div><div id="labels"></div><div id="titles"></div><div id="pins"></div><div id="prog"><div class="pl">Base Village</div><div class="track"><div id="pfill"></div><div id="pdot"></div><div id="pmile"></div></div><div class="pr">Base Village</div></div>
@@ -76,7 +76,7 @@ await layer(await f32('ddem.f32'),1230,1230,D,'d_tex.jpg',1,()=>0);
 // villages: sharp winterized aerial-photo ground and snowy 3D evergreens
 const PATCH={v:[850,850,3350,3350]};const TREECH=[];const TREEFILES=['vtrees_stb.json','ftrees_stb.json'];
 const dd=L[0].dem;
-const zb=(e,n)=>{const fx=(e+4500)/10,fy=(5788-n)/10,i=Math.floor(fx),j=Math.floor(fy),u=fx-i,v=fy-j,g=(a,b)=>dd[b*1230+a];
+const zb=(e,n)=>{const fx=(e+3000)/10,fy=(8288-n)/10,i=Math.floor(fx),j=Math.floor(fy),u=fx-i,v=fy-j,g=(a,b)=>dd[b*1230+a];
   return g(i,j)*(1-u)*(1-v)+g(i+1,j)*u*(1-v)+g(i,j+1)*(1-u)*v+g(i+1,j+1)*u*v;};
 const PT={};
 for(const [k,[E0,N0,E1,N1]] of Object.entries(PATCH)){
@@ -85,7 +85,7 @@ for(const [k,[E0,N0,E1,N1]] of Object.entries(PATCH)){
   for(let j=0;j<=gy;j++)for(let i=0;i<=gx;i++)pos.setY(j*(gx+1)+i,zb(E0+i*st,N1-j*st)+1.2);
   geo.translate(E0+(E1-E0)/2,0,-(N0+(N1-N0)/2));
   PT[k]=await tex('v_'+k+'.png');
-  const m=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:PT[k],transparent:true,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2}));
+  const m=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:PT[k],transparent:true,polygonOffset:true,polygonOffsetFactor:0,polygonOffsetUnits:-4}));
   m.renderOrder=1; scene.add(m);
 }
 {
@@ -149,8 +149,8 @@ function elev(e,n){for(const l of L){const [x0,y0,x1,y1]=l.ext;if(e>x0&&e<x1&&n>
     rg.setAttribute('color',new THREE.BufferAttribute(rc,3));
     for(const k of Object.keys(rg.attributes)) if(!['position','normal','color'].includes(k)) rg.deleteAttribute(k);
     geos.push(rg);});
-  scene.add(new THREE.Mesh(mergeGeometries(geos,false),new THREE.MeshLambertMaterial({vertexColors:true})));
-  for(const k of Object.keys(TGS)) if(TGS[k].length){const rt=PT[k];scene.add(new THREE.Mesh(mergeGeometries(TGS[k],false),new THREE.MeshLambertMaterial({map:rt,emissive:0xffffff,emissiveMap:rt,emissiveIntensity:0.12})));}
+  {const bm=new THREE.Mesh(mergeGeometries(geos,false),new THREE.MeshLambertMaterial({vertexColors:true}));bm.frustumCulled=false;scene.add(bm);}
+  for(const k of Object.keys(TGS)) if(TGS[k].length){const rt=PT[k];{const cm=new THREE.Mesh(mergeGeometries(TGS[k],false),new THREE.MeshLambertMaterial({map:rt,emissive:0xffffff,emissiveMap:rt,emissiveIntensity:0.12}));cm.frustumCulled=false;scene.add(cm);}}
 }
 
 // the village-to-village route, drawn in as the camera travels it

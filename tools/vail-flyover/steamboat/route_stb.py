@@ -42,10 +42,32 @@ def line(a,b,n=60): return [(a[0]+(b[0]-a[0])*k/n,a[1]+(b[1]-a[1])*k/n) for k in
 L={l['n']:l['c'] for l in sk['lifts'] if l['n']}
 lift=lambda n:line(L[n][0],L[n][-1])
 GS=(2093,2052)
+RG={r['n']:r['c'] for r in sk['runs'] if r['n'] and r['t']=='LineString'}
+def dense(c,st=12):
+    out=[c[0]]
+    for a,b in zip(c,c[1:]):
+        n=max(1,int(math.dist(a,b)/st))
+        out+=[(a[0]+(b[0]-a[0])*k/n,a[1]+(b[1]-a[1])*k/n) for k in range(1,n+1)]
+    return out
+def chain(*parts):
+    """parts: run names (followed along their own line) or (e,n) points; gaps are filled by the least-cost router"""
+    out=[]
+    for p in parts:
+        if isinstance(p,str):
+            c=dense(RG[p]); k=0
+            if out: k=min(range(len(c)),key=lambda i:math.dist(c[i],out[-1]))
+            c=c[k:]
+            if out and math.dist(out[-1],c[0])>25: out+=route(out[-1],c[0])[1:]
+            out+=c
+        else:
+            if out and math.dist(out[-1],p)>25: out+=route(out[-1],p)[1:]
+            elif not out: out=[p]
+    return out
+TOP=tuple(L['Wild Blue Gondola II'][-1])
 SEG=[dict(step=0,name='Wild Blue Gondola, first stage',kind='lift',gondola=True,pts=lift('Wild Blue Gondola I')),
      dict(step=1,name='Wild Blue Gondola to Sunshine Peak',kind='lift',gondola=True,pts=lift('Wild Blue Gondola II')),
-     dict(step=2,name='Over to Thunderhead',kind='ski',pts=via(L['Wild Blue Gondola II'][-1],(6140,1539),(5317,1491),(4707,1542))),
-     dict(step=3,name='Heavenly Daze home to Gondola Square',kind='ski',pts=via((4707,1542),(4459,1586),(3493,1806),(3254,2096),GS))]
+     dict(step=2,name='Sideburn and Rainbow',kind='ski',pts=chain(TOP,'Traverse','Sideburn','Rainbow Upper')),
+     dict(step=3,name='Why Not and Right-o-Way home to Gondola Square',kind='ski',pts=chain((5317,1491),'Why Not Upper','Why Not Lower','Right-o-Way',GS))]
 tot=0
 for s in SEG:
     s['pts']=[[round(e),round(n),round(ground(e,n))] for e,n in s['pts']]

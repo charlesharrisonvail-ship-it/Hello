@@ -15,3 +15,9 @@ out=[]
 for n,d,x,y,L in best.values():
     X,Y=t.transform(x,y); out.append([n,d or '',round(X-345000),round(Y-4478000)])
 json.dump(out,open('ski/runs_lbl.json','w')); print(len(out))
+
+# Second cut: label only the runs the reel actually skis, at their midpoint on the route
+# (a full trail-map label set cluttered the frame and bled into the lift graphics).
+SKIED=[["Sideburn","advanced",6335,1359],["Rainbow Upper","intermediate",5862,1706],
+       ["Why Not Upper","easy",5203,1551],["Why Not Lower","easy",4217,2694],["Right-o-Way","easy",3301,2767]]
+json.dump(SKIED,open('ski/runs_lbl.json','w')); print('skied labels',len(SKIED))
