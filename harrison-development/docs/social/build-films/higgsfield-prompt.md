@@ -65,3 +65,28 @@ Paste as one prompt:
 
 When it's done, add the "Conceptual rendering" label and the HD end card in the
 edit, or send the takes to Claude to finish.
+
+---
+
+## 3. Free Kling: for testing prompts only, not for posting
+
+Kling's free plan gives daily credits (about 66 a day, by third-party counts),
+with a Kling watermark, at up to 720p. **Kling's own Terms of Use, section 4.6,
+say "without our written permission, you may not use, reproduce, distribute,
+and create derivative works of, and make modifications to, the Output for any
+commercial purposes."** HD reels and ads are commercial, so use free Kling
+clips to test the motion and the prompts, never in posts, ads or on the site.
+(Checked https://kling.ai/docs/user-policy on 2026-12-05. Commercial rights come
+with Kling's paid plans.)
+
+How to test: in Kling's image-to-video, upload two stills from section 1 as
+**start frame** and **end frame**, 5 seconds each, and paste the matching line:
+
+1. A → B: *The drone pushes in slowly; the string lines snap tight, the ground scoops out in neat layers and the concrete foundation walls rise and set. No people, no signs.*
+2. B → C: *Studs snap in one at a time, the floor decks slide on, the roof trusses drop in a wave. Never large panels or slabs.*
+3. C → D: *The windows slam in, narrow charcoal boards click on one at a time, the chimney stones stack up, the metal roof panels roll down in a wave.*
+4. D → F: *The camera glides down and round the side as the grasses roll out, aspens pop up and the lights click on at golden hour.*
+
+What works here carries straight over to Higgsfield (section 2) or to Wan2GP on
+the laptop (tools/open-generative-ai/WAN2GP-AMD.md). Wan's open models allow
+commercial use.
