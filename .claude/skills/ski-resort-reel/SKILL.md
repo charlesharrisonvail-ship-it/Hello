@@ -6,7 +6,7 @@ description: How to make Charles's viral-format, all-winter 3D flyover reels of 
 # Ski resort reel: the house format
 
 Charles's reels in this format went viral (50k+ views each). Copy what worked; do not reinvent it.
-Working examples, newest first: `tools/vail-flyover/steamboat/` (70 s, Wild Blue Gondola top to Gondola Square, slow base roll), `snowmass/` (70 s, slow low roll over the village base at start and finish — Charles asked for it), `telluride/` (60 s, 9.1 mi, own UTM origin 250000/4200000,
+Working examples, newest first: `tools/vail-flyover/winter-park/` (70 s, two mountains: The Gondola, Super Gauge, home to the Village; origin chosen so the base sits at the same scene point as Steamboat so its grid code carries over), `steamboat/` (70 s, Wild Blue Gondola top to Gondola Square, slow base roll), `snowmass/` (70 s, slow low roll over the village base at start and finish — Charles asked for it), `telluride/` (60 s, 9.1 mi, own UTM origin 250000/4200000,
 START & FINISH pin + mile bar), `keystone/` (first with 3D trees),
 `arapahoe-basin/`, `breckenridge/`, `copper/`, `beaver-creek-villages/`, `connect/` (the original viral reel).
 Finished videos and thumbnails: `tools/vail-flyover/output/`.
