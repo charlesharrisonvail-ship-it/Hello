@@ -18,7 +18,7 @@ Finished videos and thumbnails: `tools/vail-flyover/output/`.
 - **Real buildings** from aerial photos (USDA NAIP), winterized: real roofs with snow, plowed streets.
 - **Ski runs labeled** trail-map style (● green, ■ blue, ◆ black, ◆◆ double) from OpenSkiMap names.
 - **No credit lines anywhere** — not on screen, not in captions (memory `epivail-reels-no-credits`).
-- **On-screen name:** "Charles Harrison - Epique Realty Vail" pill throughout and on the closing card.
+- **On-screen name:** "Charles Harrison - Mountain Area Leader Epique Colorado" pill throughout and on the closing card (Charles, 2026-12-05; replaces "Charles Harrison - Epique Realty Vail" on every new reel and thumbnail). This is the on-screen line only; captions are still signed `Charles Harrison, Epique Area/Growth Leader`.
 - **Music:** "Eternal Hope" (Kevin MacLeod), `atrim=58:103` for a 45 s reel, fades in/out, loudnorm -15 LUFS.
 - **Facts must be real.** Lift and run names from OpenSkiMap; elevations from USGS 3DEP at the lift station; place
   labels only where verified (OSM, lift geometry). Drop a label rather than guess (e.g. East Wall was dropped).
