@@ -19,7 +19,7 @@
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css?v=20261202a">
-  <link rel="stylesheet" href="css/build-demo.css?v=20261204a">
+  <link rel="stylesheet" href="css/build-demo.css?v=20261205a">
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
@@ -219,37 +219,21 @@
       </div>
     </section>
 
-    <!-- Sample build films -->
+    <!-- Build studio -->
     <section class="section section-tint hbd" id="build-demo" aria-labelledby="hbd-title">
       <div class="wrap">
-        <p class="eyebrow eyebrow-dark">Sample build films</p>
-        <h2 id="hbd-title">Pick a home. Watch it go up.</h2>
-        <p class="lede-dark">These are sample homes on a sample lot. For a real project we work from your plans, your finishes and your site, so buyers can see the home before it is framed. Then we market it, list it and sell it.</p>
-        <div class="hbd-grid">
-          <div class="hbd-stage">
-            <div class="hbd-screen">
-              <video id="hbd-v" muted playsinline preload="none" disablepictureinpicture controlslist="nodownload noremoteplayback" poster="assets/build-demo/gable-summer.jpg" aria-label="Sample film: a mountain home is built on an empty lot, then landscaped"></video>
-              <div class="hbd-end" id="hbd-end" hidden>
-                <p class="hbd-end-h">Now picture yours.</p>
-                <p>We make the film from your plans, then market, list and sell the homes.</p>
-                <div class="hbd-end-b"><a class="btn btn-light" href="#contact" data-hbd-cta>Discuss a real project</a><button class="btn btn-ghost" type="button" id="hbd-again">Watch again</button></div>
-              </div>
-            </div>
-            <div class="hbd-bar"><button type="button" id="hbd-play">Play</button><input type="range" id="hbd-seek" min="0" max="1000" value="0" aria-label="Position in the film"></div>
-            <p class="hbd-err" id="hbd-err" role="status"></p>
-          </div>
-          <div class="hbd-side">
-            <fieldset><legend>Home</legend><div class="hbd-seg" data-hbd="home"><button type="button" value="gable" aria-pressed="true">Glass gable</button><button type="button" value="modern" aria-pressed="false">Modern</button><button type="button" value="aframe" aria-pressed="false">A-frame</button></div></fieldset>
-            <fieldset><legend>Season</legend><div class="hbd-seg" data-hbd="season"><button type="button" value="summer" aria-pressed="true">Summer</button><button type="button" value="fall" aria-pressed="false">Fall</button><button type="button" value="winter" aria-pressed="false">Winter</button></div></fieldset>
-            <button type="button" class="hbd-blue" id="hbd-blue" aria-pressed="false">Watch one rise from a blueprint</button>
-            <div class="hbd-real">
-              <h3>For a real project</h3>
-              <ul><li>Your home, finishes, landscape and site</li><li>Wide, vertical and square versions</li><li>Your project&rsquo;s name and launch message, with no sample watermark</li></ul>
-              <a class="btn btn-light" href="#contact" data-hbd-cta>Discuss a real project</a>
-              <a class="hbd-tel" href="tel:+19709040600">Charles Harrison 970.904.0600</a>
-              <a class="hbd-tel" href="mailto:charlesharrison@epique.me">charlesharrison@epique.me</a>
-            </div>
-          </div>
+        <p class="eyebrow eyebrow-dark">Build studio</p>
+        <h2 id="hbd-title">Pick a home. Build it yourself.</h2>
+        <p class="lede-dark">Open any card, choose the home, the finish, the season and the light, and make your own short film. For a real project we work from your plans, then we market it, list it and sell it.</p>
+      </div>
+      <div class="hbd-studio" id="hbd-studio">
+        <div class="hbd-cover" id="hbd-cover"><img src="assets/studio/cover.jpg" width="1600" height="900" alt="A glass-front mountain home with a planted yard, aspens and spruce, made in the build studio" loading="lazy"><div><button type="button" class="btn btn-light" id="hbd-go">Open the build studio</button><p id="hbd-msg" role="status">Free to try. About 17 MB, best on Wi-Fi.</p></div></div>
+      </div>
+      <div class="wrap">
+        <div class="hbd-real">
+          <h3>Have a real project?</h3>
+          <p>Your home, finishes, landscape and site, in wide, vertical and square, with your project&rsquo;s name and no sample watermark.</p>
+          <div class="hbd-acts"><a class="btn btn-light" href="#contact" data-hbd-cta>Discuss a real project</a><a class="hbd-tel" href="tel:+19709040600">Charles Harrison 970.904.0600</a><a class="hbd-tel" href="mailto:charlesharrison@epique.me">charlesharrison@epique.me</a></div>
         </div>
         <div class="hbd-path">
           <h3>One team, start to finish</h3>
@@ -260,7 +244,7 @@
             <li><b>Sell it</b>Negotiation, contracts and closing, handled by Charles.</li>
           </ol>
         </div>
-        <p class="hbd-legal">Conceptual renderings of sample homes. No home shown is offered for sale. &copy; 2026 Harrison Development. Please do not copy, repost or reuse these films without written permission.</p>
+        <p class="hbd-legal">Conceptual renderings of sample homes. No home shown is offered for sale. &copy; 2026 Harrison Development. All rights reserved.</p>
       </div>
     </section>
 
@@ -618,7 +602,7 @@
 
   <script src="js/config.js?v=20261202a"></script>
   <script src="js/main.js?v=20261202a"></script>
-  <script src="js/build-demo.js?v=20261204a" defer></script>
+  <script src="js/build-demo.js?v=20261205a" defer></script>
   <script type="module" src="js/terrain.js?v=20261202a"></script>
 </body>
 </html>
