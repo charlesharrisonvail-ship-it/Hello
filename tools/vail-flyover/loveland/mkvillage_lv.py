@@ -66,8 +66,8 @@ for key,(E0,N0,E1,N1) in PATCH.items():
     o=o*(1-bm[...,None])+roof*bm[...,None]
     im=Image.fromarray((np.clip(o,0,1)*255).astype('u1')); dr=ImageDraw.Draw(im)
     for rv in RIV:
-        if rv['n'] not in ('Cascade Creek','Purgatory Creek','East Fork Hermosa Creek','Animas River'): continue
-        L=[P(e,n) for e,n in rv['c']]; big=rv['n']=='Cascade Creek'
+        if rv['n'] not in ('Clear Creek','Mill Creek'): continue
+        L=[P(e,n) for e,n in rv['c']]; big=rv['n']=='Clear Creek'
         dr.line(L,fill=(234,238,245),width=int((14 if big else 9)*sx),joint='curve'); dr.line(L,fill=(86,114,134),width=int((6 if big else 3)*sx),joint='curve')
     o=np.asarray(im).astype('f4')
     yy,xx=np.mgrid[0:H,0:W]; edge=np.minimum.reduce([xx,W-1-xx,yy,H-1-yy]).astype('f4')

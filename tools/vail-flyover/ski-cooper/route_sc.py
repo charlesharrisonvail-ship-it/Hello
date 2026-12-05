@@ -76,11 +76,12 @@ def chain(*parts):
             if out and math.dist(out[-1],p)>25: out+=route(out[-1],p)[1:]
             elif not out: out=[p]
     return out
-MB=tuple(L['Purgatory Village Express #1'][0]); MT=tuple(L['Purgatory Village Express #1'][-1]); PB=tuple(L['Hermosa Park Express #3'][0]); PT=tuple(L['Hermosa Park Express #3'][-1])
-SEG=[dict(step=0,name='Purgatory Village Express',kind='lift',pts=lift('Purgatory Village Express #1')),
-     dict(step=1,name='Nirvana and Peace to Hermosa Park',kind='ski',pts=chain(MT,'Nirvana','Peace',PB)),
-     dict(step=2,name='Hermosa Park Express',kind='lift',pts=lift('Hermosa Park Express #3')),
-     dict(step=3,name="Sa's Psyche and Demon home",kind='ski',pts=chain(PT,'Silvertip',"Sa's Psyche",'Upper Demon','Lower Demon',MB))]
+A='10th Mountain Chair'; B='Piney Basin Triple Chair'
+MB=tuple(L[A][0]); MT=tuple(L[A][-1]); PB=tuple(L[B][0]); PT=tuple(L[B][-1])
+SEG=[dict(step=0,name='10th Mountain',kind='lift',pts=lift(A)),
+     dict(step=1,name='Burnout to Piney Basin',kind='ski',pts=chain(MT,'Burnout',PB)),
+     dict(step=2,name='Piney Basin',kind='lift',pts=lift(B)),
+     dict(step=3,name="Trail's End home",kind='ski',pts=chain(PT,"Trail's End",MB))]
 tot=0
 for s in SEG:
     s['pts']=[[round(e),round(n),round(ground(e,n))] for e,n in s['pts']]
