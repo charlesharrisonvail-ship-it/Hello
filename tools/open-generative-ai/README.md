@@ -159,6 +159,9 @@ Wording taken from upstream `packages/studio/src/components/CinemaStudio.jsx`
 
 ## Video — only if the laptop has an NVIDIA or AMD GPU
 
+**Charles's laptop (Ryzen AI 7 PRO 350, Radeon 860M, gfx1152):** step-by-step
+setup and a one-minute test are in [WAN2GP-AMD.md](WAN2GP-AMD.md).
+
 Free local video needs **Wan2GP**, which runs only on CUDA (NVIDIA) or ROCm
 (AMD) GPUs. A typical ThinkPad with Intel graphics cannot run it. Don't install
 it on that machine.
