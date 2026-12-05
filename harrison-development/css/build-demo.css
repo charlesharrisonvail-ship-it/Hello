@@ -1,0 +1,27 @@
+/* Build studio: the studio itself runs in its own frame and opens full screen when a card is chosen */
+.section.hbd{background:#14181C}
+.hbd .lede-dark{margin-top:18px}
+.hbd-studio{position:relative;margin:30px 0 8px;min-height:420px}
+.hbd-studio iframe{display:block;width:100%;height:1500px;border:0;background:transparent;color-scheme:dark}
+.hbd-studio iframe.hbd-full{position:fixed;inset:0;width:100%;height:100%!important;height:100dvh!important;z-index:300;background:#14181C}
+html.hbd-lock,html.hbd-lock body{overflow:hidden}
+.hbd-cover{position:relative;width:min(100% - 2*var(--gutter,24px),1240px);margin-inline:auto;aspect-ratio:16/9;min-height:380px;max-width:100%;border-radius:8px;overflow:hidden;background:#0E1114}
+.hbd-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hbd-cover>div{position:absolute;inset:auto 0 0;padding:90px 20px 24px;text-align:center;background:linear-gradient(transparent,rgba(8,11,14,.92) 62%)}
+.hbd-cover .btn{min-height:54px}
+.hbd-cover p{margin:12px 0 0;color:#EEF1F3}
+.hbd-busy .btn{display:none}
+.hbd-studio.hbd-on{min-height:0}
+.hbd-studio.hbd-on .hbd-cover{display:none}
+.hbd-studio:not(.hbd-on) iframe:not(.hbd-full){position:absolute;inset:0;opacity:0;pointer-events:none}
+.hbd-real{border-top:2px solid var(--accent);padding-top:22px}
+.hbd-real h3{margin:0 0 10px}
+.hbd-real p{max-width:70ch}
+.hbd-acts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;margin-top:16px}
+.hbd-tel{display:inline-flex;align-items:center;min-height:48px;overflow-wrap:anywhere}
+.hbd-path{margin-top:44px}
+.hbd-path h3{margin:0 0 18px;font-size:clamp(1.4rem,3vw,1.9rem)}
+.hbd-path ol{list-style:none;margin:0;padding:0;display:grid;gap:22px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+.hbd-path li{border-top:2px solid var(--accent);padding-top:14px}
+.hbd-path b{display:block;font:600 1.3rem/1.3 var(--serif);margin-bottom:4px}
+.hbd-legal{margin:22px 0 0;font-size:15px;color:var(--ink-soft);max-width:90ch}
