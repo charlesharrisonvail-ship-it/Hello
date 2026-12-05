@@ -680,8 +680,8 @@ h3{letter-spacing:-.015em}
 .feature-title .nw{white-space:nowrap}
 
 /* Featured concept sits right under the hero (Charles, 2026-12-02) */
-.featured{padding:48px 0 64px;background:var(--paper,#EEF1F3)}
-.featured .study-feature{margin-top:0}
+section.featured{padding:48px 0 64px;background:var(--paper,#EEF1F3)}
+section.featured .study-feature{margin-top:0}
 .featured-note{margin-top:20px;font-size:14px}
 .hero-new{display:inline-flex;align-items:center;gap:10px;margin:18px 0 0;padding:10px 16px;border-radius:999px;background:#DFFF1A;color:#0E1114;font:700 14px/1.2 var(--sans);letter-spacing:.04em;text-decoration:none;box-shadow:0 0 0 0 rgba(223,255,26,.6);animation:heroNewPulse 2s ease-out infinite}
 .hero-new:hover,.hero-new:focus-visible{background:#fff}

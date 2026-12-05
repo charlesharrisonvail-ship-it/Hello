@@ -4,7 +4,7 @@
   var root = document.documentElement, go = document.getElementById("hbd-go"), msg = document.getElementById("hbd-msg"), cover = document.getElementById("hbd-cover"), f = null, h = 0, full = false;
   function start() {
     if (f) return; cover.classList.add("hbd-busy"); msg.textContent = "Loading the studio…";
-    f = document.createElement("iframe"); f.title = "Build studio: make your own house film"; f.src = "assets/studio/index.html?v=20261205a"; f.allow = "fullscreen"; box.appendChild(f);
+    f = document.createElement("iframe"); f.title = "Build studio: make your own house film"; f.src = "assets/studio/index.html?v=20261205b"; f.allow = "fullscreen"; box.appendChild(f);
     setTimeout(function () { if (!box.classList.contains("hbd-on")) msg.textContent = "Still loading. On a slow connection this can take a minute."; }, 15000);
   }
   function fill(name) { var d = document.getElementById("f-desc"); if (d && !d.value.trim()) { d.value = "I tried the build studio" + (name ? " (" + name + ")" : "") + " and would like to talk about a film for my project: "; d.dispatchEvent(new Event("input", { bubbles: true })); } }
