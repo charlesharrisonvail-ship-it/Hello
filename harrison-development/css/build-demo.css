@@ -26,16 +26,12 @@ html.hbd-lock,html.hbd-lock body{overflow:hidden}
 .hbd-path b{display:block;font:600 1.3rem/1.3 var(--serif);margin-bottom:4px}
 .hbd-legal{margin:22px 0 0;font-size:15px;color:var(--ink-soft);max-width:90ch}
 
-/* Showcase header (Charles, 2026-12-06: "showcase this better") */
-.section.hbd{background:radial-gradient(1200px 520px at 50% 0%,rgba(223,255,26,.10),transparent 70%),#101317;padding-top:96px}
-.hbd-head{text-align:center;max-width:980px}
-.hbd-head .eyebrow{margin-inline:auto}
-.hbd-head h2{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.02;letter-spacing:-.035em;margin:14px auto 0;max-width:none}
-.hbd-hl{color:#DFFF1A}
-.hbd-head .lede-dark{margin:20px auto 0;max-width:62ch;font-size:clamp(1.05rem,1.6vw,1.25rem)}
-.hbd-facts{list-style:none;margin:36px auto 8px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid rgba(238,241,243,.14);border-radius:14px;overflow:hidden;background:rgba(255,255,255,.03)}
-.hbd-facts li{padding:18px 16px;font-size:14px;line-height:1.4;color:var(--paper-soft,#C9D0D6);border-left:1px solid rgba(238,241,243,.1)}
-.hbd-facts li:first-child{border-left:0}
-.hbd-facts b{display:block;margin-bottom:4px;color:#EEF1F3;font:600 1.05rem/1.25 var(--serif)}
-@media(max-width:760px){.hbd-facts{grid-template-columns:1fr 1fr}.hbd-facts li:nth-child(3){border-left:0}.hbd-facts li:nth-child(n+3){border-top:1px solid rgba(238,241,243,.1)}.section.hbd{padding-top:72px}}
-.hbd-real{border:1px solid rgba(223,255,26,.35);border-top:2px solid var(--accent);border-radius:14px;padding:28px 30px;background:rgba(223,255,26,.04)}
+/* Showcase header: quiet and upscale (Charles, 2026-12-06: "sounds trashy. We live in Vail") */
+.section.hbd{background:#101317;padding-top:104px}
+.hbd-head{text-align:center;max-width:860px}
+.hbd-kicker{margin:0;font:500 13px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:#B9C1C8}
+.hbd-kicker::after{content:"";display:block;width:44px;height:1px;margin:22px auto 0;background:rgba(238,241,243,.35)}
+.hbd-head h2{font-family:var(--serif);font-weight:300;font-size:clamp(2.3rem,4.6vw,3.6rem);line-height:1.08;letter-spacing:-.025em;margin:26px auto 0;color:#EEF1F3}
+.hbd-head .lede-dark{margin:22px auto 0;max-width:58ch;font-size:clamp(1rem,1.4vw,1.15rem);line-height:1.7;color:#AEB6BD}
+.hbd-real{border:1px solid rgba(238,241,243,.14);border-radius:14px;padding:28px 30px;background:rgba(255,255,255,.02)}
+@media(max-width:760px){.section.hbd{padding-top:76px}}
