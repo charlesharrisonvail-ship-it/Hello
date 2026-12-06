@@ -1,5 +1,7 @@
 # Free local video on Charles's laptop: Wan2GP on the AMD Radeon 860M
 
+> **Dropped by Charles, 2026-12-06. Do not use or suggest Wan2GP.**
+
 This is how Open Generative AI's **Video Studio → ⚡ Local** gets free video on
 the laptop: an **AMD Ryzen AI 7 PRO 350** with **Radeon 860M** built-in
 graphics. AMD's code for this graphics chip is **gfx1152** (RDNA 3.5).

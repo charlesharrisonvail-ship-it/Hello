@@ -1,5 +1,7 @@
 # Wan2GP cinematic pass: Build Studio "Dirt to door"
 
+> **Dropped by Charles, 2026-12-06. Do not use or suggest Wan2GP.**
+
 Free and local on Charles's laptop. Nothing here is paid. The laptop install is
 covered in `tools/open-generative-ai/WAN2GP-AMD.md`, so do steps 1 to 6 there
 first. Its one-minute GPU test tells you whether the Radeon 860M will run this
