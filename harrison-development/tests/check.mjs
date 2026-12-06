@@ -152,7 +152,7 @@ for (const w of [360, 390, 768, 1440]) {
   await page.goto(BASE + '/index.html'); await page.waitForTimeout(1200);
   const hp = await page.evaluate(() => { const i = document.querySelector('.hero-photo img'); return { loaded: i.complete && i.naturalWidth > 1000, anim: getComputedStyle(i).animationName, hidden: document.querySelector('.hero-photo').getAttribute('aria-hidden'), credit: /Jeffrey Beall, CC BY 4\.0/.test(document.querySelector('.hero-credit').textContent), noFilm: !document.querySelector('.film, video.hero-bg') }; });
   log(hp.loaded && hp.anim === 'kenburns' && hp.hidden === 'true' && hp.credit && hp.noFilm, 'hero is a real, credited river photo with a slow Ken Burns drift; the AI mountain film is gone', JSON.stringify(hp));
-  log(await page.locator('.ticker').getAttribute('aria-hidden') === 'true' && (await page.evaluate(() => getComputedStyle(document.querySelector('.ticker-track')).animationName)).split(',')[0].trim() === 'tick', 'word ticker is animated and decorative');
+  log(await page.locator('.ticker').count() === 0, 'no scrolling word ticker (Charles removed it 2026-12-06)');
   const tiles = await page.evaluate(() => [...document.querySelectorAll('.bento .tile')].map(t => ({ credit: !!t.querySelector('.tile-credit') && t.querySelector('.tile-credit').textContent.length > 5, alt: t.querySelector('img') ? !!t.querySelector('img').alt : !!t.querySelector('video').getAttribute('aria-label') })));
   log(tiles.length === 6 && tiles.every(x => x.credit && x.alt), 'places gallery has 6 tiles, each credited and described', JSON.stringify(tiles.length));
   const offscreen = await page.evaluate(() => [...document.querySelectorAll('.bento video source')].every(s => !s.getAttribute('src')));
@@ -160,16 +160,16 @@ for (const w of [360, 390, 768, 1440]) {
   const btn = page.locator('#motionToggle');
   log(await btn.isVisible() && await btn.getAttribute('aria-pressed') === 'false', 'a visible Pause motion control is offered');
   await btn.click(); await page.waitForTimeout(200);
-  const pausedState = await page.evaluate(() => ({ cls: document.documentElement.classList.contains('motion-paused'), ps: getComputedStyle(document.querySelector('.ticker-track')).animationPlayState, vids: [...document.querySelectorAll('video[data-bg]')].every(v => v.paused) }));
-  log(pausedState.cls && pausedState.ps.split(',').every(x => x.trim() === 'paused') && pausedState.vids && await btn.getAttribute('aria-pressed') === 'true', 'Pause motion stops the ticker and every background video', JSON.stringify(pausedState));
+  const pausedState = await page.evaluate(() => ({ cls: document.documentElement.classList.contains('motion-paused'), vids: [...document.querySelectorAll('video[data-bg]')].every(v => v.paused) }));
+  log(pausedState.cls && pausedState.vids && await btn.getAttribute('aria-pressed') === 'true', 'Pause motion stops every background video', JSON.stringify(pausedState));
   await btn.click();
   log(/Jeffrey Beall, CC BY 4\.0/.test(await page.locator('#services').innerText()), 'service photos are credited beside them (footer credits removed at Charles\'s request)');
   await ctx.close();
   const c2 = await browser.newContext({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' }); const p2 = await c2.newPage();
   await p2.goto(BASE + '/index.html'); await p2.waitForTimeout(800);
   await p2.locator('#places').scrollIntoViewIfNeeded(); await p2.waitForTimeout(800);
-  const rm = await p2.evaluate(() => ({ vids: [...document.querySelectorAll('video[data-bg]')].every(v => v.paused), tick: getComputedStyle(document.querySelector('.ticker-track')).animationName, toggle: document.getElementById('motionToggle').hidden }));
-  log(rm.vids && rm.tick === 'none' && rm.toggle, 'reduced motion: no footage plays and the ticker stands still', JSON.stringify(rm));
+  const rm = await p2.evaluate(() => ({ vids: [...document.querySelectorAll('video[data-bg]')].every(v => v.paused), toggle: document.getElementById('motionToggle').hidden }));
+  log(rm.vids && rm.toggle, 'reduced motion: no footage plays', JSON.stringify(rm));
   await c2.close(); }
 
 // Charles lifted the no-Epique-links rule for three footer links on 2026-11-16 (he wants the backlinks).

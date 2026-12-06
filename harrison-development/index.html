@@ -20,7 +20,7 @@
   <link rel="preload" href="assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css?v=20261206b">
   <link rel="stylesheet" href="css/motion3.css?v=20261124a">
-  <link rel="stylesheet" href="css/build-demo.css?v=20261205c">
+  <link rel="stylesheet" href="css/build-demo.css?v=20261206b">
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
@@ -70,7 +70,6 @@
             <a class="btn btn-ghost" href="#concepts" data-concepts-link>Explore Our Work</a>
           </div>
           <a class="hero-new hero-in" style="--d:8" href="#featured" data-concepts-link><span class="pulse-dot" aria-hidden="true"></span>New: Vail &#8644; Beaver Creek 3D concept film</a>
-          <p class="support hero-in" style="--d:8">Serving developers, builders, and landowners across Colorado, with a focus on the mountain markets.</p>
         </div>
         <figure class="hero-art hero-vbc hero-in" style="--d:3" data-concepts>
           <a href="#featured" aria-label="Watch the Vail to Beaver Creek 3D concept film">
@@ -86,16 +85,18 @@
       <a class="scroll-cue" href="#build-demo" aria-label="Scroll to the next section"><span aria-hidden="true"></span></a>
     </section>
 
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track"><span class="t">Development advisory</span><span class="sep">&#10022;</span><span class="t o">Licensed sales</span><span class="sep">&#10022;</span><span class="t">AI-powered launches</span><span class="sep">&#10022;</span><span class="t o">Colorado statewide</span><span class="sep">&#10022;</span><span class="t">Concept to closing</span><span class="sep">&#10022;</span><span class="t o">Mountain markets</span><span class="sep">&#10022;</span><span class="t">Development advisory</span><span class="sep">&#10022;</span><span class="t o">Licensed sales</span><span class="sep">&#10022;</span><span class="t">AI-powered launches</span><span class="sep">&#10022;</span><span class="t o">Colorado statewide</span><span class="sep">&#10022;</span><span class="t">Concept to closing</span><span class="sep">&#10022;</span><span class="t o">Mountain markets</span><span class="sep">&#10022;</span></div>
-    </div>
-
     <!-- Build studio -->
     <section class="section section-tint hbd" id="build-demo" aria-labelledby="hbd-title">
-      <div class="wrap">
+      <div class="wrap hbd-head">
         <p class="eyebrow eyebrow-dark">Build studio</p>
-        <h2 id="hbd-title">Pick a home. Build it yourself.</h2>
-        <p class="lede-dark">Open any card, choose the home, the finish, the season and the light, and make your own short film. For a real project we work from your plans, then we market it, list it and sell it.</p>
+        <h2 id="hbd-title">Pick a home. <span class="hbd-hl">Build it yourself.</span></h2>
+        <p class="lede-dark">Choose the home, the finish, the season and the light, then record your own short film. For a real project, we build it from your plans, then market it, list it and sell it.</p>
+        <ul class="hbd-facts" aria-label="What the studio does">
+          <li><b>Live 3D</b>Every card builds in your browser</li>
+          <li><b>Your own photo</b>Never leaves your device</li>
+          <li><b>Wide, vertical, square</b>Ready for any channel</li>
+          <li><b>Free</b>No sign-up</li>
+        </ul>
       </div>
       <div class="hbd-studio" id="hbd-studio">
         <div class="hbd-cover" id="hbd-cover"><video data-bg muted loop playsinline preload="none" poster="assets/studio/cover.jpg" width="960" height="540" aria-label="Sample film: three mountain homes, in summer, fall and winter, built from an empty lot to a finished, landscaped home in the build studio"><source data-src="assets/studio/cover.mp4" type="video/mp4"></video><div><button type="button" class="btn btn-light" id="hbd-go">Open the build studio</button><p id="hbd-msg" role="status">Free to try. About 17 MB, best on Wi-Fi.</p></div></div>
@@ -119,17 +120,6 @@
       </div>
     </section>
 
-    <section class="section value vband" aria-labelledby="value-title">
-      <video class="vband-bg" data-bg muted loop playsinline preload="none" poster="assets/media/water-motion-poster.jpg" aria-hidden="true"><source data-src="assets/media/water-motion.mp4" type='video/mp4; codecs="avc1.640028"'><source data-src="assets/media/water-motion.webm" type="video/webm"></video>
-      <div class="wrap split">
-        <h2 id="value-title" class="rv">One connected path from site to sell-out.</h2>
-        <div class="rv">
-          <p class="lede-dark scrub">Strong marketing starts with understanding what buyers need. We connect market research, project presentation, inquiry follow-up, and licensed sales representation so your project has a clear path from initial interest to a closing conversation.</p>
-          <p class="vband-credit">Footage animated from a photo by Jeffrey Beall, CC BY 4.0.</p>
-        </div>
-      </div>
-    </section>
-
     <section class="section trio" aria-labelledby="trio-title">
       <div class="wrap">
         <p class="eyebrow eyebrow-dark rv">Why Harrison Development</p>
@@ -146,7 +136,7 @@
       <div class="backdrop" aria-hidden="true"><video data-bg muted loop playsinline preload="none" poster="assets/media/build-motion-poster.jpg" width="1280" height="720"><source data-src="assets/media/build-motion.mp4" type="video/mp4"><source data-src="assets/media/build-motion.webm" type="video/webm"></video></div>
       <div class="wrap">
         <p class="eyebrow eyebrow-dark rv">Services</p>
-        <h2 id="services-title" class="rv">Five services, one path from site to sell-out.</h2>
+        <h2 id="services-title" class="rv">Five services. One accountable team.</h2>
         <ol class="services">
           <li data-media="assets/media/nottingham-lake-avon.webp" class="rv">
             <span class="num" aria-hidden="true">01</span>
@@ -175,7 +165,7 @@
           <li data-media="assets/media/eagle-river-minturn-close.webp" class="rv featured">
             <span class="num" aria-hidden="true">05</span>
             <h3>New-Development Sales</h3>
-            <p>Showings, negotiations, contracts, and closing coordination through the brokerage arrangement described above. The sales side is what turns the marketing into closings.</p>
+            <p>Showings, negotiations, contracts and closing coordination, with Charles as your broker. The sales side is what turns the marketing into closings.</p>
           <p class="deliv"><span>You get</span> Showings, negotiations, contracts and closing coordination, handled by Charles himself.</p>
           </li>
         </ol>

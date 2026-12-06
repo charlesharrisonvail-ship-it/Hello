@@ -721,3 +721,5 @@ html.motion-paused .vbc-phone{animation:none}
 .foot-clean #footContact{line-height:1.9}
 .foot-base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:28px;padding-top:18px;border-top:1px solid rgba(238,241,243,.1)}
 .foot-base a{color:inherit}
+.featured .featured-note{background:transparent;border-left-color:rgba(14,17,20,.35);color:#3A434B;max-width:none}
+.featured .featured-note a{color:inherit}
