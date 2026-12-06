@@ -18,7 +18,7 @@
   <link rel="icon" href="assets/brand/hd-favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=20261206a">
+  <link rel="stylesheet" href="css/styles.css?v=20261206b">
   <link rel="stylesheet" href="css/motion3.css?v=20261124a">
   <link rel="stylesheet" href="css/build-demo.css?v=20261205c">
 </head>
@@ -218,7 +218,7 @@
       <div class="wrap">
         <p class="eyebrow eyebrow-dark rv">Concept studies</p>
         <h2 id="concepts-title" class="rv">How we would launch a project.</h2>
-        <p class="lede-dark rv">Two more concept studies, built by Charles Harrison from public information, to show how we think about a launch. Scroll inside each preview, or press play.</p>
+        <p class="lede-dark rv">Two more concept studies, built by Charles Harrison from public information, to show how we think about a launch. Scroll inside each preview, or press play. Below them is a sales tool for new construction that you can try yourself.</p>
         <p class="disclaimer rv"><strong>Not client work.</strong> These are independent concept studies prepared on public information. Harrison Development and EpiVail are not engaged by, affiliated with, or endorsed by the Town of Avon, the Town of Eagle, the Town of Minturn, Vail Resorts, the U.S. Forest Service, or any owner, developer, architect or agency, and do not represent these projects. No homes are offered for sale or rent here.</p>
 
         <!-- Motion Prompt #152 Zoom on scroll: the concept page grows to fill the window -->
@@ -290,6 +290,29 @@
               <li>Application, lottery and move-in support designed to work for either rentals or sales.</li>
             </ol>
             <p class="study-cta"><a href="#contact">Ask about this study</a></p>
+          </div>
+        </article>
+        <article class="study study-flip" id="residence-explorer" aria-labelledby="study-rx">
+          <div class="study-media rv">
+            <div class="rx-promo">
+              <video class="rx-video rx-video-4x5" data-bg muted loop playsinline preload="none" poster="assets/explorer/residence-explorer-promo-4x5-poster.jpg?v=20261206b" width="720" height="900" aria-label="A 40-second tour of the Residence Explorer in the Harrison Development frame: the home at dusk, the roof lifting away level by level, room details, and the grounds with a Siloam stone wall and wildflower meadow. The home is a sample.">
+                <source data-src="assets/explorer/residence-explorer-promo-4x5.mp4?v=20261206b" type='video/mp4; codecs="avc1.640028"'><source data-src="assets/explorer/residence-explorer-promo-4x5.webm?v=20261206b" type="video/webm">
+              </video>
+            </div>
+            <p class="media-note">Sample home and demonstration data. 3D assets: Poly Haven (CC0); velvet sofa by Eric Chadwick / Khronos (CC BY 4.0).</p>
+            <button type="button" class="rx-open" data-rx-open>Explore the residence in 3D <span aria-hidden="true">&#8599;</span></button>
+          </div>
+          <div class="study-copy rv">
+            <p class="kicker">A sales tool for new construction</p>
+            <h3 id="study-rx">Residence Explorer</h3>
+            <p class="record"><strong>What it is.</strong> A 3D model of a home, built from the builder&rsquo;s plans, that buyers can walk before it is framed. The home shown here is a sample; its rooms and square footage are demonstration data.</p>
+            <h4>What a buyer can do</h4>
+            <ol class="concept-list">
+              <li>Pick a level. The roof lifts away and that floor opens, furnished and lit.</li>
+              <li>Tap a room for its size, the way it faces, its features and a view from inside, in square feet or square meters.</li>
+              <li>Fly out to the grounds to see the hardscape and planting, then request a consultation from any room.</li>
+            </ol>
+            <p class="study-cta"><a href="#contact">Ask about an explorer for your project</a></p>
           </div>
         </article>
       </div>
@@ -616,11 +639,16 @@
 
   <button type="button" class="motion-toggle" id="motionToggle" aria-pressed="false" hidden>Pause motion</button>
 
-  <script src="js/config.js?v=20261206a"></script>
-  <script src="js/main.js?v=20261206a"></script>
+  <div class="rx" id="rxView" role="dialog" aria-modal="true" aria-label="Residence Explorer, a sample home in 3D" hidden>
+    <button type="button" class="rx-close" id="rxClose">Close the explorer <span aria-hidden="true">&times;</span></button>
+    <iframe id="rxFrame" title="Residence Explorer, a sample home in 3D" allow="fullscreen"></iframe>
+  </div>
+  <script src="js/config.js?v=20261206b"></script>
+  <script src="js/main.js?v=20261207a"></script>
   <script src="js/motion3.js?v=20261124a"></script>
   <script src="js/eva-chat.js?v=20261124a" defer></script>
   <script src="js/build-demo.js?v=20261205b" defer></script>
+  <script src="js/explorer.js?v=20261206b" defer></script>
   <script type="module" src="js/terrain.js?v=20261202a"></script>
 </body>
 </html>
