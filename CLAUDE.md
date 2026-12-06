@@ -45,6 +45,7 @@ and the site is plain HTML.
 - `tools/browser-harness/` — free Windows setup notes for Browser Harness (browser-use/browser-harness, MIT; lets Claude Code drive Charles's own logged-in Chrome); telemetry and recordings off; paid Browser Use Cloud skipped; source is not vendored
 - `tools/lucide/` — setup notes for Lucide (lucide-icons/lucide, ISC, free; 2,098 line icons for websites — inline SVG for the plain-HTML sites, `lucide-react` for React); no brand logos; its MCP server is waitlist-only; source is not vendored
 - `tools/hd-architecture/` — Windows install script and notes for the HD architecture tools: Pascal Editor, the Revit MCP server and Revit add-in (mcp-servers-for-revit, MIT, v1.0.0; **Revit itself is Autodesk's paid software and is not installed**), and the concept-design engine's Python packages; Revit source is not vendored
+- `tools/img2threejs/` — free Windows setup notes for img2threejs (img2threejs/img2threejs, Apache-2.0; Claude Code skill that rebuilds an object from one photo as a procedural Three.js model); installed on Charles's PC, source is not vendored
 - `is-this-for-you-script.md` — script for the Lead to Keys screening video
 
 ## Conventions
