@@ -63,3 +63,4 @@ Built 2026-11-08 in `harrison-development/` (static preview, not deployed).
 - 2026-11-21: Charles removed every "Real estate brokerage services provided through Epique Realty" line (hero band, footer, services, privacy). "I provide the services." Credentials, exact: "Charles Harrison, MRP, RSPS / Area Leader - Epique Colorado / Owner, CEO Harrison Development" (About, footer "Led by", structured data). This replaces the 2026-11-18 title.
 
 - 2026-12-02: Charles wants the Vail ⇄ Beaver Creek 3D concept near the top. It now has its own section (#featured) right under the hero/ticker, plus a pulsing yellow "New" link in the hero. The Concepts section holds the other two studies.
+- 2026-12-06: Charles still found it too low, so the Beaver Creek film now plays in the hero itself (right side, replacing the Red Mountain Ranch laptop shot). Red Mountain Ranch stays in Concepts.
