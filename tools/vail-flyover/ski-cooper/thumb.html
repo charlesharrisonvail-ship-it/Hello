@@ -44,10 +44,10 @@
  .tag{position:absolute;left:48px;bottom:34px;background:rgba(10,30,60,.72);color:#fff;font:700 24px Inter;padding:11px 22px;border-radius:40px;border:2px solid rgba(255,255,255,.4)}
  .badge{position:absolute;right:48px;bottom:34px;background:#e8352b;color:#fff;font:800 28px Inter;padding:12px 24px;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.4)}</style></head>
 <body>
-<div class="ov"><h1>Purgatory</h1><h2>Front side, back side and home</h2></div>
-<div class="tag">Charles Harrison - Mountain Area Leader Epique Colorado</div><div class="badge">▶ 5.9 miles</div>
+<div class="ov"><h1>Ski Cooper</h1><h2>Where the 10th Mountain Division trained</h2></div>
+<div class="tag">Charles Harrison - Mountain Area Leader Epique Colorado</div><div class="badge">▶ 4.0 miles</div>
 <div id="shade"></div>
-<div class="pin">📍 Durango, Colorado</div><div id="steps"></div><div class="brand" id="brand"><div>Charles Harrison - Epique Realty Vail</div></div>
+<div class="pin">📍 Leadville, Colorado</div><div id="steps"></div><div class="brand" id="brand"><div>Charles Harrison - Epique Realty Vail</div></div>
 <div class="legend" id="legend"><div><i style="background:#e8352b"></i>Ski route</div><div><i style="background:#ffb21a"></i>Gondola</div></div><div id="runs"></div><div id="labels"></div><div id="titles"></div><div id="pins"></div><div id="prog"><div class="pl">Base Village</div><div class="track"><div id="pfill"></div><div id="pdot"></div><div id="pmile"></div></div><div class="pr">Base Village</div></div>
 <script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
 <script type="module">
@@ -227,14 +227,13 @@ function cr(arr,f){let i=0;while(i<KF.length-2&&f>KF[i+1])i++;
   const p0=arr[Math.max(0,i-1)],p1=arr[i],p2=arr[i+1],p3=arr[Math.min(arr.length-1,i+2)],c=new THREE.Vector3(),t=u,t2=t*t,t3=t2*t;
   for(const a of ['x','y','z']) c[a]=0.5*((2*p1[a])+(-p0[a]+p2[a])*t+(2*p0[a]-5*p1[a]+4*p2[a]-p3[a])*t2+(-p0[a]+3*p1[a]-3*p2[a]+p3[a])*t3);return c;}
 // place labels: [name, [e,n], height above ground, windows, big]
-const LB=[['Purgatory Village',[2093,2052],70,[[0,1]],1],['Hermosa Park',[-416, 2681],60,[[0,1]],1],['Top · 10,548 ft',[24, 993],60,[[0,1]],1]];
+const LB=[["Ski Cooper Base", [2093, 2052], 60, [[0, 1]], 1], ["Top of Piney Basin · 11,742 ft", [3516, 914], 60, [[0, 1]], 1]];
 const lbox=document.getElementById('labels');
 const lels=LB.map(([t,,,,big])=>{const d=document.createElement('div');d.className='lbl'+(big===1?' big':'');d.textContent=t;if(big>1){d.className='lbl stem';d.innerHTML=t+`<div class=st style=height:${big===3?170:70}px></div><div class=dot></div>`;}lbox.appendChild(d);return d;});
-const ST=[[335,528,'<b>①</b> START at Gondola Square: Wild Blue Gondola, first stage'],[538,943,'<b>②</b> Wild Blue Gondola on up to Sunshine Peak, 10,367 feet'],
- [953,1338,'<b>③</b> Ski Sideburn, Sunset and Rainbow over to Thunderhead'],[1348,1835,"<b>④</b> Ski Heavenly Daze, Jess' Cut Off and Stampede home to the FINISH at Gondola Square"]];
+const ST=[[335, 565, "<b>①</b> START at Ski Cooper's base: 10th Mountain Chair up to 11,693 feet"], [570, 875, "<b>②</b> Ski Burnout down to Piney Basin"], [880, 1100, "<b>③</b> Piney Basin Triple up to 11,742 feet"], [1105, 1835, "<b>④</b> Ski Trail's End home to the FINISH"]];
 const sbox=document.getElementById('steps');
 const sels=ST.map(([a,b,h])=>{const d=document.createElement('div');d.className='step';d.innerHTML=h;sbox.appendChild(d);return d;});
-const T=[[14,140,'Steamboat','Gondola Square to the top and home'],[1950,2100,'Steamboat Springs.','Wild Blue Gondola to 10,367 feet and home, about 6.4 miles',true]];
+const T=[[14, 140, "Ski Cooper", "Where the 10th Mountain Division trained"], [1950, 2100, "Ski Cooper.", "10th Mountain and Piney Basin to 11,742 feet, about 4.0 miles", true]];
 const SYM={easy:['●','#3fbf5a'],novice:['●','#3fbf5a'],intermediate:['■','#2f8cff'],advanced:['◆','#111'],expert:['◆◆','#111'],freeride:['◆◆','#111']};
 const RUNS=[];{const seen=new Set();for(const [n,d,e,nn] of await (await fetch('runs_lbl.json')).json()){
   const nm=n.replace(/ - (Upper|Lower|Middle|East|West)$/,'');if(seen.has(nm))continue;seen.add(nm);
@@ -283,7 +282,7 @@ window.renderFrame=F=>{const f=F*BASE/TOTAL;
     const v=v3(c[0],c[1],elev(c[0],c[1])+hh).project(cam);
     lels[i].style.left=((v.x+1)/2*1080)+'px'; lels[i].style.top=((1-v.y)/2*1920)+'px'; lels[i].style.opacity=v.z<1?o:0;});
 };
-const SHOW=['Purgatory Village','Hermosa Park','Top · 10,548 ft'];
+const SHOW=["Ski Cooper Base", "Top of Piney Basin · 11,742 ft"];
 window.thumb=(P,T)=>{cam.position.set(P[0],P[2],-P[1]);cam.lookAt(new THREE.Vector3(T[0],T[2],-T[1]));
   TREECH.forEach(c=>{c.m.visible=false;});cam.updateMatrixWorld();reveal(99999);LIFTS.forEach(l=>l(600));
   OVM.forEach(m=>{m.visible=true;m.material.opacity=1;});HM.visible=false;renderer.render(scene,cam);
