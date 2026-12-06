@@ -20,7 +20,9 @@ and the site is plain HTML.
   - `recruitment-outreach.md` — agent recruitment emails, DMs, SMS, call scripts, and sequences
   - `linkedin-content.md` — LinkedIn posts, content calendars, and carousel/Reel concepts
   - `lofty-crm.md` — Lofty contacts, tiers, tags, recruit pipeline stages, and follow-up tasks
+  - `seller-lead-desk.md` — seller call list from MLS expired, cancelled and withdrawn listings, owners matched in Lofty; `/leads` runs it
 - `.claude/skills/linkedin-optimizer/` — LinkedIn analytics and profile optimization
+- `.claude/skills/ski-resort-reel/` — EpiVail's viral all-winter 3D ski resort flyover reels (format, rules, pipeline, realistic 3D trees, Lofty thumbnail, caption)
 - `.claude/skills/harrison-development/` — brand card for Harrison Development: official logos, colors, type, voice, site and publishing steps, and Charles's standing rules
 - `.claude/skills/` also holds five general skills from ComposioHQ/awesome-claude-skills (commit `be2a406`, Apache-2.0): `lead-research-assistant`, `content-research-writer`, `competitive-ads-extractor`, `meeting-insights-analyzer`, `domain-name-brainstormer`. They are third-party and brand-neutral; EpiVail and AiRE Estate rules in this file still govern anything they produce.
 - `.claude/skills/` also holds all 20 skills from emilkowalski/skills (commit `64eb3de`, MIT, license copied into each folder) — design engineering, animation and UI craft: `apple-design`, `animate`, `animate-expo`, `animation-performance`, `animation-vocabulary`, `ask-emil`, `ask-sonner`, `break-ui`, `choreograph`, `emil-design-eng`, `find-animation-opportunities`, `gestures`, `improve-animations`, `learn-taste`, `mobile-native`, `pick-ui-library`, `prototype`, `remove-animations`, `review-animations`, `write-swift`. They are third-party and brand-neutral; the brand rules in this file still govern anything they produce
@@ -44,6 +46,8 @@ and the site is plain HTML.
 - `tools/browser-harness/` — free Windows setup notes for Browser Harness (browser-use/browser-harness, MIT; lets Claude Code drive Charles's own logged-in Chrome); telemetry and recordings off; paid Browser Use Cloud skipped; source is not vendored
 - `tools/lucide/` — setup notes for Lucide (lucide-icons/lucide, ISC, free; 2,098 line icons for websites — inline SVG for the plain-HTML sites, `lucide-react` for React); no brand logos; its MCP server is waitlist-only; source is not vendored
 - `tools/hd-architecture/` — Windows install script and notes for the HD architecture tools: Pascal Editor, the Revit MCP server and Revit add-in (mcp-servers-for-revit, MIT, v1.0.0; **Revit itself is Autodesk's paid software and is not installed**), and the concept-design engine's Python packages; Revit source is not vendored
+- `tools/img2threejs/` — free Windows setup notes for img2threejs (img2threejs/img2threejs, Apache-2.0; Claude Code skill that rebuilds an object from one photo as a procedural Three.js model); installed on Charles's PC, source is not vendored
+- `tools/vail-flyover/` — free Windows notes for a Google-Earth-style 3D flyover reel of the Vail Valley (Blender + BlenderGIS + QGIS, public-domain USGS terrain and USDA NAIP imagery) plus the EpiVail reel copy; Google Earth Studio is not used because Google bars its footage from business promotion
 - `is-this-for-you-script.md` — script for the Lead to Keys screening video
 
 ## Conventions
