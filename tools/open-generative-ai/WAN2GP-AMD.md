@@ -145,3 +145,8 @@ Generative AI's notes in this folder's README.)
 Use the build-film prompts in
 `harrison-development/docs/social/build-films/higgsfield-prompt.md`, one stage
 at a time: short clips, each starting where the last one ended.
+
+## 8. First real job: the Build Studio cinematic pass
+
+The clip, the stills, the settings and the prompt are in
+`harrison-development/docs/social/build-films/wan2gp-input/`. Start with its Path A.
