@@ -14,9 +14,11 @@
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
 .note{max-width:1200px;margin:0 auto;padding:14px 16px;font-size:14px;color:var(--soft);text-align:center;border-bottom:1px solid rgba(238,241,243,.08)}
-.l2l{position:relative;width:100%;height:min(92vh,1080px);min-height:560px;overflow:hidden;background:var(--bg);touch-action:pan-y;user-select:none;-webkit-user-select:none}
-.l2l img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 50%;pointer-events:none;-webkit-user-drag:none}
-.l2l .photo{clip-path:inset(0 0 0 var(--x,50%))}
+.l2l{position:relative;width:100%;height:min(92vh,56.25vw,1080px);min-height:520px;overflow:hidden;background:var(--bg);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.l2l .layer{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.l2l .layer.ph{clip-path:inset(0 0 0 var(--x,50%))}
+.l2l img{position:absolute;left:17%;top:50%;width:100%;height:auto;transform:translateY(-50%);-webkit-user-drag:none}
+.l2l .shade{position:absolute;inset:auto 0 0 0;height:34%;background:linear-gradient(0deg,rgba(16,19,23,.7),rgba(16,19,23,0));pointer-events:none}
 .l2l .scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,19,23,.92) 0%,rgba(16,19,23,.62) 32%,rgba(16,19,23,0) 58%);pointer-events:none}
 .l2l .copy{position:absolute;left:max(16px,6vw);top:50%;transform:translateY(-50%);max-width:min(560px,44vw);pointer-events:none}
 .kicker{margin:0;font:500 14px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--soft)}
@@ -35,15 +37,17 @@ h1{font-family:var(--serif);font-weight:300;font-size:clamp(2.4rem,4.6vw,4rem);l
 .grip svg{width:20px;height:20px;stroke:var(--ink);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .tag{position:absolute;bottom:28px;font:500 14px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--soft);pointer-events:none;transition:opacity .3s}
 .tag.l{left:max(16px,6vw)}.tag.r{right:max(16px,3vw);color:#EEF1F3;text-shadow:0 1px 8px rgba(0,0,0,.5)}
-.cap{position:absolute;right:max(16px,3vw);top:24px;font-size:14px;line-height:1.4;color:#EEF1F3;text-align:right;text-shadow:0 1px 10px rgba(0,0,0,.55);pointer-events:none}
+.cap{position:absolute;right:max(16px,3vw);bottom:26px;margin:0;font-size:14px;line-height:1.4;color:#EEF1F3;text-align:right;text-shadow:0 1px 10px rgba(0,0,0,.55);pointer-events:none}
 .cap b{display:block;font:400 17px/1.3 var(--serif);letter-spacing:-.01em}
 @media (max-width:820px){
   .l2l{height:62vh;min-height:420px}
-  .l2l img{object-position:60% 50%}
+  .l2l img{left:50%;top:0;width:auto;height:100%;transform:translateX(-52%)}
   .l2l .scrim{background:linear-gradient(0deg,rgba(16,19,23,.55),rgba(16,19,23,0) 40%)}
   .l2l .copy{display:none}
   .mcopy{display:block!important;padding:36px 16px 48px}
-  .cap{top:16px}
+  .cap{bottom:16px;font-size:14px}
+  .cap b{font-size:15px}
+  .tag.l{display:none}
   .tag{bottom:18px}
 }
 .mcopy{display:none}
@@ -54,8 +58,9 @@ h1{font-family:var(--serif);font-weight:300;font-size:clamp(2.4rem,4.6vw,4rem);l
 <p class="note">Preview only, not on harrisondev.org. Drag the line, or tab to it and use the arrow keys.</p>
 
 <section class="l2l" id="l2l" style="--x:50%">
-  <img class="line" src="line.webp" alt="Line drawing of the Eagle River Residence, a mountain modern home in a spruce and aspen forest." width="1920" height="1080">
-  <img class="photo" src="photo.webp" alt="The same home rendered in daylight: cedar siding, a stone chimney, a black metal roof and tall glass." width="1920" height="1080">
+  <div class="layer"><img class="line" src="line.webp" alt="Line drawing of the Eagle River Residence, a mountain modern home in a spruce and aspen forest." width="1920" height="1080"></div>
+  <div class="layer ph"><img class="photo" src="photo.webp" alt="The same home rendered in daylight: cedar siding, a stone chimney, a black metal roof and tall glass." width="1920" height="1080"></div>
+  <div class="shade" aria-hidden="true"></div>
   <div class="scrim" aria-hidden="true"></div>
   <div class="copy">
     <p class="kicker">Harrison Development</p>
@@ -65,7 +70,6 @@ h1{font-family:var(--serif);font-weight:300;font-size:clamp(2.4rem,4.6vw,4rem);l
   </div>
   <p class="cap" aria-hidden="true"><b>Eagle River Residence</b>Sample home &middot; original concept<br>&copy; Harrison Development</p>
   <span class="tag l" aria-hidden="true">The plan</span>
-  <span class="tag r" aria-hidden="true">The home</span>
   <div class="handle" id="handle" role="slider" tabindex="0" aria-label="Compare the line drawing with the finished home" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% finished home">
     <span class="grip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span>
   </div>
