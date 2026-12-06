@@ -34,7 +34,7 @@
   }
   if (foot) {
     var parts = [];
-    if (c.phone) parts.push(esc(c.phone));
+    if (c.phone) parts.push('<a href="tel:' + esc(c.phone.replace(/[^\d+]/g, "")) + '">' + esc(c.phone) + "</a>");
     if (c.email) parts.push('<a href="mailto:' + esc(c.email) + '">' + esc(c.email) + "</a>");
     foot.innerHTML = parts.length ? parts.join("<br>") : "Contact details will appear here once confirmed.";
   }
