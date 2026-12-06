@@ -124,6 +124,36 @@ results, clients, testimonials or production numbers.
 - The site is hidden from search engines until Charles says to list it.
 - Work on a branch and merge through a pull request when he asks.
 
+## Architecture, 3D and concept design tools
+
+Added at Charles's request on 2026-12-05. Setup, costs and source commits are in
+`tools/hd-architecture/README.md`. Use them for developer and landowner pitches,
+project concept pages and site visuals.
+
+| Need | Use |
+|---|---|
+| Turn a brief or room list into floor plans, elevations, a section (DXF/PDF), a furnished 3D model in one HTML file and an area schedule | `architectural-concept-design` skill (free, local Python engine) |
+| An editable 3D building or room model with a shareable editor link, or a renovation "what if" | `pascal-3d` skill with the `pascal-hosted` MCP (free account) |
+| Will this sofa, bed or table fit the room | `furniture-fit` skill |
+| Pascal's AI designer generating a whole building from a brief | `pascal-architect` skill. **Spends Pascal credits: ask Charles first** |
+| Read or edit a real Revit project (levels, rooms, walls, takeoffs) | Revit MCP (`mcp-server-for-revit`). Needs Autodesk Revit, which is paid; ask before any spend |
+
+HD rules for anything these tools make:
+
+- **Concept aids only.** Label drawings, models and schedules as concept studies.
+  They are not surveys, engineering, construction documents or permit sets, and
+  never say otherwise.
+- **Never call Charles an architect**, and don't call the output "architectural
+  services". He does development advisory and project sales; landscape architecture
+  stays in About only. "Concept plan" and "massing study" are fine.
+- Named-project work (a real parcel, developer or client) follows **Private pitch
+  work** below: build outside this public repo, never commit it, and never put it in
+  a hosted Pascal project shared publicly without his say.
+- On the site, embed a Pascal scene or the concept model only with his approval,
+  in the HD dark look, with motion that stops for reduced motion and Pause motion.
+- Never invent site facts (boundaries, north, setbacks, zoning limits). Ask, or
+  mark them as placeholders.
+
 ## Private pitch work
 
 Pitch packages and prototypes for named projects (for example Edwards River Park

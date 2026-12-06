@@ -19,6 +19,8 @@
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css?v=20261206a">
+  <link rel="stylesheet" href="css/motion3.css?v=20261124a">
+  <link rel="stylesheet" href="css/build-demo.css?v=20261205c">
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
@@ -217,12 +219,53 @@
       </div>
     </section>
 
+    <!-- Build studio -->
+    <section class="section section-tint hbd" id="build-demo" aria-labelledby="hbd-title">
+      <div class="wrap">
+        <p class="eyebrow eyebrow-dark">Build studio</p>
+        <h2 id="hbd-title">Pick a home. Build it yourself.</h2>
+        <p class="lede-dark">Open any card, choose the home, the finish, the season and the light, and make your own short film. For a real project we work from your plans, then we market it, list it and sell it.</p>
+      </div>
+      <div class="hbd-studio" id="hbd-studio">
+        <div class="hbd-cover" id="hbd-cover"><video data-bg muted loop playsinline preload="none" poster="assets/studio/cover.jpg" width="960" height="540" aria-label="Sample film: three mountain homes, in summer, fall and winter, built from an empty lot to a finished, landscaped home in the build studio"><source data-src="assets/studio/cover.mp4" type="video/mp4"></video><div><button type="button" class="btn btn-light" id="hbd-go">Open the build studio</button><p id="hbd-msg" role="status">Free to try. About 17 MB, best on Wi-Fi.</p></div></div>
+      </div>
+      <div class="wrap">
+        <div class="hbd-real">
+          <h3>Have a real project?</h3>
+          <p>Your home, finishes, landscape and site, in wide, vertical and square, with your project&rsquo;s name and no sample watermark.</p>
+          <div class="hbd-acts"><a class="btn btn-light" href="#contact" data-hbd-cta>Discuss a real project</a><a class="hbd-tel" href="tel:+19709040600">Charles Harrison 970.904.0600</a><a class="hbd-tel" href="mailto:charlesharrison@epique.me">charlesharrison@epique.me</a></div>
+        </div>
+        <div class="hbd-path">
+          <h3>One team, start to finish</h3>
+          <ol>
+            <li><b>Show it</b>Films and images made from your plans, before the home is framed.</li>
+            <li><b>Market it</b>The project&rsquo;s identity, website, launch and inquiry follow-up.</li>
+            <li><b>List it</b>Pricing recommendations, the listing and showings.</li>
+            <li><b>Sell it</b>Negotiation, contracts and closing, handled by Charles.</li>
+          </ol>
+        </div>
+        <p class="hbd-legal">Conceptual renderings of sample homes. No home shown is offered for sale. &copy; 2026 Harrison Development. All rights reserved.</p>
+      </div>
+    </section>
+
     <section class="section" id="concepts" aria-labelledby="concepts-title" data-concepts>
       <div class="wrap">
         <p class="eyebrow eyebrow-dark rv">Concept studies</p>
         <h2 id="concepts-title" class="rv">How we would launch a project.</h2>
         <p class="lede-dark rv">Two more concept studies, built by Charles Harrison from public information, to show how we think about a launch. Scroll inside each preview, or press play.</p>
         <p class="disclaimer rv"><strong>Not client work.</strong> These are independent concept studies prepared on public information. Harrison Development and EpiVail are not engaged by, affiliated with, or endorsed by the Town of Avon, the Town of Eagle, the Town of Minturn, Vail Resorts, the U.S. Forest Service, or any owner, developer, architect or agency, and do not represent these projects. No homes are offered for sale or rent here.</p>
+
+        <!-- Motion Prompt #152 Zoom on scroll: the concept page grows to fill the window -->
+        <div class="zstage" data-zoom>
+          <div class="zstage-pin">
+            <p class="zstage-kicker">Concept study 01 &middot; Eagle, Colorado</p>
+            <figure class="zstage-frame">
+              <img src="assets/concepts/red-mountain-ranch-hero.webp" width="1440" height="900" loading="lazy" alt="The Red Mountain Ranch concept page: Home, on the Eagle River, over a photograph of the river and a steel bridge.">
+              <p class="zstage-head" aria-hidden="true">Red Mountain Ranch</p>
+            </figure>
+            <p class="zstage-cap">From the public record to a launch plan. Keep scrolling.</p>
+          </div>
+        </div>
 
         <article class="study study-flip" aria-labelledby="study-rmr">
           <div class="study-media rv">
@@ -243,6 +286,7 @@
               </figure>
             </div>
             <p class="media-note">Photographs: Jeffrey Beall, CC BY 4.0, via Wikimedia Commons.</p>
+            <button type="button" class="cv-open" data-cv="rmr" hidden>Open this concept <span aria-hidden="true">&#8599;</span></button>
           </div>
           <div class="study-copy rv">
             <p class="kicker">A planned riverfront neighborhood in Eagle</p>
@@ -267,6 +311,7 @@
               </div>
             </div>
             <p class="media-note">Scroll the preview. Photographs: Jeffrey Beall, CC BY 4.0, via Wikimedia Commons.</p>
+            <button type="button" class="cv-open" data-cv="dowd" hidden>Open this concept <span aria-hidden="true">&#8599;</span></button>
           </div>
           <div class="study-copy rv">
             <p class="kicker">Planned community housing on the Eagle River near Avon</p>
@@ -352,10 +397,10 @@
           <p class="report-flag">Sample report &middot; demonstration data, not a real project or real results</p>
           <div class="report-head"><b>Weekly sales report</b><span>Example Ridge Townhomes &middot; Week 6</span></div>
           <dl class="report-kpis">
-            <div><dt>New inquiries</dt><dd>14</dd></div>
-            <div><dt>Qualified</dt><dd>6</dd></div>
-            <div><dt>Showings</dt><dd>4</dd></div>
-            <div><dt>Interest list</dt><dd>38</dd></div>
+            <div><dt>New inquiries</dt><dd data-count="14">14</dd></div>
+            <div><dt>Qualified</dt><dd data-count="6">6</dd></div>
+            <div><dt>Showings</dt><dd data-count="4">4</dd></div>
+            <div><dt>Interest list</dt><dd data-count="38">38</dd></div>
           </dl>
           <div class="report-cols">
             <div><h4>What buyers asked</h4><ul><li>HOA dues and what they cover</li><li>Garage and storage sizes</li><li>Bus route to the ski area</li></ul></div>
@@ -526,26 +571,26 @@
     </section>
   </main>
 
+  <!-- Motion Prompt #161 View transition: a concept preview grows into this detail view -->
+  <div class="cv" id="conceptView" role="dialog" aria-modal="true" aria-labelledby="cv-title" hidden>
+    <div class="wrap cv-inner">
+      <button type="button" class="cv-back"><span aria-hidden="true">&larr;</span> Back to concepts</button>
+      <div class="cv-hero"><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></div>
+      <div class="cv-body"></div>
+    </div>
+  </div>
+
   <footer class="site-footer">
-    <div class="wrap footer-grid">
+    <div class="wrap footer-grid foot-clean">
       <div>
         <img class="foot-logo" src="assets/brand/official/hd-logo-horizontal.png" alt="Harrison Development logo: an HD monogram over a mountain range. Development Advisory and Project Sales." width="1200" height="400" loading="lazy">
-        <p class="foot-brand">Harrison Development</p>
-        <p>Development Advisory &amp; Project Sales</p>
-        <p class="small-light">Mountain-market expertise. Intelligent marketing. Strategic sales.</p>
       </div>
       <div>
-        <p class="foot-h">Service area</p>
-        <p id="serviceArea">Colorado statewide, with a focus on the mountain markets</p>
-        <p class="foot-h">Contact</p>
+        <p class="foot-name">Charles Harrison, MRP, RSPS</p>
+        <p class="small-light">Area Leader - Epique Colorado<br>Owner, CEO Harrison Development</p>
+      </div>
+      <div>
         <p id="footContact"></p>
-      </div>
-      <div>
-        <p class="foot-h">Led by</p>
-        <p>Charles Harrison, MRP, RSPS<br>Area Leader - Epique Colorado<br>Owner, CEO Harrison Development</p>
-        <p class="foot-h">Legal</p>
-        <p><a href="privacy.html">Privacy notice</a></p>
-        <p class="small-light">&copy; 2026 Harrison Development. All rights reserved. Concept studies, films, images and written materials on this site are the property of Harrison Development and may not be copied or reused without written permission.</p>
       </div>
       <div class="foot-more">
         <p class="foot-h">More from Charles Harrison</p>
@@ -565,12 +610,16 @@
         </ul>
       </div>
     </div>
+    <div class="wrap foot-base small-light"><span>&copy; 2026 Harrison Development. All rights reserved.</span><a href="privacy.html">Privacy</a></div>
   </footer>
 
   <button type="button" class="motion-toggle" id="motionToggle" aria-pressed="false" hidden>Pause motion</button>
 
   <script src="js/config.js?v=20261206a"></script>
   <script src="js/main.js?v=20261206a"></script>
-  <script type="module" src="js/terrain.js?v=20261206a"></script>
+  <script src="js/motion3.js?v=20261124a"></script>
+  <script src="js/eva-chat.js?v=20261124a" defer></script>
+  <script src="js/build-demo.js?v=20261205b" defer></script>
+  <script type="module" src="js/terrain.js?v=20261202a"></script>
 </body>
 </html>

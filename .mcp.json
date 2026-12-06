@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pascal-hosted": {
+      "type": "http",
+      "url": "https://editor.pascal.app/api/mcp"
+    }
+  }
+}

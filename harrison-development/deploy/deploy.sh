@@ -33,17 +33,28 @@ INQ=$(curl -sS "$API/storage/kv/namespaces?per_page=100" | python3 -I -c "import
 if [ -z "$INQ" ]; then
   INQ=$(curl -sS -X POST "$API/storage/kv/namespaces" -H 'Content-Type: application/json' --data "{\"title\":\"$NAME-inquiries\"}" | python3 -I -c "import sys,json; print(json.load(sys.stdin)['result']['id'])")
 fi
-# 4. Upload every file in one bulk request (base64)
-python3 -I - "$DIST" > "$DIST.bulk.json" <<'PY'
+# 4. Upload in batches (base64): Cloudflare takes 100 MB per bulk request. Pages go last,
+#    so a page is never live before its films, styles and scripts.
+python3 -I - "$DIST" "$DIST.bulk" <<'PY'
 import sys,os,json,base64
-root=sys.argv[1]; out=[]
+root,out=sys.argv[1:3]; files=[]
 for d,_,fs in os.walk(root):
     for f in fs:
-        p=os.path.join(d,f); k=os.path.relpath(p,root).replace(os.sep,'/')
-        out.append({"key":k,"value":base64.b64encode(open(p,'rb').read()).decode(),"base64":True})
-json.dump(out,sys.stdout)
+        p=os.path.join(d,f); files.append((os.path.relpath(p,root).replace(os.sep,'/'),p))
+files.sort(key=lambda x:(x[0].endswith('.html'),x[0]))
+batch=[]; size=0; n=0
+def flush():
+    global batch,size,n
+    if batch: json.dump(batch,open(f'{out}.{n:03d}.json','w')); n+=1; batch=[]; size=0
+for k,p in files:
+    v=base64.b64encode(open(p,'rb').read()).decode()
+    if size+len(v)>40_000_000 or (k.endswith('.html') and batch and not batch[-1]['key'].endswith('.html')): flush()
+    batch.append({"key":k,"value":v,"base64":True}); size+=len(v)
+flush()
 PY
-curl -sS -X PUT "$API/storage/kv/namespaces/$NS/bulk" -H 'Content-Type: application/json' --data-binary @"$DIST.bulk.json" | python3 -I -c "import sys,json; d=json.load(sys.stdin); assert d['success'], d; print('files uploaded')"
+for F in "$DIST".bulk.*.json; do
+  curl -sS -X PUT "$API/storage/kv/namespaces/$NS/bulk" -H 'Content-Type: application/json' --data-binary @"$F" | python3 -I -c "import sys,json; d=json.load(sys.stdin); assert d['success'], d; r=d.get('result') or {}; assert not r.get('unsuccessful_keys'), r; print('batch uploaded')"
+done
 # 5. Worker script with the KV binding, then the workers.dev route
 META="{\"main_module\":\"worker.js\",\"compatibility_date\":\"2025-01-01\",\"bindings\":[{\"type\":\"kv_namespace\",\"name\":\"SITE\",\"namespace_id\":\"$NS\"},{\"type\":\"kv_namespace\",\"name\":\"INQ\",\"namespace_id\":\"$INQ\"}],\"keep_bindings\":[\"secret_text\"]}"
 curl -sS -X PUT "$API/workers/scripts/$NAME" -F "metadata=$META;type=application/json" -F "worker.js=@deploy/worker.js;type=application/javascript+module" | python3 -I -c "import sys,json; d=json.load(sys.stdin); assert d['success'], d; print('worker deployed')"
@@ -53,4 +64,4 @@ for H in harrisondev.org www.harrisondev.org harrisondevolpment.com www.harrison
   ZONE=$(curl -sS "$API_ROOT/zones?name=${H#www.}" | python3 -I -c "import sys,json; print(json.load(sys.stdin)['result'][0]['id'])")
   curl -sS -X PUT "$API/workers/domains" -H 'Content-Type: application/json' --data "{\"hostname\":\"$H\",\"service\":\"$NAME\",\"environment\":\"production\",\"zone_id\":\"$ZONE\"}" | python3 -I -c "import sys,json; d=json.load(sys.stdin); assert d['success'], d; print('live at https://$H')"
 done
-rm -rf "$DIST" "$DIST.bulk.json"
+rm -rf "$DIST" "$DIST".bulk.*.json
