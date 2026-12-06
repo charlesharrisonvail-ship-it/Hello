@@ -282,7 +282,7 @@ window.renderFrame=F=>{const f=F*BASE/TOTAL;
     const v=v3(c[0],c[1],elev(c[0],c[1])+hh).project(cam);
     lels[i].style.left=((v.x+1)/2*1080)+'px'; lels[i].style.top=((1-v.y)/2*1920)+'px'; lels[i].style.opacity=v.z<1?o:0;});
 };
-const SHOW=["Wolf Creek Base", "Top of Treasure Stoke · 11,758 ft"];
+const SHOW=["Top of Treasure Stoke · 11,758 ft"];
 window.thumb=(P,T)=>{cam.position.set(P[0],P[2],-P[1]);cam.lookAt(new THREE.Vector3(T[0],T[2],-T[1]));
   TREECH.forEach(c=>{c.m.visible=false;});cam.updateMatrixWorld();reveal(99999);LIFTS.forEach(l=>l(600));
   OVM.forEach(m=>{m.visible=true;m.material.opacity=1;});HM.visible=false;renderer.render(scene,cam);
