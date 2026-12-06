@@ -40,7 +40,7 @@
 </style></head>
 <body>
 <div id="shade"></div>
-<div class="pin">📍 Durango, Colorado</div><div id="steps"></div><div class="brand" id="brand"><div>Charles Harrison - Mountain Area Leader Epique Colorado</div></div>
+<div class="pin">📍 Glenwood Springs, Colorado</div><div id="steps"></div><div class="brand" id="brand"><div>Charles Harrison - Mountain Area Leader Epique Colorado</div></div>
 <div class="legend" id="legend"><div><i style="background:#e8352b"></i>Ski route</div><div><i style="background:#ffb21a"></i>Chairlift</div></div><div id="runs"></div><div id="labels"></div><div id="titles"></div><div id="pins"></div><div id="prog"><div class="pl">Base</div><div class="track"><div id="pfill"></div><div id="pdot"></div><div id="pmile"></div></div><div class="pr">Base</div></div>
 <script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
 <script type="module">
@@ -220,14 +220,13 @@ function cr(arr,f){let i=0;while(i<KF.length-2&&f>KF[i+1])i++;
   const p0=arr[Math.max(0,i-1)],p1=arr[i],p2=arr[i+1],p3=arr[Math.min(arr.length-1,i+2)],c=new THREE.Vector3(),t=u,t2=t*t,t3=t2*t;
   for(const a of ['x','y','z']) c[a]=0.5*((2*p1[a])+(-p0[a]+p2[a])*t+(2*p0[a]-5*p1[a]+4*p2[a]-p3[a])*t2+(-p0[a]+3*p1[a]-3*p2[a]+p3[a])*t3);return c;}
 // place labels: [name, [e,n], height above ground, windows, big]
-const LB=[['Top of Village Express · 10,469 ft',[694, 721],60,[[520,640]],2],['Top of Hermosa Park Express · 10,548 ft',[24, 993],60,[[1095,1175]],2]];
+const LB=[["Top of Segundo · 9,301 ft", [1686, 792], 60, [[520, 640]], 2], ["Top of Primo · 9,872 ft", [2064, 24], 60, [[1095, 1175]], 2]];
 const lbox=document.getElementById('labels');
 const lels=LB.map(([t,,,,big])=>{const d=document.createElement('div');d.className='lbl'+(big===1?' big':'');d.textContent=t;if(big>1){d.className='lbl stem';d.innerHTML=t+`<div class=st style=height:${big===3?170:70}px></div><div class=dot></div>`;}lbox.appendChild(d);return d;});
-const ST=[[335,565,'<b>①</b> START at Purgatory Village: Purgatory Village Express up to 10,469 feet'],[570,875,'<b>②</b> Ski Nirvana and Peace down the back side to Hermosa Park'],
- [880,1100,'<b>③</b> Hermosa Park Express up to 10,548 feet'],[1105,1835,"<b>④</b> Ski Silvertip, Sa's Psyche and Demon home to the FINISH"]];
+const ST=[[335, 565, "<b>①</b> START at Sunlight's base: Segundo up to 9,301 feet"], [570, 875, "<b>②</b> Ski Peacepipe down to Primo"], [880, 1100, "<b>③</b> Primo up to 9,872 feet"], [1105, 1835, "<b>④</b> Ski Ute home to the FINISH"]];
 const sbox=document.getElementById('steps');
 const sels=ST.map(([a,b,h])=>{const d=document.createElement('div');d.className='step';d.innerHTML=h;sbox.appendChild(d);return d;});
-const T=[[14,140,'Purgatory','Front side, back side and home'],[1950,2100,'Purgatory.','Village Express and Hermosa Park, about 5.9 miles',true]];
+const T=[[14, 140, "Sunlight Mountain", "Glenwood Springs' home hill"], [1950, 2100, "Sunlight Mountain.", "Segundo and Primo to 9,872 feet, about 4.5 miles", true]];
 const SYM={easy:['●','#3fbf5a'],novice:['●','#3fbf5a'],intermediate:['■','#2f8cff'],advanced:['◆','#111'],expert:['◆◆','#111'],freeride:['◆◆','#111']};
 const RUNS=[];{const seen=new Set();for(const [n,d,e,nn] of await (await fetch('runs_lbl.json')).json()){
   const nm=n.replace(/ - (Upper|Lower|Middle|East|West)$/,'');if(seen.has(nm))continue;seen.add(nm);
@@ -249,7 +248,7 @@ function runLabels(f,tgt){
   for(const r of RUNS){const goal=show.has(r)?1:0;r.o+=(goal-r.o)*0.18;if(r.o<0.02&&!goal){r.el.style.opacity=0;continue;}
     if(show.has(r)){r.el.style.left=r.x+'px';r.el.style.top=r.y+'px';}r.el.style.opacity=r.o.toFixed(2);}
 }
-const PINS=[['START &amp; 🏁 FINISH · Purgatory Village','#1fa64a',[2093,2052]]].map(([t,c,pos])=>{const d=document.createElement('div');d.className='pb';
+const PINS=[['START &amp; 🏁 FINISH · Sunlight Base','#1fa64a',[2093,2052]]].map(([t,c,pos])=>{const d=document.createElement('div');d.className='pb';
   d.innerHTML=`<div class=pill style="background:${c}">${t}</div><div class=st></div><div class=dot style="background:${c}"></div>`;document.getElementById('pins').appendChild(d);return {d,pos};});
 const box=document.getElementById('titles');
 const els=T.map(([a,b,big,small,sig])=>{const d=document.createElement('div');d.className='title';d.style.top=a>1500?'150px':'300px';
@@ -262,7 +261,7 @@ window.renderFrame=F=>{const f=F*BASE/TOTAL;
    const h=headAt(f),act=f>=345&&f<=1835;HM.visible=act;if(act){const z=elev(h[0],h[1])+14;HM.position.copy(v3(h[0],h[1],z));HM.scale.setScalar(Math.max(10,p.distanceTo(HM.position)*0.011));}
    const pr=document.getElementById('prog');pr.style.opacity=f<335||f>1850?0:Math.min(1,(f-335)/20,(1850-f)/20);
    const fr=Math.min(1,h[2]/CUM[CUM.length-1]);document.getElementById('pfill').style.width=(fr*100)+'%';document.getElementById('pdot').style.left=(fr*100)+'%';
-   const pm=document.getElementById('pmile');pm.style.left=(fr*100)+'%';pm.textContent='Mile '+(h[2]/1609.34).toFixed(1)+' of 5.9';}
+   const pm=document.getElementById('pmile');pm.style.left=(fr*100)+'%';pm.textContent='Mile '+(h[2]/1609.34).toFixed(1)+' of 4.5';}
   cam.position.copy(p); cam.lookAt(t); TREECH.forEach(c=>{const o=Math.min(1,Math.max(0,(3200-Math.hypot(c.e-p.x,c.n+p.z,p.y-elev(c.e,c.n)))/1200));c.m.visible=o>0.01;c.m.material.opacity=o;}); cam.updateMatrixWorld(); renderer.render(scene,cam); runLabels(f,t);
   let any=0;
   T.forEach(([a,b],i)=>{let o=0;if(f>=a&&f<=b)o=Math.min(1,(f-a)/14,b>=BASE-1?1:(b-f)/14);
@@ -271,7 +270,7 @@ window.renderFrame=F=>{const f=F*BASE/TOTAL;
   document.getElementById('legend').style.opacity=f<20?0:f>1940?Math.max(0,1-(f-1940)/14):Math.min(1,(f-20)/14);
   ST.forEach(([a,b],i)=>{let o=0;if(f>=a&&f<=b)o=Math.min(1,(f-a)/14,(b-f)/14);sels[i].style.opacity=o;});
   PINS.forEach(({d,pos})=>{const v=v3(pos[0],pos[1],elev(pos[0],pos[1])+30).project(cam);d.style.left=((v.x+1)/2*1080)+'px';d.style.top=((1-v.y)/2*1920)+'px';{const x=(v.x+1)/2*1080,w=d.firstChild.offsetWidth||400,lo=w/2+24,hi=1080-w/2-24;d.firstChild.style.transform=`translateX(${Math.min(hi,Math.max(lo,x))-x}px)`;}
-    d.style.opacity=(v.z<1&&Math.abs(v.x)<1.0&&v.y>((f<335||f>1850)?-0.62:-0.42)&&v.y<((f>335&&f<1850)?0.3:0.75))?1:0;});
+    d.style.opacity=((f<560||f>1650)&&v.z<1&&Math.abs(v.x)<1.0&&v.y>((f<335||f>1850)?-0.62:-0.42)&&v.y<((f>335&&f<1850)?0.3:0.75))?1:0;});
   LB.forEach(([t,c,hh,W],i)=>{let o=0;for(const [a,b] of W) if(f>=a&&f<=b)o=Math.min(1,(f-a)/12,(b-f)/12);
     const v=v3(c[0],c[1],elev(c[0],c[1])+hh).project(cam);
     lels[i].style.left=((v.x+1)/2*1080)+'px'; lels[i].style.top=((1-v.y)/2*1920)+'px'; lels[i].style.opacity=v.z<1?o:0;});
