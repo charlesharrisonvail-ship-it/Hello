@@ -150,8 +150,11 @@ for (const w of [360, 390, 768, 1440]) {
 // Cinematic layer: hero film, ticker, gallery, backdrops, pause control
 { const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } }); const page = await ctx.newPage();
   await page.goto(BASE + '/index.html'); await page.waitForTimeout(1200);
-  const hp = await page.evaluate(() => { const i = document.querySelector('.hero-photo img'); return { loaded: i.complete && i.naturalWidth > 1000, anim: getComputedStyle(i).animationName, hidden: document.querySelector('.hero-photo').getAttribute('aria-hidden'), credit: /Jeffrey Beall, CC BY 4\.0/.test(document.querySelector('.hero-credit').textContent), noFilm: !document.querySelector('.film, video.hero-bg') }; });
-  log(hp.loaded && hp.anim === 'kenburns' && hp.hidden === 'true' && hp.credit && hp.noFilm, 'hero is a real, credited river photo with a slow Ken Burns drift; the AI mountain film is gone', JSON.stringify(hp));
+  const hp = await page.evaluate(async () => { const st = document.getElementById('l2l'), h = document.getElementById('l2l-handle'); const imgs = [...st.querySelectorAll('img')];
+    await new Promise(r => setTimeout(r, 2800)); const rest = h.getAttribute('aria-valuenow');
+    h.focus(); h.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowLeft', bubbles: true })); const moved = h.getAttribute('aria-valuenow');
+    return { loaded: imgs.length === 2 && imgs.every(i => i.complete && i.naturalWidth >= 960), alts: imgs.every(i => i.alt.length > 20), role: h.getAttribute('role'), rest, moved, clip: getComputedStyle(st.querySelector('.l2l-ph')).clipPath, cap: /Harrison Development/.test(st.querySelector('.l2l-cap').textContent) && /conceptual rendering/.test(st.querySelector('.l2l-cap').textContent), noGlow: getComputedStyle(document.querySelector('.hero'), '::before').display === 'none', noVbcInHero: !document.querySelector('.hero .hero-vbc'), featuredNext: document.querySelector('.hero').nextElementSibling.id === 'featured' }; });
+  log(hp.loaded && hp.alts && hp.role === 'slider' && hp.rest === '56' && hp.moved === '54' && /inset/.test(hp.clip) && hp.cap && hp.noGlow && hp.noVbcInHero && hp.featuredNext, 'hero is the line-to-light slider (plan to finished home), keyboard-operable, captioned; the VBC film sits right below it (Charles 2026-12-07)', JSON.stringify(hp));
   log(await page.locator('.ticker').count() === 0, 'no scrolling word ticker (Charles removed it 2026-12-06)');
   const tiles = await page.evaluate(() => [...document.querySelectorAll('.bento .tile')].map(t => ({ credit: !!t.querySelector('.tile-credit') && t.querySelector('.tile-credit').textContent.length > 5, alt: t.querySelector('img') ? !!t.querySelector('img').alt : !!t.querySelector('video').getAttribute('aria-label') })));
   log(tiles.length === 6 && tiles.every(x => x.credit && x.alt), 'places gallery has 6 tiles, each credited and described', JSON.stringify(tiles.length));
@@ -262,7 +265,7 @@ async function fillValid(page) {
   const info = await page.evaluate(() => ({
     rvjs: document.querySelectorAll('.rv-js').length, sb: getComputedStyle(document.documentElement).scrollBehavior,
     heroAnim: getComputedStyle(document.querySelector('.hero-in')).animationName, wordAnim: getComputedStyle(document.querySelector('#hero-title .wi')).animationName,
-    rvAnim: getComputedStyle(document.querySelector('.rv')).animationName, logoAnim: document.querySelector('.hero-logo') ? getComputedStyle(document.querySelector('.hero-logo')).animationName : 'none', photoAnim: getComputedStyle(document.querySelector('.hero-photo img')).animationName,
+    rvAnim: getComputedStyle(document.querySelector('.rv')).animationName, logoAnim: document.querySelector('.hero-logo') ? getComputedStyle(document.querySelector('.hero-logo')).animationName : 'none', photoAnim: document.getElementById('l2l-handle').getAttribute('aria-valuenow') === '56' ? 'none' : 'moving',
     progress: getComputedStyle(document.querySelector('.progress')).display, op: getComputedStyle(document.querySelector('.services li')).opacity }));
   log(info.rvjs === 0 && info.sb === 'auto' && info.heroAnim === 'none' && info.wordAnim === 'none' && info.rvAnim === 'none' && info.logoAnim === 'none' && info.photoAnim === 'none' && info.progress === 'none' && info.op === '1', 'reduced motion: every animation off, content fully visible', JSON.stringify(info));
   await ctx.close(); }
