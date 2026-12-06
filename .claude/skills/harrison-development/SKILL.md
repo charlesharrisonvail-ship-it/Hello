@@ -27,15 +27,13 @@ disagree, the newer dated line in the memory file wins.
 - **Name:** Harrison Development. Monogram: HD.
 - **Descriptor:** Development Advisory & Project Sales (Charles's wording, 2026-11-12). At his request the descriptor line on every logo file was re-lettered to match (`harrison-development/tools/relabel-logos.py`, Montserrat); the monogram, mountains, name and web address are his originals, untouched.
 - **Site:** https://harrisondev.org (the only address to print or link).
-- **Charles's title:** `Owner, Harrison Development` and `Area Leader, Epique Realty Colorado` (Charles, 2026-11-18; replaces "Owner, CEO"). He is the broker: never "licensed agent", never "brokerage services provided through Epique Realty". No LLC claim.
+- **Charles's credentials (exact, Charles 2026-11-21):** `Charles Harrison, MRP, RSPS` / `Area Leader - Epique Colorado` / `Owner, CEO Harrison Development`. He is the broker: never "licensed agent", and never write "brokerage services provided through Epique Realty" anywhere (site, email, materials). No LLC claim.
 - **Positioning line:** Knows the market. Teaches the AI. Carries the sale.
 - **Service area:** Colorado statewide, with a focus on the mountain markets.
-- **Attribution:** Led by Charles Harrison. Real estate brokerage services
-  provided through Epique Realty.
+- **Attribution:** none. Charles removed the Epique brokerage line on 2026-11-21.
 - **Contact:** 970-904-0600, charlesharrison@epique.me (shown as an address
   only).
-- **Signature for HD email:** Charles Harrison, Harrison Development |
-  Development Marketing & Sales. Never the EpiVail or AiRE Estate signature.
+- **Signature for HD email:** Charles Harrison, MRP, RSPS / Area Leader - Epique Colorado / Owner, CEO Harrison Development / 970-904-0600 | charlesharrison@epique.me / harrisondev.org (plain text, never a redirect link). Never the EpiVail or AiRE Estate signature.
 
 ## Official logos
 
@@ -125,6 +123,36 @@ results, clients, testimonials or production numbers.
   it cannot be tested locally; the page falls back to a self-hosted 3D map.
 - The site is hidden from search engines until Charles says to list it.
 - Work on a branch and merge through a pull request when he asks.
+
+## Architecture, 3D and concept design tools
+
+Added at Charles's request on 2026-12-05. Setup, costs and source commits are in
+`tools/hd-architecture/README.md`. Use them for developer and landowner pitches,
+project concept pages and site visuals.
+
+| Need | Use |
+|---|---|
+| Turn a brief or room list into floor plans, elevations, a section (DXF/PDF), a furnished 3D model in one HTML file and an area schedule | `architectural-concept-design` skill (free, local Python engine) |
+| An editable 3D building or room model with a shareable editor link, or a renovation "what if" | `pascal-3d` skill with the `pascal-hosted` MCP (free account) |
+| Will this sofa, bed or table fit the room | `furniture-fit` skill |
+| Pascal's AI designer generating a whole building from a brief | `pascal-architect` skill. **Spends Pascal credits: ask Charles first** |
+| Read or edit a real Revit project (levels, rooms, walls, takeoffs) | Revit MCP (`mcp-server-for-revit`). Needs Autodesk Revit, which is paid; ask before any spend |
+
+HD rules for anything these tools make:
+
+- **Concept aids only.** Label drawings, models and schedules as concept studies.
+  They are not surveys, engineering, construction documents or permit sets, and
+  never say otherwise.
+- **Never call Charles an architect**, and don't call the output "architectural
+  services". He does development advisory and project sales; landscape architecture
+  stays in About only. "Concept plan" and "massing study" are fine.
+- Named-project work (a real parcel, developer or client) follows **Private pitch
+  work** below: build outside this public repo, never commit it, and never put it in
+  a hosted Pascal project shared publicly without his say.
+- On the site, embed a Pascal scene or the concept model only with his approval,
+  in the HD dark look, with motion that stops for reduced motion and Pause motion.
+- Never invent site facts (boundaries, north, setbacks, zoning limits). Ask, or
+  mark them as placeholders.
 
 ## Private pitch work
 
