@@ -1,0 +1,36 @@
+# Breckenridge: USGS 3DEP terrain and USDA NAIP aerial photos (scene metres from UTM 13N 360123, 4380285)
+import urllib.request, urllib.parse, os, time
+from concurrent.futures import ThreadPoolExecutor
+X0,Y0=360123,4380285
+NA='https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage'
+DE='https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage'
+def get(a):
+    url,q,out=a
+    if os.path.exists(out) and os.path.getsize(out)>5000: return
+    for k in range(10):
+        try:
+            d=urllib.request.urlopen(url+'?'+urllib.parse.urlencode(q),timeout=240).read()
+            if len(d)>5000: open(out,'wb').write(d); print('ok',out,len(d),flush=True); return
+            print('short',out,d[:200],flush=True)
+        except Exception as e: print('retry',out,e,flush=True)
+        time.sleep(5+k*4)
+    print('FAIL',out,flush=True)
+def bb(e0,n0,e1,n1): return f'{X0+e0},{Y0+n0},{X0+e1},{Y0+n1}'
+J=[]
+J.append((DE,dict(bbox=bb(42000,-15500,53000,-4500),bboxSR=26913,imageSR=26913,size='1101,1101',format='tiff',pixelType='F32',interpolation='RSP_BilinearInterpolation',f='image'),'dl/ddem.tif'))
+J.append((DE,dict(bbox=bb(30000,-28000,66000,8000),bboxSR=26913,imageSR=26913,size='1801,1801',format='tiff',pixelType='F32',interpolation='RSP_BilinearInterpolation',f='image'),'dl/mdem.tif'))
+for r in range(3):
+  for c in range(3):
+    e0=42000+c*4096; n0=-15500+r*4096
+    J.append((NA,dict(bbox=bb(e0,n0,e0+4096,n0+4096),bboxSR=26913,imageSR=26913,size='2048,2048',format='jpg',compressionQuality=92,f='image'),f'dl/m_{r}_{c}.jpg'))
+for r in range(2):
+  for c in range(2):
+    e0=30000+c*18000; n0=-28000+r*18000
+    J.append((NA,dict(bbox=bb(e0,n0,e0+18000,n0+18000),bboxSR=26913,imageSR=26913,size='2048,2048',format='jpg',compressionQuality=92,f='image'),f'dl/w_{r}_{c}.jpg'))
+for r in range(3):
+  for c in range(3):
+    e0=47700+c*1300; n0=-11200+r*1300
+    J.append((NA,dict(bbox=bb(e0,n0,e0+1300,n0+1300),bboxSR=26913,imageSR=26913,size='2048,2048',format='jpg',compressionQuality=92,f='image'),f'dl/v_{r}_{c}.jpg'))
+    J.append((NA,dict(bbox=bb(e0,n0,e0+1300,n0+1300),bboxSR=26913,imageSR=26913,size='1024,1024',format='jpg',bandIds=3,compressionQuality=92,f='image'),f'dl/n_{r}_{c}.jpg'))
+with ThreadPoolExecutor(4) as ex: list(ex.map(get,J))
+print('DONE',flush=True)
