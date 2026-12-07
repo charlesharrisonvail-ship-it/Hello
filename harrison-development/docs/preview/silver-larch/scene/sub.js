@@ -26,8 +26,8 @@ S.buildSub=()=>{
  const drives=[];
  // pond
  const pg=new t.CircleGeometry(30,64).rotateX(-Math.PI/2);const pond=new t.Mesh(pg,S.ice);pond.position.set(S.pondC[0],H(S.pondC[0],S.pondC[1])+.12,S.pondC[1]);pond.scale.set(1,1,.62);pond.rotation.y=.4;pond.receiveShadow=true;t&&S.s.add(pond);
- const st=['modern','gable','aframe'],pl=['char','timber','white'];
- const homes=lots.map((l,i)=>{K.reseed(31+i*7);const h=K.makeHouse(st[i%3],pl[(i*2+1)%3]);h.root.position.set(l.x,H(l.x,l.z),l.z);h.root.rotation.y=l.ry;h.root.scale.setScalar(1.45);
+ const st=['modern','gable'],pl=['char','timber','white'];
+ const homes=lots.map((l,i)=>{K.reseed(31+i*7);const h=K.makeHouse(st[i%2],pl[(i*2+1)%3]);h.root.position.set(l.x,H(l.x,l.z),l.z);h.root.rotation.y=l.ry;h.root.scale.setScalar(1.45);
   h.root.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});S.s.add(h.root);return h});
  S.homes=homes;
  return bt=>{ // build progress 0..1

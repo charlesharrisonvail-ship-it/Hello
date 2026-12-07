@@ -96,3 +96,6 @@ Built 2026-11-08 in `harrison-development/` (static preview, not deployed).
   - Scene code is in harrison-development/docs/preview/silver-larch/scene/ ( scene.js terrain/sky/roads, sub.js "Larch Loop" 14 homesites + commons + skating pond, vil.js base village + 5-piece hotel + gondola, film.js frame renderer). Copy to the repo if it needs to be rebuilt later.
   - Hero film: 3 residence segments + subdivision + village, 5 × 295 frames. The panel gains a "Project" row (Residence / Subdivision / Commercial) synced by js/build-demo.js SEG (5 entries; -1 = row unlit).
   - Pascal hosted MCP was not reachable from the cloud session (sign-in via /mcp); it designs single buildings and interiors anyway.
+
+**No A-frames (Charles, 2026-12-07):** he called them "fugly". No A-frame homes in HD films, the hero panel, subdivision scenes or any HD material. Use Modern and Chalet (studio `gable`). The studio editor still has an A-frame option and presets that use it until he says whether to remove those too.
+**Homes read "elementary" (Charles, 2026-12-07):** the studio's built-in houses are simple block models. Better homes need real models (e.g. Pascal Editor, which requires `/mcp` sign-in and is not reachable from cloud sessions). Pascal was never used on the Silver Larch film; say so plainly.
