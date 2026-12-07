@@ -165,8 +165,8 @@ function tube(pts,lift,r,color,opacity){
 const tubes=[];
 ROUTE.forEach((sg,i)=>{if(sg.kind==='lift')return;tubes.push({core:tube(sg.pts,12,6,sg.kind==='bus'?0x2b8ae8:0xe8352b,1),glow:tube(sg.pts,12,13,0xffffff,0.35),w:REVEAL[i]});});
 const OVM=[];ROUTE.forEach(sg=>{const c=sg.kind==='ski'?0xe8352b:sg.kind==='bus'?0x2b8ae8:0xffb21a;
-  const curve=new THREE.CatmullRomCurve3(sg.pts.map(([e,n])=>v3(e,n,elev(e,n)+40)));
-  const m=new THREE.Mesh(new THREE.TubeGeometry(curve,Math.max(40,sg.pts.length*3),30,8,false),new THREE.MeshBasicMaterial({color:c,transparent:true,opacity:1}));scene.add(m);OVM.push(m);});
+  const curve=new THREE.CatmullRomCurve3(sg.pts.map(([e,n])=>v3(e,n,elev(e,n)+16)));
+  const m=new THREE.Mesh(new THREE.TubeGeometry(curve,Math.max(40,sg.pts.length*3),16,8,false),new THREE.MeshBasicMaterial({color:c,transparent:true,opacity:1}));scene.add(m);OVM.push(m);});
 const CUM=[0];ROUTE.forEach(sg=>{let L=0;for(let k=1;k<sg.pts.length;k++)L+=Math.hypot(sg.pts[k][0]-sg.pts[k-1][0],sg.pts[k][1]-sg.pts[k-1][1]);CUM.push(CUM[CUM.length-1]+L);});
 function segAt(pts,u){let L=[0];for(let k=1;k<pts.length;k++)L.push(L[k-1]+Math.hypot(pts[k][0]-pts[k-1][0],pts[k][1]-pts[k-1][1]));
   const t=u*L[L.length-1];let k=1;while(k<L.length-1&&L[k]<t)k++;const q=(t-L[k-1])/Math.max(1e-6,L[k]-L[k-1]);const a=pts[k-1],b=pts[k];return [a[0]+(b[0]-a[0])*q,a[1]+(b[1]-a[1])*q,t];}
