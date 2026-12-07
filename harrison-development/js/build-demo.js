@@ -19,15 +19,16 @@
     if (k === "cta") { fill(v); var c = document.getElementById("contact"); if (c) c.scrollIntoView(); }
   });
   go.addEventListener("click", function () { if (box.classList.contains("hbd-on") && f) { f.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); go.focus(); } else { msg.textContent = "Loading the studio…"; start(); } });
-  // The panel follows the film: three 9.8 s segments (Modern/summer/golden, Chalet/fall/day, A-Frame/winter/dusk),
-  // each built from lot to finish in the first 78% of its segment.
-  var vid = cover.querySelector("video"), SEG = [[0, 0, 0, 72], [1, 0, 1, 45], [2, 1, 2, 88]], last = "";
+  // The panel follows the film: five 9.8 s segments, each built from lot to finish in its first 78-80%:
+  // residences (Modern/summer/golden, Chalet/fall/day, A-Frame/winter/dusk), then Silver Larch, a conceptual
+  // subdivision and its base village, both winter into dusk. -1 = no choice lit for that row.
+  var vid = cover.querySelector("video"), SEG = [[0, 0, 0, 0, 72], [0, 1, 0, 1, 45], [0, 2, 1, 2, 88], [1, -1, -1, 2, 84], [2, -1, -1, 2, 86]], NS = SEG.length, last = "";
   function mark(k, i) { var el = cover.querySelector('[data-k="' + k + '"]'); if (!el) return; Array.prototype.forEach.call(el.children, function (c, n) { c.classList.toggle("on", n === i); }); }
   function sync() {
-    var d = vid.duration || 29.5, t = vid.currentTime % d, n = Math.min(2, Math.floor(t / (d / 3))), u = (t - n * d / 3) / (d / 3), st = u < 0.1 ? 0 : u < 0.6 ? 1 : 2, key = n + "-" + st;
+    var d = vid.duration || 49.2, t = vid.currentTime % d, n = Math.min(NS - 1, Math.floor(t / (d / NS))), u = (t - n * d / NS) / (d / NS), st = u < 0.1 ? 0 : u < 0.6 ? 1 : 2, key = n + "-" + st;
     if (key === last) return; last = key; var g = SEG[n];
-    mark("home", g[0]); mark("finish", g[1]); mark("season", g[2]); mark("stage", st);
-    var b = cover.querySelector(".hbd-sl b"); if (b) b.style.width = g[3] + "%";
+    mark("scale", g[0]); mark("home", g[1]); mark("finish", g[2]); mark("season", g[3]); mark("stage", st);
+    var b = cover.querySelector(".hbd-sl b"); if (b) b.style.width = g[4] + "%";
   }
   if (vid) { var tk = null; vid.addEventListener("timeupdate", sync); vid.addEventListener("play", function () { clearInterval(tk); tk = setInterval(sync, 200); }); vid.addEventListener("pause", function () { clearInterval(tk); sync(); }); sync(); }
   document.querySelectorAll("[data-hbd-cta]").forEach(function (a) { a.addEventListener("click", function () { fill(""); }); });

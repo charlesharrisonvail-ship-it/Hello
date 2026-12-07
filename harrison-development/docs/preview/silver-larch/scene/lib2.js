@@ -1,0 +1,10 @@
+const fs=require('fs'),path=require('path');
+const ROOT='/home/user/Hello/harrison-development',SL='/tmp/claude-0/s/143875653588/scratchpad/sl';
+const T={'.html':'text/html','.js':'application/javascript','.css':'text/css','.jpg':'image/jpeg','.png':'image/png','.woff2':'font/woff2','.webp':'image/webp'};
+module.exports=async function(p,W=1920,H=1080){await p.route('http://hd.local/**',r=>{const u=new URL(r.request().url());
+ if(u.pathname==='/wrap.html')return r.fulfill({contentType:'text/html',body:`<!doctype html><body style="margin:0"><iframe id="f" src="/assets/studio/index.html" style="width:${W}px;height:${H}px;border:0"></iframe></body>`});
+ let f=path.join(ROOT,decodeURIComponent(u.pathname));
+ if(u.pathname==='/assets/studio/studio.js')f=SL+'/studio_p.js';
+ if(u.pathname.startsWith('/sl/'))f=SL+u.pathname.slice(3);
+ if(!fs.existsSync(f)||fs.statSync(f).isDirectory())return r.fulfill({status:404,body:''});
+ r.fulfill({contentType:T[path.extname(f)]||'application/octet-stream',body:fs.readFileSync(f)});});};

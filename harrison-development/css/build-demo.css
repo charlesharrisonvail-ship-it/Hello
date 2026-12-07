@@ -78,3 +78,4 @@ html.hbd-lock,html.hbd-lock body{overflow:hidden}
 @media(max-width:1100px){.hbd-cover .hbd-panel{width:290px}}
 @media(max-width:900px){.hbd-cover .hbd-panel{display:none}.hbd-cover .hbd-copy{max-width:none}.hbd-cover .hbd-top{flex-direction:column;align-items:flex-start;gap:10px}.hbd-top .hbd-kicker{letter-spacing:.24em;font-size:14px}.hbd-top span{font-size:14px;letter-spacing:.14em}.hbd-cover{height:min(88vh,760px);min-height:560px}.hbd-cover video{object-position:62% 58%}.hbd-cover::after{background:linear-gradient(180deg,rgba(7,9,11,.55) 0,rgba(7,9,11,0) 25%,rgba(7,9,11,.2) 45%,rgba(7,9,11,.94) 100%)}.hbd-cover .hbd-copy{right:var(--gutter,24px);bottom:36px}}
 @media(prefers-reduced-motion:reduce){.hbd-seg span,.hbd-sw i,.hbd-sl b,.hbd-rail span{transition:none}}
+.hbd-seg[data-k="scale"] span{font-size:12px;letter-spacing:-.01em}
