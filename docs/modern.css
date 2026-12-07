@@ -235,3 +235,24 @@ h1 em.cc{animation-iteration-count:1}                 /* one shimmer sweep */
 .hscan{animation-iteration-count:2;animation-fill-mode:forwards} /* two sweeps, then out of view */
 .scrollmark::after{animation-iteration-count:3}       /* scroll cue nudges three times */
 .tex::after{animation:none}                           /* film grain stays as a still texture */
+/* Hero line-to-light slider: the AI image drawn in from its own line drawing (replaces the hero video). */
+.mx-l2l{z-index:auto}
+.mx-l2l .l2l-img{position:absolute;right:0;top:0;width:74%;height:min(100vh,860px);object-fit:cover;object-position:62% 45%;-webkit-user-drag:none;user-select:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 38%,#000 100%);mask-image:linear-gradient(90deg,transparent 0%,#000 38%,#000 100%)}
+.mx-l2l .l2l-ph{position:absolute;inset:0;clip-path:inset(0 0 0 calc(26% + 0.74% * var(--p)));pointer-events:none}
+.mx-l2l .l2l-ph .l2l-img{opacity:.97}
+.mx-l2l{touch-action:pan-y}
+.l2l-handle{position:absolute;top:0;height:min(100vh,860px);left:calc(26% + 0.74% * var(--p));width:44px;margin-left:-22px;z-index:3;cursor:ew-resize;display:flex;align-items:center;justify-content:center;outline:none}
+.l2l-line{position:absolute;top:0;height:min(100vh,860px);left:calc(26% + 0.74% * var(--p));width:1px;background:rgba(224,242,254,.6);pointer-events:none}
+.l2l-grip{position:relative;width:44px;height:44px;border-radius:50%;border:1px solid rgba(224,242,254,.75);background:rgba(4,7,13,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:grid;place-items:center;transition:transform .2s}
+.l2l-handle:hover .l2l-grip,.mx-l2l.dragging .l2l-grip{transform:scale(1.08)}
+.l2l-handle:focus-visible .l2l-grip{outline:2px solid #38bdf8;outline-offset:3px}
+.l2l-grip svg{width:20px;height:20px;stroke:#e0f2fe;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.hero:has(.mx-l2l) .inner{pointer-events:none}.hero:has(.mx-l2l) .inner>*{pointer-events:auto}
+@media (max-width:760px){
+  .mx-l2l .l2l-img{inset:0;width:100%;height:100%;object-position:60% 50%;-webkit-mask-image:none;mask-image:none}
+  .mx-l2l .l2l-ph{clip-path:inset(0 0 0 calc(1% * var(--p)))}
+  .l2l-handle{height:100%;left:calc(1% * var(--p))}
+  .l2l-line{height:100%;left:calc(1% * var(--p))}
+}
+@media (prefers-reduced-motion:reduce){.l2l-grip{transition:none}}

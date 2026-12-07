@@ -697,7 +697,13 @@
 
 <!-- ============ HERO ============ -->
 <header class="hero" id="top">
-  <div class="mx-herovid" aria-hidden="true"><video src="/media/aire-retreat-build.mp4?v=2" poster="/media/aire-retreat-poster.jpg" autoplay muted loop playsinline preload="auto"></video><span class="mx-ailabel">Made with AI</span></div>
+  <div class="mx-herovid mx-l2l" id="l2l" style="--p:62">
+    <img class="l2l-img" src="/media/aire-l2l-line.webp" srcset="/media/aire-l2l-line-800.webp 800w, /media/aire-l2l-line.webp 1600w" sizes="(max-width:760px) 100vw, 74vw" alt="Line drawing of a mountain home with a tall glass gable, traced from the AI image." width="1600" height="896" fetchpriority="high">
+    <div class="l2l-ph"><img class="l2l-img" src="/media/aire-l2l-photo.webp" srcset="/media/aire-l2l-photo-800.webp 800w, /media/aire-l2l-photo.webp 1600w" sizes="(max-width:760px) 100vw, 74vw" alt="The same mountain home at dusk, lit from inside, made with AI." width="1600" height="896"></div>
+    <span class="l2l-line" aria-hidden="true"></span>
+    <div class="l2l-handle" id="l2l-handle" role="slider" tabindex="0" aria-label="Compare the line drawing with the AI image" aria-valuemin="0" aria-valuemax="100" aria-valuenow="62" aria-valuetext="38% AI image"><span class="l2l-grip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+    <span class="mx-ailabel">Made with AI &middot; drag to compare</span>
+  </div>
   <a class="v3d-mini" href="/vail-3d/"><img src="/vail-3d/media/vail-3d-loop-poster.jpg" alt="" width="96" height="60" loading="lazy"><span><small>Free &middot; Built in Claude Code</small><b>Play Vail Mountain in 3D &rarr;</b></span></a>
   <div class="hscan" aria-hidden="true"></div>
   <div class="hglow" aria-hidden="true"></div>
@@ -1502,5 +1508,6 @@ document.querySelectorAll('[data-buy]').forEach(function(a){ var u = STORE[a.get
 <script src="/aire-chat.js" defer></script>
 <script src="/modern-motion.js" defer></script>
 <script src="/phone-menu.js" defer></script>
+<script src="/l2l.js?v=20261207" defer></script>
 </body>
 </html>
