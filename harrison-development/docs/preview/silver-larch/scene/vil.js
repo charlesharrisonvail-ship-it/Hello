@@ -24,12 +24,17 @@ const M={timber:facMat('timber'),timber2:facMat('timber'),plaster:facMat('plaste
  paver:new t.MeshStandardMaterial({color:'#9b958c',roughness:.85,side:t.DoubleSide,polygonOffset:true,polygonOffsetFactor:-4,polygonOffsetUnits:-4}),
  glass:new t.MeshStandardMaterial({color:'#9fb4c4',roughness:.1,metalness:.3,emissive:new t.Color('#ffc890'),emissiveIntensity:0}),
  steel:new t.MeshStandardMaterial({color:'#3a3f45',roughness:.5,metalness:.6}),cab:new t.MeshStandardMaterial({color:'#c8ccd0',roughness:.35,metalness:.4})};
+M.sign=new t.MeshStandardMaterial({color:'#2b2723',roughness:.5,metalness:.3,emissive:new t.Color('#d9a35c'),emissiveIntensity:0});
+const AWN=['#2f3b33','#5a2a28','#2a2f38','#3b3530','#2f3b33','#4a3d2c'].map(c=>new t.MeshStandardMaterial({color:c,roughness:.95,side:t.DoubleSide}));
 S.VM=M;
 const blds=[];
 function roofGeo(w,d,rise){const sh=new t.Shape;sh.moveTo(-d/2-1.2,0);sh.lineTo(0,rise);sh.lineTo(d/2+1.2,0);sh.lineTo(-d/2-1.2,0);
  const g=new t.ExtrudeGeometry(sh,{depth:w+2.4,bevelEnabled:false});g.translate(0,0,-(w+2.4)/2);g.rotateY(Math.PI/2);return g}
 function bld(x,z,w,d,fl,rot,kind,o){const grp=new t.Group;grp.position.set(x,VY,z);grp.rotation.y=rot;S.s.add(grp);
  const floors=[];for(let f=0;f<fl;f++){const k=f===0?'store':kind;const m=new t.Mesh(K.boxGeo(w,FH,d),M[f===0?'store':(k+((f+blds.length)%2?'2':''))]);m.position.y=FH*f+FH/2;m.castShadow=m.receiveShadow=true;grp.add(m);floors.push(m)}
+ {const aw=[];const col=AWN[(blds.length*3)%AWN.length];const nb=Math.floor(w/BAY);for(let i=0;i<nb;i++){const bx=-w/2+(w-nb*BAY)/2+BAY*(i+.5);const a=new t.Mesh(K.boxGeo(BAY*.86,.1,2.3),col);a.position.set(bx,FH*.86,d/2+1.05);a.rotation.x=.38;a.castShadow=true;const v=new t.Mesh(K.boxGeo(BAY*.86,.38,.06),col);v.position.set(bx,FH*.86-.62,d/2+2.13);aw.push(a,v)}
+  const bs=new t.Mesh(K.boxGeo(.1,1,1.15),M.sign);bs.position.set(-w/2+1.6,FH*1.25,d/2+.8);const br=new t.Mesh(K.boxGeo(.06,.06,1.5),M.eave);br.position.set(-w/2+1.6,FH*1.25+.56,d/2+.75);aw.push(bs,br);
+  aw.forEach(m=>grp.add(m));floors[0].userData.extra=aw}
  const rise=d*.42,roof=new t.Mesh(roofGeo(w,d,rise),M.snow);roof.position.y=FH*fl;roof.castShadow=roof.receiveShadow=true;grp.add(roof);
  const eave=new t.Mesh(K.boxGeo(w+2.6,.45,d+2.6),M.eave);eave.position.y=FH*fl-.1;eave.castShadow=true;grp.add(eave);
  // dormers
@@ -49,10 +54,20 @@ S.buildVillage=()=>{
  const kinds=['timber','plaster','timber','timber','plaster','timber','plaster'];let k=0;
  for(const side of [-1,1]){let s=14;while(s<L-16){const w=S.U(20,30),d=S.U(16,20),fl=3+((k*5)%3===0?1:0),off=10+d/2+.5;
    const cx=A[0]+dx*(s+w/2)+nx*off*side,cz=A[1]+dz*(s+w/2)+nz*off*side;
-   bld(cx,cz,w,d,fl,rot+(side>0?Math.PI:0),kinds[k%7],.05+ (s/L)*.45+(side>0?.04:0));k++;s+=w+S.U(4,8)}}
+   bld(cx,cz,w,d,fl,rot+(side>0?0:Math.PI),kinds[k%7],.05+ (s/L)*.45+(side>0?.04:0));k++;s+=w+S.U(4,8)}}
  // resort hotel: two wings around a court, facing the slopes
  const hx=470,hz=-330;
  for(const [a,b,w,d,f,r,k,o] of [[0,0,30,22,6,0,'timber',.3],[27,4,24,20,5,0,'plaster',.32],[-27,4,24,20,5,0,'plaster',.32],[46,24,22,20,4,1,'timber',.36],[-46,24,22,20,4,1,'timber',.36]])bld(hx+dx*a+nx*b,hz+dz*a+nz*b,w,d,f,rot+Math.PI+(r?Math.PI/2:0),k,o);
+ {const hb=blds[blds.length-5],g=hb.grp,dd=22,cm=[];const can=new t.Mesh(K.boxGeo(14,.6,9),M.eave);can.position.set(0,4.6,dd/2+5);const cl=new t.Mesh(K.boxGeo(13.4,.08,8.4),M.glass);cl.position.set(0,4.28,dd/2+5);cm.push(can,cl);
+  for(const [px,pz] of [[-6,dd/2+8.8],[6,dd/2+8.8],[-6,dd/2+1.6],[6,dd/2+1.6]]){const c=new t.Mesh(K.boxGeo(.7,4.3,.7),M.stone);c.position.set(px,2.15,pz);c.castShadow=true;cm.push(c)}
+  const cs=new t.Mesh(K.boxGeo(14.2,.5,9.2),M.snow);cs.position.set(0,5.1,dd/2+5);cm.push(cs);cm.forEach(m=>{m.castShadow=true;g.add(m)});hb.roof.push(...cm)}
+ const cafe=[],umbM=[new t.MeshStandardMaterial({color:'#e8e1d3',roughness:.9,side:t.DoubleSide}),new t.MeshStandardMaterial({color:'#2f3b33',roughness:.9,side:t.DoubleSide})];
+ const table=(x,z,u)=>{const y=VY+.22;const top=new t.Mesh(new t.CylinderGeometry(.5,.5,.06,14),M.eave);top.position.set(x,y+.75,z);const leg=new t.Mesh(new t.CylinderGeometry(.04,.04,.75,5),M.steel);leg.position.set(x,y+.37,z);
+  const pole=new t.Mesh(new t.CylinderGeometry(.03,.03,2.4,5),M.steel);pole.position.set(x,y+1.2,z);const um=new t.Mesh(new t.ConeGeometry(1.35,.55,8,1,true),umbM[u%2]);um.position.set(x,y+2.35,z);um.castShadow=true;
+  const ch=[];for(let a=0;a<3;a++){const an=a*2.1+u;const c=new t.Mesh(K.boxGeo(.42,.45,.42),M.eave);c.position.set(x+Math.cos(an)*.85,y+.22,z+Math.sin(an)*.85);const cb=new t.Mesh(K.boxGeo(.42,.45,.06),M.eave);cb.position.set(x+Math.cos(an)*1.05,y+.67,z+Math.sin(an)*1.05);cb.rotation.y=-an+Math.PI/2;ch.push(c,cb)}
+  [top,leg,pole,um,...ch].forEach(m=>{S.s.add(m);cafe.push(m)})};
+ let ui=0;for(let s2=14;s2<L-10;s2+=16)for(const sd of [-1,1]){if((ui++)%3===2)continue;table(A[0]+dx*s2+nx*4.2*sd,A[1]+dz*s2+nz*4.2*sd,ui)}
+ {const pc=[A[0]+dx*-6,A[1]+dz*-6];for(let i=0;i<10;i++){const an=1.2+i*.32;table(pc[0]+Math.cos(an)*24,pc[1]+Math.sin(an)*24,i)}}
  // gondola: terminal, towers, haul rope, cabins
  const G0=[A[0]+dx*-26,A[1]+dz*-26],G1=[860,-1010];const gy0=VY,gy1=S.raw(G1[0],G1[1]);
  const term=new t.Group;term.position.set(G0[0],gy0,G0[1]);term.rotation.y=Math.atan2(G1[0]-G0[0],G1[1]-G0[1]);S.s.add(term);
@@ -67,7 +82,7 @@ S.buildVillage=()=>{
  return bt=>{
   blds.forEach(b=>{const d=S.clamp((bt-b.o)/.3),n=b.floors.length,show=d*(n+1);b.grp.visible=d>0;
    b.floors.forEach((m,i)=>{const v=S.clamp(show-i);m.visible=v>0;m.scale.y=Math.max(.001,v);m.position.y=FH*i+FH*v/2;(m.userData.extra||[]).forEach(e=>e.visible=v>=1)});b.roof.forEach(m=>{m.visible=show>n+.15})});
-  const lit=S.ss(.78,.97,bt);for(const k of ['timber','timber2','plaster','plaster2','store'])M[k].emissiveIntensity=(k==='store'?1.6:1.25)*lit;M.glass.emissiveIntensity=1.2*lit;lampM.emissiveIntensity=3*lit;lamps.forEach(m=>m.visible=bt>.1);
+  const lit=S.ss(.78,.97,bt);for(const k of ['timber','timber2','plaster','plaster2','store'])M[k].emissiveIntensity=(k==='store'?1.6:1.25)*lit;M.glass.emissiveIntensity=1.2*lit;lampM.emissiveIntensity=3*lit;lamps.forEach(m=>m.visible=bt>.1);cafe.forEach(m=>m.visible=bt>.5);M.sign.emissiveIntensity=.5*lit;
   street.geometry.setDrawRange(0,bt>.03?street.userData.n:0);plaza.visible=bt>.03;
   const gv=bt>.55;term.visible=gv;towers.forEach(m=>m.visible=gv);ropes.forEach(([m])=>m.visible=bt>.62);
   const run=S.ss(.75,1,bt)*bt*40;cabs.forEach((c,i)=>{const up=i%2===0,f0=((i>>1)/22+run*.02)%1,f=up?f0:1-f0;c.visible=bt>.7;const [rm,pts]=ropes[up?0:1];const p=new t.CatmullRomCurve3(pts).getPointAt(S.clamp(f,0,.999));c.position.copy(p);c.rotation.y=term.rotation.y});
