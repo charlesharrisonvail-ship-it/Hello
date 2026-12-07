@@ -26,6 +26,8 @@ for f in os.listdir(src):
     nf=f.replace('_pg','_'+tag).replace('pg.html',tag+'.html')
     open(os.path.join(dst,nf),'w').write(s)
     if nf.endswith(('.py','.sh','.js','.html')): shutil.copy(os.path.join(dst,nf),os.path.join(work,nf))
-os.chmod(os.path.join(work,'getall.sh'),0o755)
+shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)),'startdata.sh'),os.path.join(work,'startdata.sh'))
+for sh in ('getall.sh','startdata.sh','pipeline.sh','enc.sh'):
+    if os.path.exists(os.path.join(work,sh)): os.chmod(os.path.join(work,sh),0o755)
 os.makedirs(os.path.join(work,'dl'),exist_ok=True); os.makedirs(os.path.join(work,'ski'),exist_ok=True)
 print('origin',X0,Y0,'lonlat',round(lo0,4),round(la0,4),round(lo1,4),round(la1,4))
