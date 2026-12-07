@@ -1,7 +1,9 @@
 # Vail villages: winter 3D map reel (EpiVail)
 
 60 s, 1080×1920, 30 fps. Output: `../output/vail-villages-winter.mp4`; Lofty thumbnail `../output/vail-villages-thumbnail.jpg`;
-caption in `caption.md`. Name pill (Charles, 2026-12-07): "Charles Harrison - Epique Colorado - Mountain Area Leader".
+caption in `caption.md`. Name pill (Charles, 2026-12-07): "Charles Harrison - Epique Colorado - Area Leader" (Mountain taken out).
+
+Ground texture (v2): real USDA NAIP 2023 aerial photos (Planetary Computer, `fetch_pc.py`), winterized by `photo_tex.py` (detail) and `photo_bg.py` (backdrop) — replaces the painted texture.
 
 **The tour:**
 

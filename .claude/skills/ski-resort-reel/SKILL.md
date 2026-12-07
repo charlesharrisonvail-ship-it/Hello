@@ -15,10 +15,11 @@ Finished videos and thumbnails: `tools/vail-flyover/output/`.
 
 - **All winter.** No half-summer look: snow everywhere, forests snow-loaded, never dark summer-green blocks.
 - **Realistic 3D trees, always** (Charles, 2026-12-01) — the snow-loaded spruce below. Not needed retroactively on the older reels.
+- **Photoreal ground** (Charles, 2026-12-07: the painted look "looks exactly the same"): drape real NAIP aerial photo, winterized, not a painted trail-map texture — `vail-villages/photo_tex.py` (`photo()`: keep real crowns cooled + snow dusting, snow open ground with hillshade + photo detail, rock on steep faces above ~3200 m) and `photo_bg.py` for the backdrop.
 - **Real buildings** from aerial photos (USDA NAIP), winterized: real roofs with snow, plowed streets.
 - **Ski runs labeled** trail-map style (● green, ■ blue, ◆ black, ◆◆ double) from OpenSkiMap names.
 - **No credit lines anywhere** — not on screen, not in captions (memory `epivail-reels-no-credits`).
-- **On-screen name:** "Charles Harrison - Mountain Area Leader Epique Colorado" pill throughout and on the closing card (Charles, 2026-12-05; replaces "Charles Harrison - Epique Realty Vail" on every new reel and thumbnail). For the Vail villages reel (2026-12-07) Charles asked for "Charles Harrison - Epique Colorado - Mountain Area Leader"; ask which wording stands for the next reel. This is the on-screen line only; captions are still signed `Charles Harrison, Epique Area/Growth Leader`.
+- **On-screen name:** "Charles Harrison - Mountain Area Leader Epique Colorado" pill throughout and on the closing card (Charles, 2026-12-05; replaces "Charles Harrison - Epique Realty Vail" on every new reel and thumbnail). **Current wording (Charles, 2026-12-07): "Charles Harrison - Epique Colorado - Area Leader"** — "Mountain" taken out; use this on new reels and thumbnails. This is the on-screen line only; captions are still signed `Charles Harrison, Epique Area/Growth Leader`.
 - **Music:** "Eternal Hope" (Kevin MacLeod), `atrim=58:103` for a 45 s reel, fades in/out, loudnorm -15 LUFS.
 - **Facts must be real.** Lift and run names from OpenSkiMap; elevations from USGS 3DEP at the lift station; place
   labels only where verified (OSM, lift geometry). Drop a label rather than guess (e.g. East Wall was dropped).

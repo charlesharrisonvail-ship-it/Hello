@@ -45,8 +45,8 @@
  .badge{position:absolute;right:40px;bottom:34px;background:#e8352b;color:#fff;font:800 24px Inter;padding:11px 20px;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.4)}</style></head>
 <body>
 <div id="shade"></div><div class="ov"><h1>Vail, Colorado</h1><h2>Lionshead, Vail Village and Golden Peak</h2></div>
-<div class="tag">Charles Harrison - Epique Colorado - Mountain Area Leader</div><div class="badge">▶ 3 villages + the Back Bowls</div>
-<div class="pin">📍 Vail, Colorado</div><div id="steps"></div><div class="brand" id="brand"><div>Charles Harrison - Epique Colorado - Mountain Area Leader</div></div>
+<div class="tag">Charles Harrison - Epique Colorado - Area Leader</div><div class="badge">▶ 3 villages + the Back Bowls</div>
+<div class="pin">📍 Vail, Colorado</div><div id="steps"></div><div class="brand" id="brand"><div>Charles Harrison - Epique Colorado - Area Leader</div></div>
 <div class="legend" id="legend"><div><i style="background:#ffb21a"></i>Ski lifts &amp; gondolas</div><div><i style="background:#22c9b8;width:30px;height:30px;border-radius:6px;margin-left:13px;margin-right:27px"></i>Large residences</div></div><div id="runs"></div><div id="labels"></div><div id="titles"></div><div id="pins"></div><div id="prog"><div class="pl">Base</div><div class="track"><div id="pfill"></div><div id="pdot"></div><div id="pmile"></div></div><div class="pr">Base</div></div>
 <script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
 <script type="module">
@@ -271,7 +271,7 @@ const PINS=[].map(([t,c,pos])=>{const d=document.createElement('div');d.classNam
   d.innerHTML=`<div class=pill style="background:${c}">${t}</div><div class=st></div><div class=dot style="background:${c}"></div>`;document.getElementById('pins').appendChild(d);return {d,pos};});
 const box=document.getElementById('titles');
 const els=T.map(([a,b,big,small,sig])=>{const d=document.createElement('div');d.className='title';d.style.top=a>1500?'150px':'300px';
-  d.innerHTML=(big?`<div class="big">${big}</div>`:'')+(small?`<div class="small">${small}</div>`:'')+(sig?`<div class="sig">Charles Harrison - Epique Colorado - Mountain Area Leader</div>`:'');box.appendChild(d);return d;});
+  d.innerHTML=(big?`<div class="big">${big}</div>`:'')+(small?`<div class="small">${small}</div>`:'')+(sig?`<div class="sig">Charles Harrison - Epique Colorado - Area Leader</div>`:'');box.appendChild(d);return d;});
 const shade=document.getElementById('shade');const pinT=document.querySelector('.pin');
 window.renderFrame=F=>{const f=F*BASE/TOTAL;
   const p=cr(KP,f),t=cr(KT,f); const g=elev(p.x,-p.z)+120; if(p.y<g)p.y=g;
