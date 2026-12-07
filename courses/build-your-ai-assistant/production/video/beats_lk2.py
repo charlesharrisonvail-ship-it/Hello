@@ -1,7 +1,7 @@
-# Lead to Keys (Part 2), Module 9: Who's Reading It. Narrated by AiRE (existing narration, transcribed; times in
+# Lead to Keys (Part 2), Module 2: Who's Reading It. Narrated by AiRE (existing narration, transcribed; times in
 # lead-to-keys/lk2-starts.json). Every line restates the narration.
 BEATS = [
- ("Module 9", """<h1 class="r" data-at="0.05">Know who's <em>reading it</em></h1>
+ ("Module 2", """<h1 class="r" data-at="0.05">Know who's <em>reading it</em></h1>
   <p class="lede r" data-at="0.4">A client profile &mdash; and a fair way to qualify a lead.</p>"""),
  ("The client profile", ""),
  ("It keeps five things", """<ol class="steps sm"><li class="r" data-at="0.05">What they're trying to do &mdash; buy, sell or both &mdash; and by when</li><li class="r" data-at="0.2">Must-haves and deal-breakers, in their own words</li><li class="r" data-at="0.35">How they like to hear from you &mdash; and how often</li><li class="r" data-at="0.55">Where they are now: pre-approved, listed, under contract</li><li class="r" data-at="0.75">What they've already told you</li></ol>"""),

@@ -1,7 +1,7 @@
-# Lead to Keys (Part 2), Module 12: Buyers. Narrated by AiRE (existing narration, transcribed; times in
+# Lead to Keys (Part 2), Module 5: Buyers. Narrated by AiRE (existing narration, transcribed; times in
 # lead-to-keys/lk5-starts.json). Every line restates the narration.
 BEATS = [
- ("Module 12", """<h1 class="r" data-at="0.05"><em>Buyers</em></h1>
+ ("Module 5", """<h1 class="r" data-at="0.05"><em>Buyers</em></h1>
   <p class="lede r" data-at="0.3">How to talk to them, compare homes for them &mdash; and answer them when they push back.</p>"""),
  ("Buyer communication", ""),
  ("Send a reason, not a link", """<div class="phone r" data-at="0.06"><div class="from">To your buyer &middot; three sentences</div><div class="bub">Why this home fits their must-haves &mdash; and the one honest drawback.</div></div>
@@ -15,7 +15,7 @@ BEATS = [
  ("Objection handling", """<div class="row wrap"><div class="quote r" data-at="0.1">&ldquo;It's overpriced.&rdquo;</div><div class="quote r" data-at="0.22">&ldquo;We want to wait for rates to drop.&rdquo;</div><div class="quote r" data-at="0.36">&ldquo;We saw something cheaper online.&rdquo;</div></div>
   <p class="lede r" data-at="0.6">Practice: the model plays a skeptical buyer with this client's profile. Then ask what you missed.</p>"""),
  ("Find the real concern", ""),
- ("Answer it honestly", """<div class="row"><div class="card tall r" data-at="0.05"><b>&ldquo;It's overpriced&rdquo;</b><span>your Module 10 comps &mdash; not a clever line</span></div><div class="card tall r" data-at="0.35"><b>&ldquo;We'll wait for rates&rdquo;</b><span>a lender for real numbers &mdash; nobody can predict rates</span></div></div>
+ ("Answer it honestly", """<div class="row"><div class="card tall r" data-at="0.05"><b>&ldquo;It's overpriced&rdquo;</b><span>your Module 3 comps &mdash; not a clever line</span></div><div class="card tall r" data-at="0.35"><b>&ldquo;We'll wait for rates&rdquo;</b><span>a lender for real numbers &mdash; nobody can predict rates</span></div></div>
   <div class="tag r" data-at="0.8">NEVER LET THE MODEL PROMISE THE MARKET</div>"""),
  ("The honest answer", """<h2 class="r" data-at="0.05">If it means wait or walk away &mdash; <em>say so.</em></h2>
   <p class="lede r" data-at="0.6">You'll keep that client for life.</p>"""),

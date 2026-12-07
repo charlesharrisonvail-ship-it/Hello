@@ -1,10 +1,10 @@
-# Lead to Keys (Part 2), Module 11: Sellers. Narrated by AiRE (existing narration, transcribed; times in
+# Lead to Keys (Part 2), Module 4: Sellers. Narrated by AiRE (existing narration, transcribed; times in
 # lead-to-keys/lk4-starts.json). Every line restates the narration.
 BEATS = [
- ("Module 11", """<h1 class="r" data-at="0.05"><em>Sellers</em></h1>
+ ("Module 4", """<h1 class="r" data-at="0.05"><em>Sellers</em></h1>
   <p class="lede r" data-at="0.3">Winning the listing &mdash; and keeping their trust after you have it.</p>"""),
  ("The listing presentation", ""),
- ("Build it around their three questions", """<div class="row"><div class="card tall r" data-at="0.15"><b>Your Module 10 report</b></div><div class="card tall r" data-at="0.25"><b>The seller's profile</b><span>from Module 9</span></div><div class="card tall r" data-at="0.35"><b>Your brand file</b></div></div>
+ ("Build it around their three questions", """<div class="row"><div class="card tall r" data-at="0.15"><b>Your Module 3 report</b></div><div class="card tall r" data-at="0.25"><b>The seller's profile</b><span>from Module 2</span></div><div class="card tall r" data-at="0.35"><b>Your brand file</b></div></div>
   <h2 class="r" data-at="0.6">Their three questions, in their order. <em>No more than 10 slides.</em></h2>"""),
  ("The part your competition can't match", """<h2 class="r" data-at="0.05">The plan isn't a promise. <em>It's a demonstration.</em></h2>
   <ol class="steps sm"><li class="r" data-at="0.3">One exterior photo of their house, from the street &mdash; with permission</li><li class="r" data-at="0.55">Make the drone clip from Part 1, Module 4</li><li class="r" data-at="0.8">Label it AI-generated</li></ol>"""),

@@ -1,7 +1,7 @@
-# Lead to Keys (Part 2), Module 14: Under Contract. Narrated by AiRE (existing narration, transcribed; times in
+# Lead to Keys (Part 2), Module 7: Under Contract. Narrated by AiRE (existing narration, transcribed; times in
 # lead-to-keys/lk7-starts.json). Every line restates the narration.
 BEATS = [
- ("Module 14", """<h1 class="r" data-at="0.05">Under <em>contract</em></h1>
+ ("Module 7", """<h1 class="r" data-at="0.05">Under <em>contract</em></h1>
   <p class="lede r" data-at="0.35">Where a mistake stops being embarrassing &mdash; and starts being expensive.</p>"""),
  ("The reminder matters most here", """<div class="tag r" data-at="0.05">PRACTICAL ADVICE &middot; NOT LEGAL ADVICE</div>
   <p class="lede r" data-at="0.4">What your state's contracts mean is for a local real estate attorney to explain.</p>"""),

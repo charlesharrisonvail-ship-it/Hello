@@ -1,4 +1,4 @@
-# Lead to Keys (Part 2), Module 8: The Listing. Narrated by AiRE (existing narration, transcribed; times in
+# Lead to Keys (Part 2), Module 1: The Listing. Narrated by AiRE (existing narration, transcribed; times in
 # lead-to-keys/lk1-starts.json). Every line restates the narration.
 BEATS = [
  ("Part 2 &middot; Lead to Keys", """<h1 class="r" data-at="0.05">Welcome to <em>Part 2</em></h1>
@@ -10,7 +10,7 @@ BEATS = [
  ("Where this happens", """<div class="row"><div class="card r" data-at="0.05"><b>Your chat app</b><span>ChatGPT or the Claude app &mdash; whichever you use</span></div></div>
   <h2 class="r" data-at="0.4">Part 1 made the marketing. <em>Part 2 is everything else.</em></h2>
   <div class="row"><div class="pill r" data-at="0.6">The words</div><div class="pill r" data-at="0.66">The people</div><div class="pill r" data-at="0.72">The numbers</div><div class="pill r" data-at="0.78">The paperwork</div></div>"""),
- ("Module 8 &middot; The listing", ""),
+ ("Module 1 &middot; The listing", ""),
  ("First, the fact sheet", """<h2 class="r" data-at="0.05">Before one sentence of marketing &mdash; <em>a fact sheet.</em></h2>
   <div class="row wrap"><div class="pill r" data-at="0.4">Beds</div><div class="pill r" data-at="0.44">Baths</div><div class="pill r" data-at="0.48">Square footage &middot; and its source</div><div class="pill r" data-at="0.53">Year built</div><div class="pill r" data-at="0.57">Lot size</div>
   <div class="pill r" data-at="0.61">Systems &amp; their ages</div><div class="pill r" data-at="0.65">Recent updates</div><div class="pill r" data-at="0.69">HOA</div><div class="pill r" data-at="0.73">Inclusions &amp; exclusions</div></div>"""),

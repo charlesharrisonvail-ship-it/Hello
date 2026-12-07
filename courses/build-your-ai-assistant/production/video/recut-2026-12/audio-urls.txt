@@ -5,3 +5,5 @@ lk5 https://resource2.heygen.ai/text_to_speech/b4dc84fd624640d09c4e6211a7825d42/
 lk6 https://resource2.heygen.ai/text_to_speech/b4dc84fd624640d09c4e6211a7825d42/b5bd92d295f34bc4aa1496105d476570/id=077b6b02cc484fda803d900f7ae4883c.wav
 lk7 https://resource2.heygen.ai/text_to_speech/b4dc84fd624640d09c4e6211a7825d42/b5bd92d295f34bc4aa1496105d476570/id=a7b759a904a6464ea1f3d2ca49b20ff6.wav
 lkc https://resource2.heygen.ai/text_to_speech/b4dc84fd624640d09c4e6211a7825d42/b5bd92d295f34bc4aa1496105d476570/id=b6dee4ba5f6041e995f1b71c6f5491db.wav
+lm6a https://resource2.heygen.ai/text_to_speech/b4dc84fd624640d09c4e6211a7825d42/b5bd92d295f34bc4aa1496105d476570/id=ece7e256a6ad4d968931014fc5216b80.wav
+lm6b https://resource2.heygen.ai/text_to_speech/b4dc84fd624640d09c4e6211a7825d42/b5bd92d295f34bc4aa1496105d476570/id=fcafa3bdd64f4569b1d369946371fdbd.wav
