@@ -87,3 +87,8 @@ Built 2026-11-08 in `harrison-development/` (static preview, not deployed).
 - Never use "see the home before it's built" — it is the render-shop cliché. The line came from real research: Rolls-Royce "commission"/"uniquely yours", Porsche "Individualization", Four Seasons "your home", DBOX's three-beat lines.
 - Cover film is now 1920x1080 (crf 33, 14.6 MB, ?v=20261207fhd), unwatermarked.
 - A subdivision scene built from the studio's HouseKit engine was tested and looked like a video game. Kept out of the film. The panel stays Architecture/Finish/Season/Light/Stage until real subdivision and commercial footage exists (his concept work, or a Blender + real-terrain render). Never let the panel claim scenes the film doesn't show.
+
+## Silver Larch (fictional HD concept, 2026-12-07)
+- Charles asked to "rip" three public plans (Flying Horse North sketch plan, Telluride MDP, Winter Park PDP) with a fake name. Agreed approach: borrow the program and ideas only (clustered lots around open space, resort hotel + clubhouse, golf along a creek, walkable base village at a gondola). Never trace their plats or show their names or drawings.
+- Fake town: **Silver Larch**. 730 ac, 528 homes, 140-key hotel, 60,000 sf village retail, 9 holes. Always labeled "Conceptual" / "Illustrative concept, not a real project".
+- Master plan: harrison-development/docs/preview/silver-larch/ (plan.py draws plan.svg/master-plan.png). The 3D subdivision and commercial film scenes are to be built from it once Charles approves the layout.
