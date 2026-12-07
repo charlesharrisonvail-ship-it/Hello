@@ -20,7 +20,7 @@
   <link rel="preload" href="assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css?v=20261207b">
   <link rel="stylesheet" href="css/motion3.css?v=20261124a">
-  <link rel="stylesheet" href="css/build-demo.css?v=20261206d">
+  <link rel="stylesheet" href="css/build-demo.css?v=20261207a">
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
@@ -117,13 +117,23 @@
 
     <!-- Build studio -->
     <section class="section section-tint hbd" id="build-demo" aria-labelledby="hbd-title">
-      <div class="wrap hbd-head">
-        <p class="hbd-kicker">The Build Studio</p>
-        <h2 id="hbd-title">See the home before it&rsquo;s built.</h2>
-        <p class="lede-dark">Choose the architecture, the finishes, the season and the hour of light, and watch a home rise on its site. For your own project, we film it from your plans, then market it, list it and sell it.</p>
-      </div>
       <div class="hbd-studio" id="hbd-studio">
-        <div class="hbd-cover" id="hbd-cover"><video data-bg muted loop playsinline preload="none" poster="assets/studio/cover.jpg" width="960" height="540" aria-label="Sample film: three mountain homes, in summer, fall and winter, built from an empty lot to a finished, landscaped home in the build studio"><source data-src="assets/studio/cover.mp4" type="video/mp4"></video><div><button type="button" class="btn btn-light" id="hbd-go">Open the build studio</button><p id="hbd-msg" role="status">Free to try. About 17 MB, best on Wi-Fi.</p></div></div>
+        <div class="hbd-cover" id="hbd-cover"><video data-bg muted loop playsinline preload="none" poster="assets/studio/cover.jpg" width="1280" height="720" aria-label="Sample film: three mountain homes, in summer, fall and winter, built from an empty lot to a finished, landscaped home in the build studio"><source data-src="assets/studio/cover.mp4?v=20261207" type="video/mp4"></video>
+          <div class="hbd-top"><p class="hbd-kicker">The Build Studio</p><span>Conceptual rendering</span></div>
+          <div class="hbd-copy">
+            <h2 id="hbd-title">See the home before it&rsquo;s built.</h2>
+            <p class="lede-dark">Choose the architecture, the finishes, the season and the hour of light, and watch a home rise on its site. For your own project, we film it from your plans, then market it, list it and sell it.</p>
+            <button type="button" class="btn btn-light" id="hbd-go">Open the build studio <span aria-hidden="true">&rarr;</span></button>
+            <p id="hbd-msg" role="status"></p>
+          </div>
+          <div class="hbd-panel" aria-hidden="true">
+            <div class="hbd-row"><small>Architecture</small><div class="hbd-seg" data-k="home"><span>Modern</span><span>Chalet</span><span>A-Frame</span></div></div>
+            <div class="hbd-row"><small>Exterior finish</small><div class="hbd-sw" data-k="finish"><i style="background:#B0713C"></i><i style="background:#3A3430"></i><i style="background:#D8CBB4"></i></div></div>
+            <div class="hbd-row"><small>Season</small><div class="hbd-seg" data-k="season"><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+            <div class="hbd-row"><small>Hour of light</small><div class="hbd-sl"><b></b></div><div class="hbd-lbl"><span>Dawn</span><span>Night</span></div></div>
+            <div class="hbd-rail" data-k="stage"><span>Lot</span><span>Frame</span><span>Finish</span></div>
+          </div>
+        </div>
       </div>
       <div class="wrap">
         <div class="hbd-real">
@@ -627,7 +637,7 @@
   <script src="js/hero-slider.js?v=20261207a" defer></script>
   <script src="js/motion3.js?v=20261124a"></script>
   <script src="js/eva-chat.js?v=20261124a" defer></script>
-  <script src="js/build-demo.js?v=20261205b" defer></script>
+  <script src="js/build-demo.js?v=20261207a" defer></script>
   <script src="js/explorer.js?v=20261206b" defer></script>
   <script type="module" src="js/terrain.js?v=20261202a"></script>
 </body>
