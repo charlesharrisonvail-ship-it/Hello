@@ -79,3 +79,11 @@ Built 2026-11-08 in `harrison-development/` (static preview, not deployed).
 - 2026-12-07: Removed reveals "The unveiling", "Snow globe" and "Block party" from the studio (Charles: keep it classy).
 - 2026-12-07: WATERMARK RULE (Charles): showcase films and pictures on the site carry NO watermark. The Harrison Development watermark appears only on what visitors make in the studio (records and saved frames). The old Build Studio cover film had it burned in; it is being re-rendered clean.
 - 2026-12-07: **Published** Build Studio redesign (Charles picked options 1 + 5, "publish"): full-bleed clean studio film (assets/studio/cover.mp4, 1280x720, 11 MB, rendered with mark:"none"; three homes: Modern/summer/golden, Chalet/fall/day, A-Frame/winter/dusk, 9.8 s each), headline lower left, white pill "Open the build studio", frosted configurator panel on the right that follows the film (js/build-demo.js). The film stays when the studio loads; the studio opens below it. Studio's top strip restyled quiet (no boxed, slanted two-card header). Old centered header removed.
+
+## HD Build Studio positioning (Charles, 2026-12-07) — live
+- Section name is **"HD Build Studio"** (not "Build Studio", not "The Studio"). Button: "Open the HD Build Studio".
+- Headline: **"Your project, in every season."** Lede: "From a single residence to a full subdivision or a commercial center, we film it from your plans before ground is broken. Then we market it, list it and sell it."
+- Charles does not want HD read as home-only: large-scale subdivision and commercial are in play.
+- Never use "see the home before it's built" — it is the render-shop cliché. The line came from real research: Rolls-Royce "commission"/"uniquely yours", Porsche "Individualization", Four Seasons "your home", DBOX's three-beat lines.
+- Cover film is now 1920x1080 (crf 33, 14.6 MB, ?v=20261207fhd), unwatermarked.
+- A subdivision scene built from the studio's HouseKit engine was tested and looked like a video game. Kept out of the film. The panel stays Architecture/Finish/Season/Light/Stage until real subdivision and commercial footage exists (his concept work, or a Blender + real-terrain render). Never let the panel claim scenes the film doesn't show.
