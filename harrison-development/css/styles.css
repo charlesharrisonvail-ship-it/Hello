@@ -757,3 +757,13 @@ html.motion-paused .vbc-phone{animation:none}
   .l2l-cap b{font-size:17px}
 }
 @media (prefers-reduced-motion:reduce){.l2l-grip{transition:none}}
+/* About, compact (Charles, 2026-12-08: "a lot smaller") */
+#about h2{font-size:clamp(1.7rem,2.8vw,2.3rem)}
+#about .portrait{max-width:180px;margin-top:22px}
+#about .portrait .frame::before{inset:8px -8px -8px 8px}
+#about .portrait figcaption{margin-top:14px;font-size:13px}
+#about .portrait figcaption strong{font-size:.98rem}
+#about .lede-dark{font-size:1rem;line-height:1.6;max-width:56ch}
+#about .about-more{margin-top:12px}
+#about .creds{font-size:.82rem;margin:16px 0 0}
+#about .portrait figcaption{width:320px}
