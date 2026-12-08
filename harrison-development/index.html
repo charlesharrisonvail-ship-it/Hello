@@ -21,6 +21,7 @@
   <link rel="stylesheet" href="css/styles.css?v=20261207b">
   <link rel="stylesheet" href="css/motion3.css?v=20261124a">
   <link rel="stylesheet" href="css/build-demo.css?v=20261207na1">
+<link rel="stylesheet" href="css/compact.css?v=20261207c1">
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
@@ -242,21 +243,11 @@
       <div class="wrap">
         <p class="eyebrow eyebrow-dark rv">Concept studies</p>
         <h2 id="concepts-title" class="rv">How we would launch a project.</h2>
-        <p class="lede-dark rv">Two more concept studies, built by Charles Harrison from public information, to show how we think about a launch. Scroll inside each preview, or press play. Below them is a sales tool for new construction that you can try yourself.</p>
+        <p class="lede-dark rv">Two concept studies built from public information, and a sales tool for new construction you can try yourself.</p>
         <p class="disclaimer rv"><strong>Not client work.</strong> These are independent concept studies prepared on public information. Harrison Development and EpiVail are not engaged by, affiliated with, or endorsed by the Town of Avon, the Town of Eagle, the Town of Minturn, Vail Resorts, the U.S. Forest Service, or any owner, developer, architect or agency, and do not represent these projects. No homes are offered for sale or rent here.</p>
 
-        <!-- Motion Prompt #152 Zoom on scroll: the concept page grows to fill the window -->
-        <div class="zstage" data-zoom>
-          <div class="zstage-pin">
-            <p class="zstage-kicker">Concept study 01 &middot; Eagle, Colorado</p>
-            <figure class="zstage-frame">
-              <img src="assets/concepts/red-mountain-ranch-hero.webp" width="1440" height="900" loading="lazy" alt="The Red Mountain Ranch concept page: Home, on the Eagle River, over a photograph of the river and a steel bridge.">
-              <p class="zstage-head" aria-hidden="true">Red Mountain Ranch</p>
-            </figure>
-            <p class="zstage-cap">From the public record to a launch plan. Keep scrolling.</p>
-          </div>
-        </div>
 
+        <div class="studies">
         <article class="study study-flip" aria-labelledby="study-rmr">
           <div class="study-media rv">
             <div class="phones">
@@ -282,12 +273,12 @@
             <p class="kicker">A planned riverfront neighborhood in Eagle</p>
             <h3 id="study-rmr">Red Mountain Ranch</h3>
             <p class="record"><strong>The public record.</strong> Town filings reviewed in November 2026 describe about 66 homes on the Eagle River. Sale or rental terms have not been published, so this study assumes neither.</p>
-            <h4>The concept</h4>
+            <details class="more"><summary>The concept</summary>
             <ol class="concept-list">
               <li>A story and brand direction drawn from the river, the site and the people likely to live there.</li>
               <li>Positioning and an interest list that stay accurate whatever the final terms turn out to be.</li>
               <li>A launch timeline with inquiry follow-up, plus a 30-second concept reel in which any AI-made visuals are labeled as concept art.</li>
-            </ol>
+            </ol></details>
             <p class="study-cta"><a href="#contact">Ask about this study</a></p>
           </div>
         </article>
@@ -307,12 +298,12 @@
             <p class="kicker">Planned community housing on the Eagle River near Avon</p>
             <h3 id="study-dowd">Dowd Junction</h3>
             <p class="record"><strong>The public record.</strong> Planning documents reviewed in October 2026 describe roughly 100 community homes in a first phase. Whether they will be rentals or for sale, and who will develop them, was not final in the public record.</p>
-            <h4>The concept</h4>
+            <details class="more"><summary>The concept</summary>
             <ol class="concept-list">
               <li>Plain-language eligibility guides and one clear interest list, so the people the homes are meant for can find them.</li>
               <li>A fair-housing-minded outreach plan in English and Spanish that reaches local employers and the wider eligible community.</li>
               <li>Application, lottery and move-in support designed to work for either rentals or sales.</li>
-            </ol>
+            </ol></details>
             <p class="study-cta"><a href="#contact">Ask about this study</a></p>
           </div>
         </article>
@@ -330,15 +321,16 @@
             <p class="kicker">A sales tool for new construction</p>
             <h3 id="study-rx">Residence Explorer</h3>
             <p class="record"><strong>What it is.</strong> A 3D model of a home, built from the builder&rsquo;s plans, that buyers can walk before it is framed. The home shown here is a sample; its rooms and square footage are demonstration data.</p>
-            <h4>What a buyer can do</h4>
+            <details class="more"><summary>What a buyer can do</summary>
             <ol class="concept-list">
               <li>Pick a level. The roof lifts away and that floor opens, furnished and lit.</li>
               <li>Tap a room for its size, the way it faces, its features and a view from inside, in square feet or square meters.</li>
               <li>Fly out to the grounds to see the hardscape and planting, then request a consultation from any room.</li>
-            </ol>
+            </ol></details>
             <p class="study-cta"><a href="#contact">Ask about an explorer for your project</a></p>
           </div>
         </article>
+        </div>
       </div>
     </section>
 
@@ -638,7 +630,7 @@
   <script src="js/hero-slider.js?v=20261207a" defer></script>
   <script src="js/motion3.js?v=20261124a"></script>
   <script src="js/eva-chat.js?v=20261124a" defer></script>
-  <script src="js/build-demo.js?v=20261207na1" defer></script>
+  <script src="js/build-demo.js?v=20261207c1" defer></script>
   <script src="js/explorer.js?v=20261206b" defer></script>
   <script type="module" src="js/terrain.js?v=20261202a"></script>
 </body>
