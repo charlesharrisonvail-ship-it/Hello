@@ -767,3 +767,6 @@ html.motion-paused .vbc-phone{animation:none}
 #about .about-more{margin-top:12px}
 #about .creds{font-size:.875rem;margin:16px 0 0}
 #about .portrait figcaption{width:320px}
+/* Footer: "More from" cards first, logo and contact below (Charles, 2026-12-08) */
+.foot-clean .foot-more{order:-1;border-top:0;border-bottom:1px solid rgba(238,241,243,.1);padding:0 0 40px;margin-bottom:12px}
+.foot-clean .foot-more .foot-h{margin-top:0!important}
