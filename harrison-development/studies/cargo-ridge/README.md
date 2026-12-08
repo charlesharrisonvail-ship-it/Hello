@@ -1,8 +1,12 @@
 # Cargo Ridge: concept study
 
-Independent Harrison Development concept study (2026-12-08): a high-end mountain
-neighborhood built from 40-foot high-cube shipping containers. 13 homes in three
-plans (Bunk, Lookout, Summit) around a shared lodge; 54 containers in all.
+Independent Harrison Development concept study (2026-12-08, enlarged the same day at
+Charles's request): a 10-acre (260 x 156 m), ranch-fenced mountain estate built from
+40-foot high-cube shipping containers. Nine estate homes in three plans (Lodge
+Residence ~3,900 sq ft, Ridge Estate ~5,100, Pinnacle ~6,400), plus stables with an
+arena and paddock, a club (gym, indoor and outdoor pools, spa), the Ridge House
+restaurant, a sled hill with warming hut, a skating pond and a gatehouse. 136
+containers in all.
 
 - `index.html`: the finished single-file page (interactive three.js model, brief,
   materials, mountain-readiness notes). Open it in any browser.

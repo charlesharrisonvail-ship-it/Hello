@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Cargo Ridge · Concept study · Harrison Development</title>
-<meta name="claude:search" content="An interactive 3D concept study of a mountain neighborhood built from shipping containers, with dark steel and charred cedar homes, glass walls and snow roofs around a shared lodge. Visitors orbit the model, switch winter or summer and day or dusk, and click a home to read its plan. Dark, minimal design with neon-yellow accents.">
+<meta name="claude:search" content="An interactive 3D concept study of a 10-acre mountain estate of large shipping-container homes with glass-and-timber great rooms, horse stables, a club with pools, a restaurant and a sled hill. Visitors orbit the model, switch winter or summer and day or dusk, and click a home to read its plan. Dark, minimal design with neon-yellow accents.">
 <style>
 @font-face{font-family:"Space Grotesk";src:url(data:font/woff2;base64,__SG__) format("woff2");font-weight:300 700;font-display:swap}
 @font-face{font-family:"Inter";src:url(data:font/woff2;base64,__INTER__) format("woff2");font-weight:100 900;font-display:swap}
@@ -84,7 +84,7 @@ footer img{height:36px;mix-blend-mode:screen;display:block;margin-bottom:1rem}
     <div class="panel">
       <div class="seg" role="group" aria-label="Season"><button type="button" data-set="winter:true">Winter</button><button type="button" data-set="winter:false">Summer</button></div>
       <div class="seg" role="group" aria-label="Light"><button type="button" data-set="dusk:false">Day</button><button type="button" data-set="dusk:true">Dusk</button></div>
-      <div class="seg" role="group" aria-label="Camera"><button type="button" data-view="orbit">Fly-around</button><button type="button" data-view="plan">Site plan</button><button type="button" data-view="eye">From a deck</button><button type="button" data-view="lodge">Lodge</button></div>
+      <div class="seg" role="group" aria-label="Camera"><button type="button" data-view="orbit">Fly-around</button><button type="button" data-view="plan">Site plan</button><button type="button" data-view="roof">Rooftop</button><button type="button" data-view="village">Village</button><button type="button" data-view="stables">Stables</button><button type="button" data-view="sled">Sled hill</button></div>
       <button type="button" class="btn" id="pause" aria-pressed="false">Pause motion</button>
       <span class="hint">Drag to orbit · scroll to zoom · click a home</span>
     </div>
@@ -92,7 +92,7 @@ footer img{height:36px;mix-blend-mode:screen;display:block;margin-bottom:1rem}
   <div class="title">
     <p class="k">Concept study · Harrison Development</p>
     <h1>Cargo Ridge</h1>
-    <p>A mountain neighborhood built from steel shipping containers, finished like a mountain lodge.</p>
+    <p>A 10-acre mountain estate of shipping-container residences, with stables, a club, a restaurant and a sled hill.</p>
   </div>
   <div class="badge">Independent concept study. Illustrative 3D model, not a design, survey, engineering or offering. © 2026 Harrison Development.</div>
   <aside id="info" hidden aria-live="polite"></aside>
@@ -101,51 +101,59 @@ footer img{height:36px;mix-blend-mode:screen;display:block;margin-bottom:1rem}
 <main>
   <section>
     <p class="k">The idea</p>
-    <h2>Factory-built boxes. Mountain-lodge finish.</h2>
-    <p class="lead" style="margin-top:1.2rem">Cargo Ridge takes the 40-foot high-cube shipping container, the most standard steel module in the world, and dresses it for the high country: charred cedar and blackened steel outside, whole walls of glass toward the view, and a real snow roof over every home. Thirteen residences step down a south-facing slope around a shared lodge, a skating pond and a heated lane.</p>
-    <p class="muted" style="max-width:62ch">It is a working concept for developers and landowners: a way to look at a modular product with a strong story, and at how it could be positioned and sold in Colorado's mountain markets.</p>
+    <h2>A 10-acre mountain estate, built from steel boxes</h2>
+    <p class="lead" style="margin-top:1.2rem">Cargo Ridge takes the 40-foot high-cube shipping container and builds it up into estate living. Nine large residences, each with a timber-and-glass great room under a steep gable, sit on generous lots across ten fenced acres, with their own stables, a private club, a restaurant, a sled hill and a skating pond.</p>
+    <p class="muted" style="max-width:62ch">It is a working concept for developers and landowners: a modular product with a strong story, positioned for the top of Colorado's mountain markets.</p>
     <div class="stats">
-      <div><b>13</b><span>residences, three plans</span></div>
-      <div><b>1</b><span>shared lodge</span></div>
-      <div><b>54</b><span>40-ft containers in total</span></div>
-      <div><b>320</b><span>sq ft gross per container</span></div>
+      <div><b>10</b><span>acres, ranch-fenced</span></div>
+      <div><b>9</b><span>estate residences</span></div>
+      <div><b>3,900–6,400</b><span>sq ft per home, gross</span></div>
+      <div><b>136</b><span>40-ft containers in all</span></div>
+      <div><b>5</b><span>shared amenities</span></div>
     </div>
   </section>
 
   <section>
-    <p class="k">The homes</p>
-    <h2>Three plans and a lodge</h2>
-    <p class="muted">Areas are rough gross figures from container footprints (a 40-foot high-cube is 40 × 8 ft, about 320 sq ft), plus glass links. Concept only.</p>
-    <div class="grid" id="cards"></div>
+    <p class="k">The residences</p>
+    <h2>Three estate plans</h2>
+    <p class="muted">Areas are rough gross figures: about 320 sq ft per 40-foot high-cube container plus each home's glass great room. Concept only.</p>
+    <div class="grid" id="cards-homes"></div>
+  </section>
+
+  <section>
+    <p class="k">The estate</p>
+    <h2>Stables, club, restaurant, sled hill</h2>
+    <p class="muted" style="max-width:62ch">Everything an owner would otherwise drive to, inside the fence.</p>
+    <div class="grid" id="cards-amen"></div>
   </section>
 
   <section>
     <p class="k">Materials</p>
-    <h2>A quiet, dark palette</h2>
-    <p class="muted" style="max-width:62ch">The containers stay legible, so the idea reads at a glance, but nothing looks like a shipyard. One bright note: every front door is painted Harrison Development yellow.</p>
+    <h2>Steel, cedar, glass, fir and stone</h2>
+    <p class="muted" style="max-width:62ch">The containers stay legible, so the idea reads at a glance, but the finish is mountain lodge: warm fir beams under every great-room gable, stone chimneys and pool surrounds. One bright note: every front door is painted Harrison Development yellow.</p>
     <div class="sw">
       <div><i style="background:repeating-linear-gradient(90deg,#2b3035 0 6px,#3a4046 6px 12px)"></i><b>Blackened steel</b><span>The container shell, matte charcoal</span></div>
-      <div><i style="background:repeating-linear-gradient(180deg,#2a2624 0 9px,#1a1716 9px 10px)"></i><b>Charred cedar</b><span>Shou sugi ban cladding over exterior insulation</span></div>
-      <div><i style="background:linear-gradient(135deg,#1d2c38,#3c5568 55%,#ffb36b)"></i><b>Low-iron glass</b><span>Full-height ends toward the view</span></div>
-      <div><i style="background:linear-gradient(#f2f5f8 0 55%,#24282c 55%)"></i><b>Standing-seam snow roof</b><span>Engineered roof built over the boxes</span></div>
-      <div><i style="background:#8a8d8f"></i><b>Board-formed concrete</b><span>Plinths that take up the slope</span></div>
+      <div><i style="background:repeating-linear-gradient(180deg,#232427 0 9px,#151617 9px 10px)"></i><b>Charred cedar</b><span>Shou sugi ban cladding over exterior insulation</span></div>
+      <div><i style="background:linear-gradient(135deg,#1d2c38,#3c5568 55%,#ffb36b)"></i><b>Low-iron glass</b><span>Full-height great rooms and box ends</span></div>
+      <div><i style="background:#7a5f45"></i><b>Douglas fir</b><span>Exposed beams, posts and soffits</span></div>
+      <div><i style="background:#6a6865"></i><b>Stone</b><span>Chimneys, plinths and pool surrounds</span></div>
       <div><i style="background:#DFFF1A"></i><b>HD yellow</b><span>Front doors only</span></div>
     </div>
   </section>
 
   <section>
-    <p class="k">Making it mountain-ready</p>
-    <h2>What a container needs to live at 8,000 feet</h2>
+    <p class="k">Making it real</p>
+    <h2>What an estate like this has to answer first</h2>
     <div class="two">
       <ul class="list">
-        <li><b>A real roof.</b><span>Container roofs are not built for mountain snow loads. Each home gets its own engineered roof structure over the boxes, which also gives the deep eaves.</span></li>
-        <li><b>A warm envelope.</b><span>Insulation goes outside the steel, behind the cedar, so the shell stays warm and dry and the glass has no cold bridges.</span></li>
-        <li><b>Steel where the walls open.</b><span>Every cut for glass is framed back in steel. Cantilevers are engineered, not improvised.</span></li>
+        <li><b>Zoning and density.</b><span>Nine homes, a restaurant and a club on ten acres is a land-use question before it is a design. County or town zoning, a PUD, or an HOA decides what fits.</span></li>
+        <li><b>Horses.</b><span>Equestrian use, manure handling, water and the number of horses per acre are set locally.</span></li>
+        <li><b>A real roof.</b><span>Container roofs are not built for mountain snow. Every box sits under an engineered roof, which also gives the deep eaves.</span></li>
       </ul>
       <ul class="list">
-        <li><b>Plinths and piers for slope and frost.</b><span>Concrete plinths set each home level on a sloping lot.</span></li>
-        <li><b>Design review first.</b><span>Many mountain towns have design guidelines. The cladding is meant to read as mountain modern, not industrial, but zoning, code and any HOA come before anything else.</span></li>
-        <li><b>A shorter season on site.</b><span>Modules can be fitted out in a factory while the site is prepared, which matters where the building season is short.</span></li>
+        <li><b>A warm envelope.</b><span>Insulation outside the steel, behind the cedar, keeps the shell warm and dry and the glass free of cold bridges.</span></li>
+        <li><b>Steel where walls open.</b><span>Every cut for glass is framed back in steel; the cantilevers are engineered, not improvised.</span></li>
+        <li><b>Design review.</b><span>Many mountain towns have design guidelines. The cladding, fir and stone are meant to read as mountain modern, not industrial.</span></li>
       </ul>
     </div>
   </section>
@@ -159,25 +167,29 @@ footer img{height:36px;mix-blend-mode:screen;display:block;margin-bottom:1rem}
 </main>
 <footer>
   <img src="data:image/png;base64,__LOGO__" alt="Harrison Development">
-  <p>© 2026 Harrison Development. All rights reserved. Cargo Ridge is an independent concept study and a working name. The site, layout, home count and areas are illustrative placeholders: no real parcel, developer or builder is shown, and nothing here is a design, survey, engineering, construction document or offer to sell.</p>
+  <p>© 2026 Harrison Development. All rights reserved. Cargo Ridge is an independent concept study and a working name. The 10-acre site, layout, home count, amenities and areas are illustrative placeholders: no real parcel, developer or builder is shown, and nothing here is a design, survey, engineering, construction document or offer to sell.</p>
   <p>3D model built in code with three.js (MIT). Fonts: Space Grotesk and Inter (SIL OFL).</p>
 </footer>
 <script>
 window.CARGO_RIDGE_TYPES = {
-  bunk: { kicker: "Plan A · 3 homes", name: "The Bunk", line: "Two containers side by side, joined by a glass breezeway.", n: "2", facts: ["2 containers + glass breezeway", "~830 sq ft gross", "1 bedroom + bunk room for the kids", "Glass end walls, hot tub deck"] },
-  lookout: { kicker: "Plan B · 5 homes", name: "The Lookout", line: "Two containers at grade, a third turned across the top and cantilevered about 12 ft each way.", n: "3", facts: ["3 containers", "~960 sq ft gross + roof decks", "2 bedrooms, upstairs living", "Glass at both ends of the upper box"] },
-  summit: { kicker: "Plan C · 5 homes", name: "The Summit", line: "An L of containers below; an upper pair cantilevers about 15 ft toward the view.", n: "5", facts: ["5 containers + two-storey glass stair", "~1,800 sq ft gross", "3 bedrooms, steel fireplace", "Grade terrace with hot tub"] },
-  lodge: { kicker: "Shared · 1 building", name: "The Lodge", line: "Two-storey container wings framing a timber-and-glass great room.", n: "8", facts: ["8 containers + great room", "Ski and bike lockers, sauna, cold plunge", "Fire terrace and two hot tubs", "Skating pond and heated lane"] }
+  pinnacle: { group: "homes", kicker: "Plan C · 3 homes", name: "The Pinnacle", line: "Three storeys of containers stacked crosswise over a glass great room, with the upper floor cantilevered toward the view.", n: "16", facts: ["16 containers + 10 × 12 m great room", "~6,400 sq ft gross", "6 bedrooms, guest suite, garage", "Rooftop terrace with hot tub", "Heated pool, fire pit, 40 m terrace"] },
+  ridge: { group: "homes", kicker: "Plan B · 4 homes", name: "The Ridge Estate", line: "Two-storey wings either side of a fir-and-glass great room; the east wing cantilevers about 16 ft over the terrace.", n: "12", facts: ["12 containers + great room", "~5,100 sq ft gross", "5 bedrooms; guest suite over the garage", "Heated infinity-edge pool and hot tub", "Stone chimney, fire terrace"] },
+  lodge: { group: "homes", kicker: "Plan A · 2 homes", name: "The Lodge Residence", line: "A steep-gabled great room framed by two-storey container wings.", n: "8", facts: ["8 containers + great room", "~3,900 sq ft gross", "4 bedrooms", "Hot tub and fire-pit terrace"] },
+  club: { group: "amen", kicker: "Shared · The Club", name: "Gym, pools & spa", line: "A glass pool hall with container wings for the gym and spa.", n: "10", facts: ["Indoor lap pool under glass", "Two-storey gym: weights, cardio, studio", "Spa: sauna, steam, cold plunge", "Outdoor heated pool, two hot tubs, fire pit"] },
+  restaurant: { group: "amen", kicker: "Shared · The Ridge House", name: "Restaurant", line: "A tall fir-and-glass dining hall on the village green, beside the skating pond.", n: "6", facts: ["Dining hall under a 7 m gable, stone hearth", "Container kitchen wing and wine room", "Rooftop bar", "Fire terrace with three fire pits"] },
+  stables: { group: "amen", kicker: "Shared · The Stables", name: "Equestrian center", line: "Container stall rows under one timber gable, with a riding arena and turnout paddock.", n: "6", facts: ["Barn with center aisle, tack and feed rooms", "40 × 20 m riding arena", "Fenced turnout paddock", "Black ranch fence around all ten acres"] },
+  sled: { group: "amen", kicker: "Shared · Sled Hill", name: "Sled hill", line: "Four groomed lanes on the north slope, a magic-carpet lift and a warming hut at the top.", n: "1", facts: ["Four flagged sled lanes", "Magic-carpet lift back up", "Container warming hut with fire pit", "Skating pond on the green below"] },
+  gate: { group: "", kicker: "Entry", name: "Gate & gatehouse", line: "Stone-pillar gate on the east lane, with a container gatehouse.", n: "1", facts: ["Heated lanes and driveways", "Lamp-lit loop road"] }
 };
 (function(){
-  var c = document.getElementById('cards');
-  ['bunk','lookout','summit','lodge'].forEach(function(k){
-    var d = window.CARGO_RIDGE_TYPES[k];
+  var T = window.CARGO_RIDGE_TYPES;
+  Object.keys(T).forEach(function(k){
+    var d = T[k], c = document.getElementById('cards-' + d.group); if (!c) return;
     var el = document.createElement('article'); el.className = 'card';
-    el.innerHTML = '<p class="k">'+d.kicker+'</p><span class="n">'+d.n+'</span><span class="muted" style="font-size:.8rem;margin-top:-.4rem">containers</span><h3>'+d.name+'</h3><p class="muted" style="margin:0;font-size:.92rem">'+d.line+'</p><ul>'+d.facts.map(function(f){return '<li>'+f+'</li>';}).join('')+'</ul><button type="button" class="btn" data-show="'+k+'">Show in the model</button>';
+    el.innerHTML = '<p class="k">'+d.kicker+'</p><span class="n">'+d.n+'</span><span class="muted" style="font-size:.8rem;margin-top:-.4rem">container'+(d.n==='1'?'':'s')+'</span><h3>'+d.name+'</h3><p class="muted" style="margin:0;font-size:.92rem">'+d.line+'</p><ul>'+d.facts.map(function(f){return '<li>'+f+'</li>';}).join('')+'</ul><button type="button" class="btn" data-show="'+k+'">Show in the model</button>';
     c.appendChild(el);
   });
-  c.addEventListener('click', function(e){ var b = e.target.closest('[data-show]'); if(b) document.querySelector('.stage').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); });
+  document.addEventListener('click', function(e){ var b = e.target.closest('main [data-show]'); if(b) document.querySelector('.stage').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); });
 })();
 </script>
 <script>__APP__</script>
