@@ -4891,7 +4891,7 @@
    "parentId": "level_as11368187",
    "slots": {
     "a": "scene:mat_qz1srd2zcngggrqc",
-    "b": "library:siding-lap-cedar"
+    "b": "scene:mat_q4rb77xt70t9d3tx"
    },
    "start": [
     18,
@@ -5193,7 +5193,7 @@
    "parentId": "level_as10367ff4",
    "slots": {
     "a": "scene:mat_qz1srd2zcngggrqc",
-    "b": "library:siding-lap-cedar"
+    "b": "scene:mat_q4rb77xt70t9d3tx"
    },
    "start": [
     4,
@@ -5433,7 +5433,7 @@
    "parentId": "level_as11368187",
    "slots": {
     "a": "scene:mat_qz1srd2zcngggrqc",
-    "b": "library:siding-lap-cedar"
+    "b": "scene:mat_q4rb77xt70t9d3tx"
    },
    "start": [
     0,
@@ -6655,6 +6655,30 @@
     }
    },
    "name": "#a7825c"
+  },
+  "mat_q4rb77xt70t9d3tx": {
+   "id": "mat_q4rb77xt70t9d3tx",
+   "material": {
+    "preset": "custom",
+    "properties": {
+     "color": "#7d5c45",
+     "metalness": 0,
+     "opacity": 1,
+     "roughness": 0.85,
+     "side": "front",
+     "transparent": false
+    },
+    "texture": {
+     "normalMap": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_planks_09/brown_planks_09_nor_gl_1k.jpg",
+     "normalScale": 1.5,
+     "repeat": [
+      0.5,
+      0.5
+     ],
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_planks_09/brown_planks_09_diff_1k.jpg"
+    }
+   },
+   "name": "Dark stained cedar"
   },
   "mat_qz1srd2zcngggrqc": {
    "id": "mat_qz1srd2zcngggrqc",
