@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cargo Ridge · Concept study · Harrison Development</title>
+<meta name="claude:search" content="An interactive 3D concept study of a mountain neighborhood built from shipping containers, with dark steel and charred cedar homes, glass walls and snow roofs around a shared lodge. Visitors orbit the model, switch winter or summer and day or dusk, and click a home to read its plan. Dark, minimal design with neon-yellow accents.">
+<style>
+@font-face{font-family:"Space Grotesk";src:url(data:font/woff2;base64,__SG__) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Inter";src:url(data:font/woff2;base64,__INTER__) format("woff2");font-weight:100 900;font-display:swap}
+:root{--bg:#14181C;--raised:#1A2026;--deep:#0E1114;--text:#EEF1F3;--soft:#A9B1B7;--neon:#DFFF1A;--line:rgba(238,241,243,.12)}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;margin:0}
+h1{font-weight:300;font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.04}
+h2{font-weight:400;font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.1}
+h3{font-weight:400;font-size:1.25rem}
+a{color:var(--neon)}
+.k{font:500 .72rem/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--neon);margin:0 0 .7rem}
+.stage{position:relative;height:min(92vh,960px);min-height:560px;background:var(--deep);overflow:hidden}
+#scene{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+.top{position:absolute;inset:0 0 auto 0;display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;padding:1.2rem 1.4rem;pointer-events:none;background:linear-gradient(180deg,rgba(14,17,20,.78),rgba(14,17,20,0))}
+.brand img{height:44px;width:auto;mix-blend-mode:screen;display:block}
+.stage::after{content:"";position:absolute;inset:auto 0 0 0;height:42%;background:linear-gradient(0deg,rgba(14,17,20,.82),rgba(14,17,20,0));pointer-events:none}
+.title{position:absolute;z-index:2;left:1.4rem;bottom:1.4rem;max-width:min(560px,calc(100% - 2.8rem));pointer-events:none;text-shadow:0 2px 24px rgba(0,0,0,.55)}
+.title p{color:var(--text);margin:.6rem 0 0;max-width:46ch}
+.panel{pointer-events:auto;display:flex;flex-direction:column;gap:.45rem;align-items:flex-end}
+.seg{display:flex;background:rgba(14,17,20,.72);border:1px solid var(--line);border-radius:999px;padding:3px;backdrop-filter:blur(8px)}
+.seg button,.btn{font:500 .8rem/1 Inter,sans-serif;color:var(--soft);background:none;border:0;border-radius:999px;padding:.55rem .85rem;cursor:pointer;transition:background .2s,color .2s}
+.seg button[aria-pressed=true]{background:var(--neon);color:#0E1114}
+.seg button:hover{color:var(--text)}.seg button[aria-pressed=true]:hover{color:#0E1114}
+.btn{border:1px solid var(--line);background:rgba(14,17,20,.72)}
+.btn:hover{color:var(--text);border-color:var(--neon)}
+button:focus-visible{outline:2px solid var(--neon);outline-offset:2px}
+.badge{position:absolute;z-index:2;right:1.4rem;bottom:1.4rem;font-size:.72rem;color:var(--soft);background:rgba(14,17,20,.72);border:1px solid var(--line);border-radius:6px;padding:.45rem .65rem;max-width:300px;text-align:right}
+.hint{color:var(--soft);font-size:.75rem}
+#info{position:absolute;right:1.4rem;top:50%;transform:translateY(-50%);width:min(330px,calc(100% - 2.8rem));background:rgba(20,24,28,.92);border:1px solid var(--line);border-left:3px solid var(--neon);border-radius:10px;padding:1.1rem 1.2rem;backdrop-filter:blur(10px)}
+#info h3{font-size:1.5rem;font-weight:300}
+#info p{margin:.4rem 0;color:var(--soft);font-size:.9rem}
+#info ul{margin:.6rem 0 0;padding-left:1.1rem;font-size:.88rem}
+#info .x{position:absolute;top:.4rem;right:.6rem;background:none;border:0;color:var(--soft);font-size:1.4rem;cursor:pointer}
+main{max-width:1180px;margin:0 auto;padding:0 1.4rem}
+section{padding:4.5rem 0;border-bottom:1px solid var(--line)}
+.lead{font-size:1.15rem;color:var(--text);max-width:62ch}
+.muted{color:var(--soft)}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:2rem}
+.card{background:var(--raised);border:1px solid var(--line);border-radius:12px;padding:1.3rem 1.3rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;transition:border-color .25s,transform .25s}
+.card:hover{border-color:rgba(223,255,26,.55);transform:translateY(-3px)}
+.card .n{font:300 2.6rem/1 "Space Grotesk",sans-serif;color:var(--neon)}
+.card ul{margin:.2rem 0 0;padding-left:1.1rem;color:var(--soft);font-size:.9rem}
+.card button{align-self:flex-start;margin-top:auto}
+.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem;margin-top:2rem}
+.sw div{border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--raised)}
+.sw i{display:block;height:86px}
+.sw b{display:block;font:400 .98rem "Space Grotesk",sans-serif;padding:.7rem .9rem 0}
+.sw span{display:block;font-size:.82rem;color:var(--soft);padding:.15rem .9rem .8rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:2rem}
+.list{list-style:none;padding:0;margin:0}
+.list li{padding:.95rem 0;border-top:1px solid var(--line)}
+.list b{font-weight:500;color:var(--text)}
+.list span{display:block;color:var(--soft);font-size:.93rem}
+.cta{display:inline-block;margin-top:1.6rem;background:var(--neon);color:#0E1114;text-decoration:none;font-weight:600;padding:.85rem 1.3rem;border-radius:999px}
+.stats{display:flex;flex-wrap:wrap;gap:2.4rem;margin-top:2rem}
+.stats div b{display:block;font:300 2.4rem/1 "Space Grotesk",sans-serif}
+.stats div span{color:var(--soft);font-size:.85rem}
+footer{max-width:1180px;margin:0 auto;padding:2.4rem 1.4rem 3rem;color:var(--soft);font-size:.82rem}
+footer img{height:36px;mix-blend-mode:screen;display:block;margin-bottom:1rem}
+@media (max-width:760px){
+  .two{grid-template-columns:1fr}
+  .top{flex-direction:column}.panel{align-items:flex-start}
+  .title{bottom:4.8rem}.badge{left:1.4rem;right:auto;text-align:left;bottom:1rem}
+  #info{top:auto;bottom:1rem;transform:none}
+  .brand img{height:34px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="stage">
+  <canvas id="scene" aria-label="Interactive 3D concept model of Cargo Ridge. Drag to orbit, scroll or pinch to zoom, click a home for details."></canvas>
+  <div class="top">
+    <a class="brand" href="https://harrisondev.org" style="pointer-events:auto"><img src="data:image/png;base64,__LOGO__" alt="Harrison Development"></a>
+    <div class="panel">
+      <div class="seg" role="group" aria-label="Season"><button type="button" data-set="winter:true">Winter</button><button type="button" data-set="winter:false">Summer</button></div>
+      <div class="seg" role="group" aria-label="Light"><button type="button" data-set="dusk:false">Day</button><button type="button" data-set="dusk:true">Dusk</button></div>
+      <div class="seg" role="group" aria-label="Camera"><button type="button" data-view="orbit">Fly-around</button><button type="button" data-view="plan">Site plan</button><button type="button" data-view="eye">From a deck</button><button type="button" data-view="lodge">Lodge</button></div>
+      <button type="button" class="btn" id="pause" aria-pressed="false">Pause motion</button>
+      <span class="hint">Drag to orbit · scroll to zoom · click a home</span>
+    </div>
+  </div>
+  <div class="title">
+    <p class="k">Concept study · Harrison Development</p>
+    <h1>Cargo Ridge</h1>
+    <p>A mountain neighborhood built from steel shipping containers, finished like a mountain lodge.</p>
+  </div>
+  <div class="badge">Independent concept study. Illustrative 3D model, not a design, survey, engineering or offering. © 2026 Harrison Development.</div>
+  <aside id="info" hidden aria-live="polite"></aside>
+</div>
+
+<main>
+  <section>
+    <p class="k">The idea</p>
+    <h2>Factory-built boxes. Mountain-lodge finish.</h2>
+    <p class="lead" style="margin-top:1.2rem">Cargo Ridge takes the 40-foot high-cube shipping container, the most standard steel module in the world, and dresses it for the high country: charred cedar and blackened steel outside, whole walls of glass toward the view, and a real snow roof over every home. Thirteen residences step down a south-facing slope around a shared lodge, a skating pond and a heated lane.</p>
+    <p class="muted" style="max-width:62ch">It is a working concept for developers and landowners: a way to look at a modular product with a strong story, and at how it could be positioned and sold in Colorado's mountain markets.</p>
+    <div class="stats">
+      <div><b>13</b><span>residences, three plans</span></div>
+      <div><b>1</b><span>shared lodge</span></div>
+      <div><b>54</b><span>40-ft containers in total</span></div>
+      <div><b>320</b><span>sq ft gross per container</span></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="k">The homes</p>
+    <h2>Three plans and a lodge</h2>
+    <p class="muted">Areas are rough gross figures from container footprints (a 40-foot high-cube is 40 × 8 ft, about 320 sq ft), plus glass links. Concept only.</p>
+    <div class="grid" id="cards"></div>
+  </section>
+
+  <section>
+    <p class="k">Materials</p>
+    <h2>A quiet, dark palette</h2>
+    <p class="muted" style="max-width:62ch">The containers stay legible, so the idea reads at a glance, but nothing looks like a shipyard. One bright note: every front door is painted Harrison Development yellow.</p>
+    <div class="sw">
+      <div><i style="background:repeating-linear-gradient(90deg,#2b3035 0 6px,#3a4046 6px 12px)"></i><b>Blackened steel</b><span>The container shell, matte charcoal</span></div>
+      <div><i style="background:repeating-linear-gradient(180deg,#2a2624 0 9px,#1a1716 9px 10px)"></i><b>Charred cedar</b><span>Shou sugi ban cladding over exterior insulation</span></div>
+      <div><i style="background:linear-gradient(135deg,#1d2c38,#3c5568 55%,#ffb36b)"></i><b>Low-iron glass</b><span>Full-height ends toward the view</span></div>
+      <div><i style="background:linear-gradient(#f2f5f8 0 55%,#24282c 55%)"></i><b>Standing-seam snow roof</b><span>Engineered roof built over the boxes</span></div>
+      <div><i style="background:#8a8d8f"></i><b>Board-formed concrete</b><span>Plinths that take up the slope</span></div>
+      <div><i style="background:#DFFF1A"></i><b>HD yellow</b><span>Front doors only</span></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="k">Making it mountain-ready</p>
+    <h2>What a container needs to live at 8,000 feet</h2>
+    <div class="two">
+      <ul class="list">
+        <li><b>A real roof.</b><span>Container roofs are not built for mountain snow loads. Each home gets its own engineered roof structure over the boxes, which also gives the deep eaves.</span></li>
+        <li><b>A warm envelope.</b><span>Insulation goes outside the steel, behind the cedar, so the shell stays warm and dry and the glass has no cold bridges.</span></li>
+        <li><b>Steel where the walls open.</b><span>Every cut for glass is framed back in steel. Cantilevers are engineered, not improvised.</span></li>
+      </ul>
+      <ul class="list">
+        <li><b>Plinths and piers for slope and frost.</b><span>Concrete plinths set each home level on a sloping lot.</span></li>
+        <li><b>Design review first.</b><span>Many mountain towns have design guidelines. The cladding is meant to read as mountain modern, not industrial, but zoning, code and any HOA come before anything else.</span></li>
+        <li><b>A shorter season on site.</b><span>Modules can be fitted out in a factory while the site is prepared, which matters where the building season is short.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <p class="k">Where Harrison Development comes in</p>
+    <h2>Development advisory &amp; project sales</h2>
+    <p class="lead" style="margin-top:1.2rem">Positioning and naming, concept visuals like this one, launch marketing and licensed sales for developers, builders and landowners in Colorado's mountain markets.</p>
+    <a class="cta" href="https://harrisondev.org">Request a project consultation</a>
+  </section>
+</main>
+<footer>
+  <img src="data:image/png;base64,__LOGO__" alt="Harrison Development">
+  <p>© 2026 Harrison Development. All rights reserved. Cargo Ridge is an independent concept study and a working name. The site, layout, home count and areas are illustrative placeholders: no real parcel, developer or builder is shown, and nothing here is a design, survey, engineering, construction document or offer to sell.</p>
+  <p>3D model built in code with three.js (MIT). Fonts: Space Grotesk and Inter (SIL OFL).</p>
+</footer>
+<script>
+window.CARGO_RIDGE_TYPES = {
+  bunk: { kicker: "Plan A · 3 homes", name: "The Bunk", line: "Two containers side by side, joined by a glass breezeway.", n: "2", facts: ["2 containers + glass breezeway", "~830 sq ft gross", "1 bedroom + bunk room for the kids", "Glass end walls, hot tub deck"] },
+  lookout: { kicker: "Plan B · 5 homes", name: "The Lookout", line: "Two containers at grade, a third turned across the top and cantilevered about 12 ft each way.", n: "3", facts: ["3 containers", "~960 sq ft gross + roof decks", "2 bedrooms, upstairs living", "Glass at both ends of the upper box"] },
+  summit: { kicker: "Plan C · 5 homes", name: "The Summit", line: "An L of containers below; an upper pair cantilevers about 15 ft toward the view.", n: "5", facts: ["5 containers + two-storey glass stair", "~1,800 sq ft gross", "3 bedrooms, steel fireplace", "Grade terrace with hot tub"] },
+  lodge: { kicker: "Shared · 1 building", name: "The Lodge", line: "Two-storey container wings framing a timber-and-glass great room.", n: "8", facts: ["8 containers + great room", "Ski and bike lockers, sauna, cold plunge", "Fire terrace and two hot tubs", "Skating pond and heated lane"] }
+};
+(function(){
+  var c = document.getElementById('cards');
+  ['bunk','lookout','summit','lodge'].forEach(function(k){
+    var d = window.CARGO_RIDGE_TYPES[k];
+    var el = document.createElement('article'); el.className = 'card';
+    el.innerHTML = '<p class="k">'+d.kicker+'</p><span class="n">'+d.n+'</span><span class="muted" style="font-size:.8rem;margin-top:-.4rem">containers</span><h3>'+d.name+'</h3><p class="muted" style="margin:0;font-size:.92rem">'+d.line+'</p><ul>'+d.facts.map(function(f){return '<li>'+f+'</li>';}).join('')+'</ul><button type="button" class="btn" data-show="'+k+'">Show in the model</button>';
+    c.appendChild(el);
+  });
+  c.addEventListener('click', function(e){ var b = e.target.closest('[data-show]'); if(b) document.querySelector('.stage').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); });
+})();
+</script>
+<script>__APP__</script>
+</body>
+</html>
