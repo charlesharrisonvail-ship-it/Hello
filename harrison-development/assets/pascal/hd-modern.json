@@ -552,7 +552,7 @@
    "slots": {
     "base": "library:flooring-wallstone1",
     "capital": "library:flooring-wallstone1",
-    "shaft": "library:flooring-wallstone1"
+    "shaft": "scene:mat_31mazyrsk5967i4k"
    },
    "spiralRibCount": 0,
    "spiralTwist": 0,
@@ -6122,6 +6122,30 @@
  ],
  "collections": {},
  "materials": {
+  "mat_31mazyrsk5967i4k": {
+   "id": "mat_31mazyrsk5967i4k",
+   "material": {
+    "preset": "custom",
+    "properties": {
+     "color": "#ffffff",
+     "metalness": 0,
+     "opacity": 1,
+     "roughness": 0.95,
+     "side": "front",
+     "transparent": false
+    },
+    "texture": {
+     "normalMap": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_08/rock_wall_08_nor_gl_1k.jpg",
+     "normalScale": 1,
+     "repeat": [
+      0.5,
+      0.5
+     ],
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_08/rock_wall_08_diff_1k.jpg"
+    }
+   },
+   "name": "Grey mountain stone"
+  },
   "mat_b0y5iyz7ozej407n": {
    "id": "mat_b0y5iyz7ozej407n",
    "material": {
