@@ -2140,6 +2140,440 @@
    "type": "floor-opening",
    "visible": true
   },
+  "item_2qw6yj2k0gxixtwi": {
+   "asset": {
+    "category": "trim",
+    "dimensions": [
+     17.35,
+     0.36,
+     12.4
+    ],
+    "id": "script_8cf5da1fc4de7f4e",
+    "name": "Floor-line band",
+    "offset": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "source": "mine",
+    "src": "artifact://8cf5da1fc4de7f4e847228be50ba88a5dd9bf780c7cb5e70de9ec398d0e6ea5c",
+    "thumbnail": ""
+   },
+   "children": [],
+   "id": "item_2qw6yj2k0gxixtwi",
+   "metadata": {
+    "reason": "Dark metal band at the floor line, matching the upper floor's metal panels and hiding the light plate edge"
+   },
+   "name": "Floor-line band",
+   "object": "node",
+   "parentId": "level_as11368187",
+   "position": [
+    12.475,
+    3.17,
+    4
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "slots": {
+    "metal": "scene:mat_zi8dsqxpculu30ua"
+   },
+   "source": {
+    "artifact": "8cf5da1fc4de7f4e847228be50ba88a5dd9bf780c7cb5e70de9ec398d0e6ea5c",
+    "kind": "script",
+    "language": "three",
+    "manifest": {
+     "anchors": [],
+     "animations": [],
+     "bounds": {
+      "max": [
+       8.675,
+       0.36,
+       6.2
+      ],
+      "min": [
+       -8.675,
+       0,
+       -6.2
+      ]
+     },
+     "collider": false,
+     "cutout": false,
+     "cutters": [],
+     "lights": [],
+     "params": [],
+     "parts": [
+      {
+       "bounds": {
+        "max": [
+         8.675,
+         0.36,
+         6.2
+        ],
+        "min": [
+         -8.675,
+         0,
+         -6.2
+        ]
+       },
+       "id": "band",
+       "type": "trim"
+      },
+      {
+       "bounds": {
+        "max": [
+         8.635,
+         0.02,
+         6.15
+        ],
+        "min": [
+         -8.635,
+         0,
+         -6.15
+        ]
+       },
+       "id": "soffit",
+       "type": "panel"
+      }
+     ],
+     "slots": [
+      {
+       "color": "#2a2c2f",
+       "emissive": false,
+       "id": "metal",
+       "label": "metal",
+       "metalness": 0.6,
+       "roughness": 0.45,
+       "transparent": false
+      }
+     ],
+     "surfaces": [
+      {
+       "part": "soffit",
+       "polygon": [
+        [
+         -8.635,
+         -6.15
+        ],
+        [
+         8.635,
+         -6.15
+        ],
+        [
+         8.635,
+         -4.1
+        ],
+        [
+         -8.635,
+         -4.1
+        ]
+       ],
+       "y": 0.02
+      },
+      {
+       "part": "soffit",
+       "polygon": [
+        [
+         5.675,
+         -4.1
+        ],
+        [
+         8.625,
+         -4.1
+        ],
+        [
+         8.625,
+         6.15
+        ],
+        [
+         5.675,
+         6.15
+        ]
+       ],
+       "y": 0.02
+      },
+      {
+       "part": "band",
+       "polygon": [
+        [
+         -8.675,
+         6.16
+        ],
+        [
+         8.675,
+         6.16
+        ],
+        [
+         8.675,
+         6.2
+        ],
+        [
+         -8.675,
+         6.2
+        ]
+       ],
+       "y": 0.36
+      },
+      {
+       "part": "band",
+       "polygon": [
+        [
+         -8.675,
+         -6.2
+        ],
+        [
+         8.675,
+         -6.2
+        ],
+        [
+         8.675,
+         -6.16
+        ],
+        [
+         -8.675,
+         -6.16
+        ]
+       ],
+       "y": 0.36
+      },
+      {
+       "part": "band",
+       "polygon": [
+        [
+         8.635,
+         -6.16
+        ],
+        [
+         8.675,
+         -6.16
+        ],
+        [
+         8.675,
+         6.16
+        ],
+        [
+         8.635,
+         6.16
+        ]
+       ],
+       "y": 0.36
+      },
+      {
+       "part": "band",
+       "polygon": [
+        [
+         -8.675,
+         -6.16
+        ],
+        [
+         -8.635,
+         -6.16
+        ],
+        [
+         -8.635,
+         6.16
+        ],
+        [
+         -8.675,
+         6.16
+        ]
+       ],
+       "y": 0.36
+      }
+     ],
+     "triangles": 72,
+     "undersides": [
+      {
+       "part": "soffit",
+       "plane": [
+        0,
+        -1,
+        0,
+        0
+       ],
+       "polygon": [
+        [
+         -8.635,
+         -6.15
+        ],
+        [
+         8.635,
+         -6.15
+        ],
+        [
+         8.635,
+         -4.1
+        ],
+        [
+         -8.635,
+         -4.1
+        ]
+       ]
+      },
+      {
+       "part": "soffit",
+       "plane": [
+        0,
+        -1,
+        0,
+        0
+       ],
+       "polygon": [
+        [
+         5.675,
+         -4.1
+        ],
+        [
+         8.625,
+         -4.1
+        ],
+        [
+         8.625,
+         6.15
+        ],
+        [
+         5.675,
+         6.15
+        ]
+       ]
+      },
+      {
+       "part": "band",
+       "plane": [
+        0,
+        -1,
+        0,
+        0
+       ],
+       "polygon": [
+        [
+         -8.675,
+         6.16
+        ],
+        [
+         8.675,
+         6.16
+        ],
+        [
+         8.675,
+         6.2
+        ],
+        [
+         -8.675,
+         6.2
+        ]
+       ]
+      },
+      {
+       "part": "band",
+       "plane": [
+        0,
+        -1,
+        0,
+        0
+       ],
+       "polygon": [
+        [
+         -8.675,
+         -6.2
+        ],
+        [
+         8.675,
+         -6.2
+        ],
+        [
+         8.675,
+         -6.16
+        ],
+        [
+         -8.675,
+         -6.16
+        ]
+       ]
+      },
+      {
+       "part": "band",
+       "plane": [
+        0,
+        -1,
+        0,
+        0
+       ],
+       "polygon": [
+        [
+         8.635,
+         -6.16
+        ],
+        [
+         8.675,
+         -6.16
+        ],
+        [
+         8.675,
+         6.16
+        ],
+        [
+         8.635,
+         6.16
+        ]
+       ]
+      },
+      {
+       "part": "band",
+       "plane": [
+        0,
+        -1,
+        0,
+        0
+       ],
+       "polygon": [
+        [
+         -8.675,
+         -6.16
+        ],
+        [
+         -8.635,
+         -6.16
+        ],
+        [
+         -8.635,
+         6.16
+        ],
+        [
+         -8.675,
+         6.16
+        ]
+       ]
+      }
+     ]
+    },
+    "meta": {
+     "description": "Dark metal band at the floor line plus dark soffit under the cantilevered upper floor.",
+     "parent": "6158b132f3c424100d8875071e3149eecb4e40f25ac6c17c777e450f52d369a8"
+    },
+    "params": {},
+    "script": "7878c9980bc44c485f0bf2399bb16b508b85405f368a281507c6aff8f9e9cf46"
+   },
+   "type": "item",
+   "visible": true
+  },
   "item_as34cb9190": {
    "asset": {
     "attachTo": "ceiling",
@@ -3281,7 +3715,8 @@
     "ceiling_as09f7264c",
     "slab_asea9cc392",
     "stair_as0a27b358",
-    "floor-opening_as5e5fbf00"
+    "floor-opening_as5e5fbf00",
+    "item_2qw6yj2k0gxixtwi"
    ],
    "height": 3.5,
    "id": "level_as11368187",
@@ -4015,7 +4450,11 @@
    ],
    "recessed": false,
    "slots": {
-    "surface": "scene:mat_wi4k87qssjyab6b1"
+    "edge": "scene:mat_b0y5iyz7ozej407n",
+    "riser": "scene:mat_b0y5iyz7ozej407n",
+    "side": "scene:mat_b0y5iyz7ozej407n",
+    "surface": "scene:mat_wi4k87qssjyab6b1",
+    "underside": "scene:mat_b0y5iyz7ozej407n"
    },
    "thickness": 0.3,
    "type": "slab",
@@ -6258,6 +6697,20 @@
     }
    },
    "name": "#8d8a84"
+  },
+  "mat_zi8dsqxpculu30ua": {
+   "id": "mat_zi8dsqxpculu30ua",
+   "material": {
+    "properties": {
+     "color": "#2a2c2f",
+     "metalness": 0.6,
+     "opacity": 1,
+     "roughness": 0.45,
+     "side": "front",
+     "transparent": false
+    }
+   },
+   "name": "#2a2c2f, roughness 0.45, metalness 0.6"
   }
  },
  "familyVersions": {
