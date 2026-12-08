@@ -550,8 +550,8 @@
    "shaftTaper": 0,
    "shaftTwistStep": 0,
    "slots": {
-    "base": "library:flooring-wallstone1",
-    "capital": "library:flooring-wallstone1",
+    "base": "scene:mat_31mazyrsk5967i4k",
+    "capital": "scene:mat_31mazyrsk5967i4k",
     "shaft": "scene:mat_31mazyrsk5967i4k"
    },
    "spiralRibCount": 0,

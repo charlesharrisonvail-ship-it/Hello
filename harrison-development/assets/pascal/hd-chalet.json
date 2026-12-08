@@ -566,8 +566,8 @@
    "shaftTaper": 0,
    "shaftTwistStep": 0,
    "slots": {
-    "base": "library:flooring-wallstone1",
-    "capital": "library:flooring-wallstone1",
+    "base": "scene:mat_ihxpyr16otq6w33y",
+    "capital": "scene:mat_ihxpyr16otq6w33y",
     "shaft": "scene:mat_ihxpyr16otq6w33y"
    },
    "spiralRibCount": 0,
