@@ -13,7 +13,7 @@
 .hbd-path ol{gap:14px 22px;grid-template-columns:repeat(2,minmax(0,1fr))}
 .hbd-path li{padding-top:10px;font-size:15px}
 .hbd-path b{font-size:1.1rem}
-.hbd-legal{margin-top:14px;font-size:13px}
+.hbd-legal{margin-top:14px;font-size:14px}
 @media(max-width:959px){.hbd-path{margin-top:28px}}
 @media(max-width:520px){.hbd-path ol{grid-template-columns:1fr}}
 
@@ -26,10 +26,10 @@
 .services li .deliv{margin-top:auto;padding-top:6px;font-size:14px}
 .services .num{font-size:.85rem}
 @media(min-width:1000px){.services{grid-template-columns:repeat(6,1fr)}.services li{grid-column:span 2}.services li:nth-child(4){grid-column:2 / span 2}}
-#services .media-note{margin-top:10px;font-size:12px}
+#services .media-note{margin-top:10px;font-size:14px}
 
 /* Concepts: three studies side by side, smaller previews, detail folded away */
-#concepts .disclaimer{font-size:13px;padding:10px 14px;margin-top:16px;max-width:none}
+#concepts .disclaimer{font-size:14px;padding:10px 14px;margin-top:16px;max-width:none}
 .studies{display:grid;gap:28px;margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
 .studies .study,.studies .study-flip{display:flex;flex-direction:column;gap:16px;margin:0;padding-top:18px;border-top:2px solid var(--ink)}
 .studies .study-flip .study-media,.studies .study-flip .study-copy{order:0}
@@ -39,13 +39,13 @@
 .studies .phone figcaption{font-size:12px;margin-top:6px}
 .studies .browser-scroll{height:268px}
 .studies .rx-promo{max-width:240px}
-.studies .media-note{font-size:12px;margin-top:8px}
+.studies .media-note{font-size:14px;margin-top:8px}
 .studies .cv-open,.studies .rx-open{margin-top:10px;min-height:40px;padding:8px 14px;font-size:14px}
 .studies .study-copy h3{font-size:1.45rem;margin-bottom:10px}
 .studies .record{font-size:14px;padding:10px 12px}
 .studies .study-cta{margin-top:12px;font-size:15px}
 .more{margin-top:12px}
-.more summary{cursor:pointer;font:700 13px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);padding:8px 0;list-style-position:outside}
+.more summary{cursor:pointer;font:700 14px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);padding:8px 0;list-style-position:outside}
 .more summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .more .concept-list li{font-size:14px;padding:6px 0}
 

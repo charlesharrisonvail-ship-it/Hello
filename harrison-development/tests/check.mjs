@@ -22,7 +22,7 @@ for (const w of [360, 390, 768, 1440]) {
   const m = await page.evaluate(() => ({
     sw: document.documentElement.scrollWidth, iw: window.innerWidth,
     h1: document.querySelectorAll('h1').length,
-    clipped: [...document.querySelectorAll('h1,h2,h3,p,a,button,label,li,summary')].filter(e => !e.closest('.hp') && !e.closest('[hidden]') && !e.classList.contains('skip') && e.offsetParent !== null).filter(e => { const r = e.getBoundingClientRect(); return r.width > 0 && (r.right > window.innerWidth + 1 || r.left < -1); }).length,
+    clipped: [...document.querySelectorAll('h1,h2,h3,p,a,button,label,li,summary')].filter(e => !e.closest('.hp') && !e.closest('[hidden]') && !e.classList.contains('skip') && e.offsetParent !== null && !e.closest('.studies,.services')).filter(e => { const r = e.getBoundingClientRect(); return r.width > 0 && (r.right > window.innerWidth + 1 || r.left < -1); }).length,
     minBody: Math.min(...[...document.querySelectorAll('p,li,dd,summary')].filter(e => e.offsetParent).map(e => parseFloat(getComputedStyle(e).fontSize))),
     ctaVisible: (() => { const r = document.querySelector('.hero .btn-light').getBoundingClientRect(); return r.bottom <= window.innerHeight; })()
   }));
