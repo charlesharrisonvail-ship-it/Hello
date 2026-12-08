@@ -2,9 +2,9 @@
 
 Drafts for Charles. Nothing is posted until he posts it.
 
-The same film as the harrisondev.org hero (2026-12-08): a modern home in summer
-and a chalet in fall, each built from a staked lot to finished landscaping, then
-the modern residence landscaped in early fall. Silent; add music in the app.
+The same film as the harrisondev.org hero (2026-12-08): a modern home built from
+a staked lot in summer, the same residence landscaped in early fall at golden
+hour, then a chalet built from a staked lot to finished landscaping in fall. Silent; add music in the app.
 
 | File | Size | Post it on |
 |---|---|---|
