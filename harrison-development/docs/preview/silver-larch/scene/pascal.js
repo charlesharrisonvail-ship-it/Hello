@@ -71,7 +71,7 @@ S.buildPascal=(J,O,y0,rot)=>{const N=J.nodes,G=new t.Group;G.position.set(O[0],y
  for(const r of Object.values(N).filter(n=>n.type==='roof')){const yb=base(r);for(const sid of r.children||[]){const g=N[sid];if(!g||g.type!=='roof-segment')continue;
   const W=(g.width||17)+g.overhang*2,D=g.depth+g.overhang*2,th=Math.max(.25,g.deckThickness||.1);
   add(box(W,th,D),[M(r.wallMaterialPreset,frame),M(r.wallMaterialPreset,frame),M(r.topMaterialPreset,frame),white,M(r.wallMaterialPreset,frame),M(r.wallMaterialPreset,frame)],r.position[0],yb+th/2,r.position[2]);
-  add(box(W-.1,.18,D-.1),std({color:'#f2f4f8',roughness:.85}),r.position[0],yb+th+.09,r.position[2]);
+  add(box(W-.1,.18,D-.1),std({color:window.SEASON==='fall'?'#4b4946':'#f2f4f8',roughness:.85}),r.position[0],yb+th+.09,r.position[2]);
   add(box(W+.04,.32,D+.04),M(r.wallMaterialPreset,frame),r.position[0],yb+th/2-.05,r.position[2]).scale.set(1,1,1)}}
  // ---- stair
  for(const s of Object.values(N).filter(n=>n.type==='stair')){const yb=base(s),sg=N[(s.children||[])[0]]||{};const n=s.stepCount||16,len=sg.length||5,hh=sg.height||3.5,Wd=s.width||1.1;const tm=floorWood;
