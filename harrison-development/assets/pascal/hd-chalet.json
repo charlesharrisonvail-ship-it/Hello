@@ -3702,6 +3702,325 @@
    "type": "item",
    "visible": true
   },
+  "item_j10f5n7k8xfwhce2": {
+   "asset": {
+    "category": "trim",
+    "dimensions": [
+     14.56,
+     0.36,
+     13.56
+    ],
+    "id": "script_47396fe8d05b9732",
+    "name": "Floor-line band",
+    "offset": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "source": "mine",
+    "src": "artifact://47396fe8d05b9732b4fc91a06a5a008a1cec947fc157f9f0b43f52480df96617",
+    "thumbnail": ""
+   },
+   "children": [],
+   "id": "item_j10f5n7k8xfwhce2",
+   "metadata": {
+    "reason": "Dark bronze belt course at the floor line, matching the window frames and hiding the plate edge between storeys"
+   },
+   "name": "Floor-line band",
+   "object": "node",
+   "parentId": "level_as2b9b5bd4",
+   "position": [
+    7,
+    3.17,
+    6.5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "slots": {
+    "metal": "scene:mat_fwsuj5x12xqhaz5q"
+   },
+   "source": {
+    "artifact": "47396fe8d05b9732b4fc91a06a5a008a1cec947fc157f9f0b43f52480df96617",
+    "kind": "script",
+    "language": "three",
+    "manifest": {
+     "anchors": [],
+     "animations": [],
+     "bounds": {
+      "max": [
+       7.28,
+       0.36,
+       6.78
+      ],
+      "min": [
+       -7.28,
+       0,
+       -6.78
+      ]
+     },
+     "collider": false,
+     "cutout": false,
+     "cutters": [],
+     "lights": [],
+     "params": [],
+     "parts": [
+      {
+       "bounds": {
+        "max": [
+         7.28,
+         0.36,
+         6.78
+        ],
+        "min": [
+         -7.28,
+         0,
+         -6.78
+        ]
+       },
+       "id": "band",
+       "type": "trim"
+      }
+     ],
+     "slots": [
+      {
+       "color": "#3b2f26",
+       "emissive": false,
+       "id": "metal",
+       "label": "metal",
+       "metalness": 0.35,
+       "roughness": 0.5,
+       "transparent": false
+      }
+     ],
+     "surfaces": [
+      {
+       "part": "band",
+       "polygon": [
+        [
+         -7.28,
+         -6.78
+        ],
+        [
+         7.28,
+         -6.78
+        ],
+        [
+         7.28,
+         -6.74
+        ],
+        [
+         -7.28,
+         -6.74
+        ]
+       ],
+       "y": 0.36
+      },
+      {
+       "part": "band",
+       "polygon": [
+        [
+         -7.28,
+         6.74
+        ],
+        [
+         7.28,
+         6.74
+        ],
+        [
+         7.28,
+         6.78
+        ],
+        [
+         -7.28,
+         6.78
+        ]
+       ],
+       "y": 0.36
+      },
+      {
+       "part": "band",
+       "polygon": [
+        [
+         -7.28,
+         -6.74
+        ],
+        [
+         -7.24,
+         -6.74
+        ],
+        [
+         -7.24,
+         6.74
+        ],
+        [
+         -7.28,
+         6.74
+        ]
+       ],
+       "y": 0.36
+      },
+      {
+       "part": "band",
+       "polygon": [
+        [
+         7.24,
+         -6.74
+        ],
+        [
+         7.28,
+         -6.74
+        ],
+        [
+         7.28,
+         6.74
+        ],
+        [
+         7.24,
+         6.74
+        ]
+       ],
+       "y": 0.36
+      }
+     ],
+     "triangles": 48,
+     "undersides": [
+      {
+       "part": "band",
+       "plane": [
+        0,
+        -1,
+        0,
+        0
+       ],
+       "polygon": [
+        [
+         -7.28,
+         -6.78
+        ],
+        [
+         7.28,
+         -6.78
+        ],
+        [
+         7.28,
+         -6.74
+        ],
+        [
+         -7.28,
+         -6.74
+        ]
+       ]
+      },
+      {
+       "part": "band",
+       "plane": [
+        0,
+        -1,
+        0,
+        0
+       ],
+       "polygon": [
+        [
+         -7.28,
+         6.74
+        ],
+        [
+         7.28,
+         6.74
+        ],
+        [
+         7.28,
+         6.78
+        ],
+        [
+         -7.28,
+         6.78
+        ]
+       ]
+      },
+      {
+       "part": "band",
+       "plane": [
+        0,
+        -1,
+        0,
+        0
+       ],
+       "polygon": [
+        [
+         -7.28,
+         -6.74
+        ],
+        [
+         -7.24,
+         -6.74
+        ],
+        [
+         -7.24,
+         6.74
+        ],
+        [
+         -7.28,
+         6.74
+        ]
+       ]
+      },
+      {
+       "part": "band",
+       "plane": [
+        0,
+        -1,
+        0,
+        0
+       ],
+       "polygon": [
+        [
+         7.24,
+         -6.74
+        ],
+        [
+         7.28,
+         -6.74
+        ],
+        [
+         7.28,
+         6.74
+        ],
+        [
+         7.24,
+         6.74
+        ]
+       ]
+      }
+     ]
+    },
+    "meta": {
+     "description": "Slim dark bronze band wrapping the house at the line between the stone ground floor and the cedar upper floor."
+    },
+    "params": {},
+    "script": "ed9466bce99ed242620538a67fe504837975611a5fea733e28ea98c110e88aa3"
+   },
+   "type": "item",
+   "visible": true
+  },
   "level_as2359bef2": {
    "baseElevation": 0,
    "children": [
@@ -3769,7 +4088,8 @@
     "ceiling_asf9d63c5a",
     "slab_as41ec5cc1",
     "stair_asc8dc29b3",
-    "floor-opening_as50a025ab"
+    "floor-opening_as50a025ab",
+    "item_j10f5n7k8xfwhce2"
    ],
    "height": 3.5,
    "id": "level_as2b9b5bd4",
@@ -7847,6 +8167,20 @@
    },
    "name": "#3b2f26"
   },
+  "mat_fwsuj5x12xqhaz5q": {
+   "id": "mat_fwsuj5x12xqhaz5q",
+   "material": {
+    "properties": {
+     "color": "#3b2f26",
+     "metalness": 0.35,
+     "opacity": 1,
+     "roughness": 0.5,
+     "side": "front",
+     "transparent": false
+    }
+   },
+   "name": "#3b2f26, roughness 0.5, metalness 0.35"
+  },
   "mat_ihxpyr16otq6w33y": {
    "id": "mat_ihxpyr16otq6w33y",
    "material": {
@@ -7867,30 +8201,6 @@
       0.5
      ],
      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_08/rock_wall_08_diff_1k.jpg"
-    }
-   },
-   "name": "Grey mountain stone"
-  },
-  "mat_lc4w4hk9qc5siz6m": {
-   "id": "mat_lc4w4hk9qc5siz6m",
-   "material": {
-    "preset": "custom",
-    "properties": {
-     "color": "#8c8a86",
-     "metalness": 0,
-     "opacity": 1,
-     "roughness": 0.92,
-     "side": "front",
-     "transparent": false
-    },
-    "texture": {
-     "normalMap": "https://editor.pascal.app/material/flooring/stone_wall/stone_wall_normal_512.ktx2",
-     "normalScale": 1.2,
-     "repeat": [
-      0.5,
-      0.5
-     ],
-     "url": "https://editor.pascal.app/material/flooring/stone_wall/stone_wall_normal_512.ktx2"
     }
    },
    "name": "Grey mountain stone"
@@ -7936,30 +8246,6 @@
     }
    },
    "name": "#2a2420"
-  },
-  "mat_wc1fpd8015u4t2mf": {
-   "id": "mat_wc1fpd8015u4t2mf",
-   "material": {
-    "preset": "custom",
-    "properties": {
-     "color": "#a3a09b",
-     "metalness": 0,
-     "opacity": 1,
-     "roughness": 0.92,
-     "side": "front",
-     "transparent": false
-    },
-    "texture": {
-     "normalMap": "https://editor.pascal.app/material/flooring/stone_wall/stone_wall_normal_512.ktx2",
-     "normalScale": 1.2,
-     "repeat": [
-      0.5,
-      0.5
-     ],
-     "url": "https://editor.pascal.app/material/flooring/stone_wall/stone_wall_ao_512.ktx2"
-    }
-   },
-   "name": "Grey mountain stone AO"
   },
   "mat_wt69wgtwth556o8a": {
    "id": "mat_wt69wgtwth556o8a",
