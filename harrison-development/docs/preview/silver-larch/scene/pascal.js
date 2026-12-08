@@ -59,7 +59,7 @@ S.buildPascal=(J,O,y0,rot)=>{const N=J.nodes,G=new t.Group;G.position.set(O[0],y
  // ---- slabs / floors / ceilings
  const ext=(poly,th,mat,y)=>{const sh=new t.Shape(poly.map(([x,z])=>new t.Vector2(x,-z)));const g=new t.ExtrudeGeometry(sh,{depth:th,bevelEnabled:false});g.rotateX(-Math.PI/2);
   const uv=g.attributes.uv;for(let i=0;i<uv.count;i++)uv.setXY(i,uv.getX(i),uv.getY(i));const m=new t.Mesh(g,mat);m.position.y=y;m.castShadow=m.receiveShadow=true;G.add(m);return m};
- for(const s of Object.values(N).filter(n=>n.type==='slab')){const yb=base(s),top=yb+(s.elevation||0),th=s.thickness||.2;const sl=s.slots||{};
+ let slabK=0;for(const s of Object.values(N).filter(n=>n.type==='slab')){const yb=base(s),top=yb+(s.elevation||0)+(slabK++)*.008,th=s.thickness||.2;const sl=s.slots||{};
   const side=M(sl.side||sl.edge,white),surf=sl.surface?M(sl.surface,floorWood):floorWood;
   const m=ext(s.polygon,th,[surf,side],top-th);if(yb>0&&!sl.surface&&s.name==='Floor plate')m.material=[floorWood,side];}
  for(const c of Object.values(N).filter(n=>n.type==='ceiling')){const yb=base(c),hh=Math.max(...Object.values(N).filter(w=>w.type==='wall'&&w.parentId===c.parentId).map(w=>w.height||3));
