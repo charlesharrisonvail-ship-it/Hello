@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build Studio options</title>
+<style>
+@font-face{font-family:"Inter";src:url("../../../assets/fonts/inter-latin-wght-normal.woff2") format("woff2");font-weight:100 900}
+@font-face{font-family:"Space Grotesk";src:url("../../../assets/fonts/space-grotesk-latin-wght-normal.woff2") format("woff2");font-weight:300 700}
+:root{--ink:#EEF1F3;--soft:#AEB6BD;--dim:#7C868E;--bg:#0F1317;--line:rgba(238,241,243,.14);--acc:#DFFF1A;--serif:"Space Grotesk",Inter,sans-serif;--sans:Inter,system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:#0B0E11;color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+.opt-label{font:600 13px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#14181C;background:var(--acc);display:inline-block;padding:8px 12px;margin:40px 0 0 40px}
+section{position:relative;overflow:hidden}
+.kick{font:500 13px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--soft)}
+h2{font-family:var(--serif);font-weight:300;letter-spacing:-.03em;line-height:1.02;margin:0}
+.btn{display:inline-flex;align-items:center;gap:12px;height:54px;padding:0 26px;border-radius:999px;background:var(--ink);color:#0F1317;font:600 15px/1 var(--sans);text-decoration:none;letter-spacing:.01em}
+.btn i{font-style:normal;transition:transform .3s}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.crop{object-position:center 85%}
+
+/* 1 Cinema */
+.o1{height:900px;background:#000}
+
+.o1::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,10,12,.55) 0,rgba(8,10,12,0) 30%,rgba(8,10,12,0) 45%,rgba(8,10,12,.92) 100%),linear-gradient(90deg,rgba(8,10,12,.6),rgba(8,10,12,0) 60%)}
+.o1 .in{position:absolute;z-index:2;left:80px;right:80px;bottom:72px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:40px}
+.o1 h2{font-size:96px;max-width:900px;margin:22px 0 24px}
+.o1 p{max-width:560px;color:#C9D0D5;font-size:18px;line-height:1.6;margin:0 0 34px}
+.o1 .rail{display:flex;gap:0;border-top:1px solid var(--line);padding-top:18px;min-width:420px}
+.o1 .rail span{flex:1;font:500 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
+.o1 .rail span.on{color:var(--ink)}
+.o1 .rail span::before{content:"";display:block;height:2px;margin:-19px 0 17px;background:transparent}
+.o1 .rail span.on::before{background:var(--ink)}
+.o1 .top{position:absolute;z-index:2;top:44px;left:80px;right:80px;display:flex;justify-content:space-between}
+.o1 .tc{font:500 12px/1 var(--sans);letter-spacing:.2em;color:var(--soft);text-transform:uppercase}
+
+/* 2 Triptych */
+.o2{background:var(--bg);padding:110px 80px 100px}
+.o2 .hd{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end;margin-bottom:56px}
+.o2 h2{font-size:76px;margin-top:22px}
+.o2 .hd p{color:var(--soft);font-size:18px;line-height:1.65;margin:0}
+.o2 .cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;height:560px}
+.o2 .col{position:relative;border-radius:4px;overflow:hidden}
+.o2 .col .img{transition:opacity .6s}
+.o2 .col .lot{opacity:0}
+.o2 .col:hover .lot{opacity:1}
+.o2 .col::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.78))}
+.o2 .cap{position:absolute;z-index:2;left:28px;right:28px;bottom:26px;display:flex;justify-content:space-between;align-items:end}
+.o2 .cap b{display:block;font:300 32px/1.1 var(--serif);letter-spacing:-.02em}
+.o2 .cap small{font:500 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:#C9D0D5}
+.o2 .cap em{font:500 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;font-style:normal;color:#C9D0D5;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:9px 13px}
+.o2 .ft{display:flex;justify-content:space-between;align-items:center;margin-top:40px}
+.o2 .ft span{color:var(--dim);font-size:14px}
+
+/* 3 Editorial split */
+.o3{background:#EEF1F3;color:#14181C;padding:120px 80px;display:grid;grid-template-columns:5fr 7fr;gap:80px;align-items:center}
+.o3 .kick{color:#667078}
+.o3 h2{font-size:80px;margin:24px 0 28px}
+.o3 p{font-size:18px;line-height:1.65;color:#4A535A;margin:0 0 40px;max-width:480px}
+.o3 .btn{background:#14181C;color:#EEF1F3}
+.o3 ol{list-style:none;padding:0;margin:52px 0 0;border-top:1px solid #C9D0D5}
+.o3 li{display:grid;grid-template-columns:56px 1fr auto;padding:16px 0;border-bottom:1px solid #C9D0D5;font-size:16px;color:#30383E}
+.o3 li b{font:400 14px/1.6 var(--serif);color:#8A939A}
+.o3 li span{color:#8A939A;font-size:14px}
+.o3 .frame{position:relative;aspect-ratio:4/5;border-radius:2px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(20,24,28,.45)}
+.o3 .frame .img{object-position:55% 60%}
+.o3 .tag{position:absolute;left:24px;bottom:24px;background:rgba(238,241,243,.92);color:#14181C;padding:14px 18px;border-radius:2px;font-size:13px;line-height:1.5}
+.o3 .tag b{display:block;font:500 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:#667078;margin-bottom:6px}
+
+/* 4 Stage sequence */
+.o4{background:var(--bg);padding:120px 80px 110px;text-align:center}
+.o4 h2{font-size:84px;margin:24px auto 22px;max-width:1000px}
+.o4 .lede{color:var(--soft);font-size:18px;line-height:1.65;max-width:620px;margin:0 auto 70px}
+.o4 .seq{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:left}
+.o4 .st{position:relative}
+.o4 .ph{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:3px}
+.o4 .ph .img{object-position:50% 55%;transform:scale(1.25);transform-origin:50% 55%}
+.o4 .ln{position:relative;height:1px;background:var(--line);margin:26px 0 20px}
+.o4 .ln::before{content:"";position:absolute;left:0;top:-4px;width:9px;height:9px;border-radius:50%;background:var(--ink)}
+.o4 .st b{display:block;font:300 26px/1.1 var(--serif);letter-spacing:-.02em;margin-bottom:8px}
+.o4 .st span{color:var(--dim);font-size:15px;line-height:1.55}
+.o4 .n{font:500 12px/1 var(--sans);letter-spacing:.22em;color:var(--dim);display:block;margin-bottom:12px}
+.o4 .cta{margin-top:64px;display:flex;gap:14px;justify-content:center}
+
+/* 5 Configurator */
+.o5{height:900px;background:#000}
+.o5 .img{object-position:40% 60%}
+.o5::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,10,12,.82) 0,rgba(8,10,12,.35) 45%,rgba(8,10,12,0) 70%)}
+.o5 .in{position:absolute;z-index:2;left:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;max-width:560px}
+.o5 h2{font-size:82px;margin:24px 0 26px}
+.o5 p{color:#C9D0D5;font-size:18px;line-height:1.6;margin:0 0 38px}
+.o5 .panel{position:absolute;z-index:2;right:64px;top:50%;transform:translateY(-50%);width:340px;background:rgba(15,19,23,.62);backdrop-filter:blur(22px) saturate(1.2);-webkit-backdrop-filter:blur(22px) saturate(1.2);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:26px}
+.o5 .row{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.o5 .row:last-of-type{border-bottom:0}
+.o5 .row small{display:block;font:500 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
+.o5 .seg{display:flex;gap:6px}
+.o5 .seg span{flex:1;text-align:center;font-size:13px;padding:9px 0;border-radius:8px;color:#C9D0D5;background:rgba(255,255,255,.05)}
+.o5 .seg span.on{background:var(--ink);color:#0F1317;font-weight:600}
+.o5 .sw{display:flex;gap:10px}
+.o5 .sw i{width:30px;height:30px;border-radius:50%;border:2px solid transparent}
+.o5 .sw i.on{border-color:var(--ink);box-shadow:inset 0 0 0 3px #0F1317}
+.o5 .sl{position:relative;height:2px;background:rgba(255,255,255,.15);margin:14px 2px 6px}
+.o5 .sl::before{content:"";position:absolute;left:0;width:72%;height:2px;background:var(--ink)}
+.o5 .sl::after{content:"";position:absolute;left:72%;top:-6px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--ink)}
+.o5 .lbl{display:flex;justify-content:space-between;font-size:12px;color:var(--dim)}
+.o5 .rec{margin-top:18px;display:flex;align-items:center;justify-content:center;gap:10px;height:46px;border-radius:10px;border:1px solid rgba(255,255,255,.2);font-size:14px;font-weight:600}
+.o5 .rec::before{content:"";width:9px;height:9px;border-radius:50%;background:#FF4D4D}
+
+.note{position:absolute;z-index:3;font-size:12px;color:rgba(238,241,243,.55)}
+.o1 .note{right:80px;top:44px}
+</style></head><body>
+
+<div class="opt-label">Option 1 · Cinema</div>
+<section class="o1" id="o1">
+  <img class="img" src="img/m_night.webp" alt="" style="object-position:55% 60%;transform:scale(1.3) translateX(8%)">
+  <div class="top"><span class="kick">The Build Studio</span><span class="tc">Conceptual rendering</span></div>
+  <div class="in">
+    <div>
+      <h2>See the home<br>before it&rsquo;s built.</h2>
+      <p>Choose the architecture, the finishes, the season and the hour of light, and watch a home rise on its site.</p>
+      <a class="btn" href="#">Open the build studio <i>&rarr;</i></a>
+    </div>
+    <div class="rail"><span>Lot</span><span>Frame</span><span class="on">Finish</span><span>Season</span></div>
+  </div>
+</section>
+
+<div class="opt-label">Option 2 · Three homes</div>
+<section class="o2" id="o2">
+  <div class="hd">
+    <div><p class="kick">The Build Studio</p><h2>See the home before it&rsquo;s built.</h2></div>
+    <p>Three sample homes, three seasons, each raised from bare ground to a finished, landscaped home. Open any one and make it yours: the architecture, the finishes, the season and the hour of light.</p>
+  </div>
+  <div class="cols">
+    <div class="col"><img class="img" src="img/m_fin.webp" alt="" style="object-position:50% 60%"><div class="cap"><div><small>Summer</small><b>Mountain Modern</b></div><em>Open</em></div></div>
+    <div class="col"><img class="img" src="img/g_fin.webp" alt="" style="object-position:55% 60%"><div class="cap"><div><small>Fall</small><b>Timber Chalet</b></div><em>Open</em></div></div>
+    <div class="col"><img class="img" src="img/a_fin.webp" alt="" style="object-position:48% 60%"><div class="cap"><div><small>Winter</small><b>Alpine A-Frame</b></div><em>Open</em></div></div>
+  </div>
+  <div class="ft"><span>Conceptual renderings of sample homes.</span><a class="btn" href="#">Open the build studio <i>&rarr;</i></a></div>
+</section>
+
+<div class="opt-label">Option 3 · Editorial</div>
+<section class="o3" id="o3">
+  <div>
+    <p class="kick">The Build Studio</p>
+    <h2>See the home before it&rsquo;s built.</h2>
+    <p>Choose the architecture, the finishes, the season and the hour of light, and watch a home rise on its site. For your own project, we film it from your plans.</p>
+    <a class="btn" href="#">Open the build studio <i>&rarr;</i></a>
+    <ol>
+      <li><b>01</b>The lot, staked on its site<span>0:00</span></li>
+      <li><b>02</b>Frame, walls and roof<span>0:04</span></li>
+      <li><b>03</b>Finishes, glass and light<span>0:08</span></li>
+      <li><b>04</b>Landscape and season<span>0:10</span></li>
+    </ol>
+  </div>
+  <div class="frame"><img class="img" src="img/g_fin.webp" alt=""><div class="tag"><b>Now showing</b>Timber Chalet &middot; Fall &middot; Late afternoon</div></div>
+</section>
+
+<div class="opt-label">Option 4 · Dirt to door</div>
+<section class="o4" id="o4">
+  <p class="kick">The Build Studio</p>
+  <h2>See the home before it&rsquo;s built.</h2>
+  <p class="lede">From staked dirt to the front door, in about ten seconds. Choose the architecture, the finishes, the season and the hour of light.</p>
+  <div class="seq">
+    <div class="st"><div class="ph"><img class="img" src="img/a_lot.webp" alt=""></div><div class="ln"></div><span class="n">01</span><b>The lot</b><span>Staked on its real site.</span></div>
+    <div class="st"><div class="ph"><img class="img" src="img/a_frame.webp" alt=""></div><div class="ln"></div><span class="n">02</span><b>The frame</b><span>Walls, glass and roof rise.</span></div>
+    <div class="st"><div class="ph"><img class="img" src="img/a_fin.webp" alt=""></div><div class="ln"></div><span class="n">03</span><b>The finish</b><span>Materials, light and landscape.</span></div>
+    <div class="st"><div class="ph"><img class="img" src="img/m_night.webp" alt=""></div><div class="ln"></div><span class="n">04</span><b>Your season</b><span>Summer, fall or winter, any hour.</span></div>
+  </div>
+  <div class="cta"><a class="btn" href="#">Open the build studio <i>&rarr;</i></a><a class="btn ghost" href="#">Discuss a real project</a></div>
+</section>
+
+<div class="opt-label">Option 5 · Configurator</div>
+<section class="o5" id="o5">
+  <img class="img" src="img/m_fin.webp" alt="">
+  <div class="in">
+    <p class="kick">The Build Studio</p>
+    <h2>See the home before it&rsquo;s built.</h2>
+    <p>Change the architecture, the finishes, the season and the hour of light, and watch it rebuild on its site in real time.</p>
+    <div><a class="btn" href="#">Open the build studio <i>&rarr;</i></a></div>
+  </div>
+  <div class="panel">
+    <div class="row"><small>Architecture</small><div class="seg"><span class="on">Modern</span><span>Chalet</span><span>A-Frame</span></div></div>
+    <div class="row"><small>Exterior finish</small><div class="sw"><i class="on" style="background:#B8693A"></i><i style="background:#3A3430"></i><i style="background:#D8CBB4"></i><i style="background:#6E7A80"></i></div></div>
+    <div class="row"><small>Season</small><div class="seg"><span class="on">Summer</span><span>Fall</span><span>Winter</span></div></div>
+    <div class="row"><small>Hour of light</small><div class="sl"></div><div class="lbl"><span>Dawn</span><span>Golden hour</span></div></div>
+    <div class="rec">Record your film</div>
+  </div>
+</section>
+</body></html>

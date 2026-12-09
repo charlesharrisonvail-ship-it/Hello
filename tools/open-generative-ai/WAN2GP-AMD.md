@@ -1,5 +1,7 @@
 # Free local video on Charles's laptop: Wan2GP on the AMD Radeon 860M
 
+> **Dropped by Charles, 2026-12-06. Do not use or suggest Wan2GP.**
+
 This is how Open Generative AI's **Video Studio → ⚡ Local** gets free video on
 the laptop: an **AMD Ryzen AI 7 PRO 350** with **Radeon 860M** built-in
 graphics. AMD's code for this graphics chip is **gfx1152** (RDNA 3.5).
@@ -145,3 +147,8 @@ Generative AI's notes in this folder's README.)
 Use the build-film prompts in
 `harrison-development/docs/social/build-films/higgsfield-prompt.md`, one stage
 at a time: short clips, each starting where the last one ended.
+
+## 8. First real job: the Build Studio cinematic pass
+
+The clip, the stills, the settings and the prompt are in
+`harrison-development/docs/social/build-films/wan2gp-input/`. Start with its Path A.
