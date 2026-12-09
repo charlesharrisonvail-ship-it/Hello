@@ -35,6 +35,12 @@
         "source": "github",
         "repo": "StewdioAI/plugin"
       }
+    },
+    "cinematic-portfolio": {
+      "source": {
+        "source": "github",
+        "repo": "janmux/cinematic-portfolio-skill"
+      }
     }
   },
   "enabledPlugins": {
@@ -43,7 +49,8 @@
     "ecc@ecc": true,
     "cli-anything@cli-anything": true,
     "mobbin@mobbin": true,
-    "stewdio@stewdio": true
+    "stewdio@stewdio": true,
+    "cinematic-portfolio@cinematic-portfolio": true
   },
   "hooks": {
     "SessionStart": [
