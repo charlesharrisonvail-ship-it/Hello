@@ -4,7 +4,7 @@
   var root = document.documentElement, go = document.getElementById("hbd-go"), msg = document.getElementById("hbd-msg"), cover = document.getElementById("hbd-cover"), f = null, h = 0, full = false;
   function start() {
     if (f) return; cover.classList.add("hbd-busy");
-    f = document.createElement("iframe"); f.title = "HD Build Studio: make your own project film"; f.src = "assets/studio/index.html?v=20261207a"; f.allow = "fullscreen"; box.appendChild(f);
+    f = document.createElement("iframe"); f.title = "HD Build Studio: make your own project film"; f.src = "assets/studio/index.html?v=20261209fp"; f.allow = "fullscreen"; box.appendChild(f);
     setTimeout(function () { if (!box.classList.contains("hbd-on") && msg.textContent) msg.textContent = "Still loading. On a slow connection this can take a minute."; }, 15000);
   }
   function fill(name) { var d = document.getElementById("f-desc"); if (d && !d.value.trim()) { d.value = "I tried the HD Build Studio" + (name ? " (" + name + ")" : "") + " and would like to talk about a film for my project: "; d.dispatchEvent(new Event("input", { bubbles: true })); } }
@@ -19,13 +19,14 @@
     if (k === "cta") { fill(v); var c = document.getElementById("contact"); if (c) c.scrollIntoView(); }
   });
   go.addEventListener("click", function () { if (box.classList.contains("hbd-on") && f) { f.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); go.focus(); } else { msg.textContent = "Loading the studio…"; start(); } });
-  // The panel follows the film (SW = share of the running time; SEG[n][5] = fixed stage): the Modern built
+  // The panel follows the film (SW = share of the running time; SEG[n][5] = fixed stage; stages Plan, Lot,
+  // Frame, Finish): each house opens on its floor plan drawing itself (2026-12-09), the Modern built
   // lot to finish in summer, the landscaped Modern in fall (dark cedar), then the Chalet built in fall
   // (camera right to left) and a drone rise out over the valley.
-  var vid = cover.querySelector("video"), SEG = [[0, 0, 0, 0, 72], [0, 0, 1, 1, 70, 2], [0, 1, 0, 1, 45], [0, 1, 0, 1, 45, 2]], SW = [0.2222, 0.4444, 0.2222, 0.1112], NS = SEG.length, last = "";
+  var vid = cover.querySelector("video"), SEG = [[0, 0, 0, 0, 72, 0], [0, 0, 0, 0, 72], [0, 0, 1, 1, 70, 3], [0, 1, 0, 1, 45, 0], [0, 1, 0, 1, 45], [0, 1, 0, 1, 45, 3]], SW = [0.0533, 0.1967, 0.4098, 0.041, 0.1967, 0.1025], NS = SEG.length, last = "";
   function mark(k, i) { var el = cover.querySelector('[data-k="' + k + '"]'); if (!el) return; Array.prototype.forEach.call(el.children, function (c, n) { c.classList.toggle("on", n === i); }); }
   function sync() {
-    var d = vid.duration || 45, t = vid.currentTime % d, a = 0, n = 0; while (n < NS - 1 && t >= a + SW[n] * d) { a += SW[n] * d; n++; } var u = (t - a) / (SW[n] * d), st = SEG[n][5] != null ? SEG[n][5] : u < 0.15 ? 0 : u < 0.42 ? 1 : 2, key = n + "-" + st;
+    var d = vid.duration || 48.8, t = vid.currentTime % d, a = 0, n = 0; while (n < NS - 1 && t >= a + SW[n] * d) { a += SW[n] * d; n++; } var u = (t - a) / (SW[n] * d), st = SEG[n][5] != null ? SEG[n][5] : u < 0.15 ? 1 : u < 0.42 ? 2 : 3, key = n + "-" + st;
     if (key === last) return; last = key; var g = SEG[n];
     mark("scale", g[0]); mark("home", g[1]); mark("finish", g[2]); mark("season", g[3]); mark("stage", st);
     var b = cover.querySelector(".hbd-sl b"); if (b) b.style.width = g[4] + "%";

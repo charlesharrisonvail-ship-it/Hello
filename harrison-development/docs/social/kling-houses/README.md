@@ -2,21 +2,22 @@
 
 Drafts for Charles. Nothing is posted until he posts it.
 
-The same film as the harrisondev.org hero (2026-12-08): a modern home built from
+The same film as the harrisondev.org hero (2026-12-09): each house opens on its
+conceptual floor plan drawing itself in, then a modern home is built from
 a staked lot in summer, the same residence landscaped in early fall at golden
 hour, then a chalet built from a staked lot to finished landscaping in fall
 (camera moving right to left), rising out over the mountain valley. Silent; add music in the app.
 
 | File | Size | Post it on |
 |---|---|---|
-| `houses-reel-1080x1920.mp4` | 9:16, 48 s | Instagram and Facebook Reels, Stories, TikTok, YouTube Shorts |
-| `houses-square-1080.mp4` | 1:1, 48 s | LinkedIn, Facebook feed, Instagram feed |
+| `houses-reel-1080x1920.mp4` | 9:16, 52 s | Instagram and Facebook Reels, Stories, TikTok, YouTube Shorts |
+| `houses-square-1080.mp4` | 1:1, 52 s | LinkedIn, Facebook feed, Instagram feed |
 | `houses-reel-cover.jpg` | 9:16 | Reel cover image |
 
 On-screen lines (headline stays up; the line below changes with each scene):
 
 - Your project, built on screen before it's framed.
-1. Pick the home, the finish, the season and the light.
+1. It starts with the floor plan. Then the finish, the season and the light.
 2. Change it. Then change it again.
 3. Until it's the best version. Then we market it, list it and sell it.
 

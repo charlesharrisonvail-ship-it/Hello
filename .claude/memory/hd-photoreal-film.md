@@ -1,6 +1,6 @@
 ---
 name: hd-photoreal-film
-description: How the HD hero film reached the quality Charles approved (2026-12-09) - photoreal stills as Kling 1080p keyframes; the 25 MB file limit
+description: HD hero film method (photoreal stills as Kling 1080p keyframes, 25 MB limit), plan-to-post floor plans, and the Build Studio label, watermark and photoreal gallery rules (2026-12-09)
 ---
 
 Charles, 2026-12-09, on the photoreal hero film: "this is the quality I expected!!!"
@@ -16,3 +16,13 @@ Published live as `cover.mp4?v=20261209pr`. Use this method for any future HD fi
 
 Cost of the approved film: 190.75 credits (estimate ~185), no retries.
 CG-sourced footage, 720p and heavy compression are what made the earlier films look unreal.
+
+**Plan to post (2026-12-09).** Each house in the hero film opens on its conceptual floor plan
+drawing itself in (3 s, crossfade into the staked lot); film is 48.8 s. Plans are drawn by
+`harrison-development/docs/plans/gen.py` (SVG; Modern ~2,470 sq ft, Chalet ~2,520 sq ft) and shown
+in the "From plan to post" section under the studio. The hero panel's rail is Plan / Lot / Frame / Finish.
+
+**HD Build Studio rules (Charles, 2026-12-09).** The label on visitor work is the name only,
+"© Harrison Development" (no phone, email or URL). The watermark is ONE diagonal "Harrison Development",
+lower left to upper right, never tiled. Every gallery card uses the photoreal stills from the film
+(`assets/studio/ph/`), never the cartoon 3D houses, and no A-frames anywhere.
