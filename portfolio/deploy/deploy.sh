@@ -21,7 +21,7 @@ BULK=$(mktemp -d)
 python3 -I - . "$BULK" <<'PY'
 import sys,os,json,base64
 root,out=sys.argv[1:3]
-files=[('robots.txt','robots.txt'),('sitemap.xml','sitemap.xml'),('index.html','index.html')]
+files=[(f,f) for f in os.listdir(root) if f.endswith('.txt') and len(f)==36]+[('robots.txt','robots.txt'),('sitemap.xml','sitemap.xml'),('index.html','index.html')]
 for d,_,fs in os.walk(os.path.join(root,'assets')):
     for f in fs:
         p=os.path.join(d,f); files.insert(0,(os.path.relpath(p,root).replace(os.sep,'/'),p))

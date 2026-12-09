@@ -7,7 +7,7 @@ Live at **https://charles.harrisondev.org** (published 2026-12-09). It has its o
 Cloudflare Worker and KV store, separate from the Harrison Development site, so
 publishing one never touches the other. Open to search engines (Charles, 2026-12-09: he wants all
 his sites found): robots.txt, sitemap.xml and a canonical link are live, and an
-IndexNow key file in `assets/` lets Bing and others be pinged after each publish.
+IndexNow key file at the folder root lets Bing and others be pinged after each publish.
 
 Publish a change from a Claude Code cloud session: `bash portfolio/deploy/deploy.sh`,
 then load the address and check it. Only `index.html`, `robots.txt`, `sitemap.xml` and `assets/` go up.
