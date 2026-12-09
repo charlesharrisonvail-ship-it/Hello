@@ -121,7 +121,7 @@ results, clients, testimonials or production numbers.
   Then load https://harrisondev.org in a browser and confirm the change.
 - The Markets map is Google's 3D map. Its key only works on harrisondev.org, so
   it cannot be tested locally; the page falls back to a self-hosted 3D map.
-- The site is hidden from search engines until Charles says to list it.
+- The site is open to search engines (Charles said go, 2026-11-13): no noindex, robots.txt allows all but /inbox and /api/, sitemap.xml live. Keep it that way.
 - Work on a branch and merge through a pull request when he asks.
 
 ## Architecture, 3D and concept design tools
