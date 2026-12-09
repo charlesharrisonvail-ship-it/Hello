@@ -20,11 +20,12 @@
   });
   go.addEventListener("click", function () { if (box.classList.contains("hbd-on") && f) { f.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); go.focus(); } else { msg.textContent = "Loading the studio…"; start(); } });
   // The panel follows the film (SW = share of the running time; SEG[n][5] = fixed stage): the Modern built
-  // lot to finish in summer, the landscaped Modern in fall (dark cedar), then the Chalet built in fall.
-  var vid = cover.querySelector("video"), SEG = [[0, 0, 0, 0, 72], [0, 0, 1, 1, 70, 2], [0, 1, 0, 1, 45]], SW = [0.2854, 0.4292, 0.2854], NS = SEG.length, last = "";
+  // lot to finish in summer, the landscaped Modern in fall (dark cedar), then the Chalet built in fall
+  // (camera right to left) and a drone rise out over the valley.
+  var vid = cover.querySelector("video"), SEG = [[0, 0, 0, 0, 72], [0, 0, 1, 1, 70, 2], [0, 1, 0, 1, 45], [0, 1, 0, 1, 45, 2]], SW = [0.2222, 0.4444, 0.2222, 0.1112], NS = SEG.length, last = "";
   function mark(k, i) { var el = cover.querySelector('[data-k="' + k + '"]'); if (!el) return; Array.prototype.forEach.call(el.children, function (c, n) { c.classList.toggle("on", n === i); }); }
   function sync() {
-    var d = vid.duration || 35, t = vid.currentTime % d, a = 0, n = 0; while (n < NS - 1 && t >= a + SW[n] * d) { a += SW[n] * d; n++; } var u = (t - a) / (SW[n] * d), st = SEG[n][5] != null ? SEG[n][5] : u < 0.1 ? 0 : u < 0.6 ? 1 : 2, key = n + "-" + st;
+    var d = vid.duration || 45, t = vid.currentTime % d, a = 0, n = 0; while (n < NS - 1 && t >= a + SW[n] * d) { a += SW[n] * d; n++; } var u = (t - a) / (SW[n] * d), st = SEG[n][5] != null ? SEG[n][5] : u < 0.1 ? 0 : u < 0.6 ? 1 : 2, key = n + "-" + st;
     if (key === last) return; last = key; var g = SEG[n];
     mark("scale", g[0]); mark("home", g[1]); mark("finish", g[2]); mark("season", g[3]); mark("stage", st);
     var b = cover.querySelector(".hbd-sl b"); if (b) b.style.width = g[4] + "%";

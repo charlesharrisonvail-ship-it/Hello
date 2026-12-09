@@ -4,12 +4,13 @@ Drafts for Charles. Nothing is posted until he posts it.
 
 The same film as the harrisondev.org hero (2026-12-08): a modern home built from
 a staked lot in summer, the same residence landscaped in early fall at golden
-hour, then a chalet built from a staked lot to finished landscaping in fall. Silent; add music in the app.
+hour, then a chalet built from a staked lot to finished landscaping in fall
+(camera moving right to left), rising out over the mountain valley. Silent; add music in the app.
 
 | File | Size | Post it on |
 |---|---|---|
-| `houses-reel-1080x1920.mp4` | 9:16, 38 s | Instagram and Facebook Reels, Stories, TikTok, YouTube Shorts |
-| `houses-square-1080.mp4` | 1:1, 38 s | LinkedIn, Facebook feed, Instagram feed |
+| `houses-reel-1080x1920.mp4` | 9:16, 48 s | Instagram and Facebook Reels, Stories, TikTok, YouTube Shorts |
+| `houses-square-1080.mp4` | 1:1, 48 s | LinkedIn, Facebook feed, Instagram feed |
 | `houses-reel-cover.jpg` | 9:16 | Reel cover image |
 
 On-screen lines (headline stays up; the line below changes with each scene):
