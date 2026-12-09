@@ -26,3 +26,8 @@ in the "From plan to post" section under the studio. The hero panel's rail is Pl
 "© Harrison Development" (no phone, email or URL). The watermark is ONE diagonal "Harrison Development",
 lower left to upper right, never tiled. Every gallery card uses the photoreal stills from the film
 (`assets/studio/ph/`), never the cartoon 3D houses, and no A-frames anywhere.
+
+**Page order (Charles, 2026-12-09).** The photoreal film (`#build-demo`, h1 "Your project, in every season.")
+is the top of harrisondev.org; the line-to-light slider hero is gone (markup kept in git history). The Vail ⇄
+Beaver Creek film follows it. The studio iframe loads only when the visitor scrolls to "From plan to post"
+or taps Open the HD Build Studio.

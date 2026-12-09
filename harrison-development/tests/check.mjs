@@ -24,7 +24,7 @@ for (const w of [360, 390, 768, 1440]) {
     h1: document.querySelectorAll('h1').length,
     clipped: [...document.querySelectorAll('h1,h2,h3,p,a,button,label,li,summary')].filter(e => !e.closest('.hp') && !e.closest('[hidden]') && !e.classList.contains('skip') && e.offsetParent !== null).filter(e => { const r = e.getBoundingClientRect(); return r.width > 0 && (r.right > window.innerWidth + 1 || r.left < -1); }).length,
     minBody: Math.min(...[...document.querySelectorAll('p,li,dd,summary')].filter(e => e.offsetParent).map(e => parseFloat(getComputedStyle(e).fontSize))),
-    ctaVisible: (() => { const r = document.querySelector('.hero .btn-light').getBoundingClientRect(); return r.bottom <= window.innerHeight; })()
+    ctaVisible: (() => { const r = document.querySelector('#hbd-go').getBoundingClientRect(); return r.bottom <= window.innerHeight; })()
   }));
   log(m.sw <= m.iw, `${w}px no horizontal overflow`, `scrollWidth ${m.sw}`);
   log(m.clipped === 0, `${w}px no clipped elements`, `${m.clipped}`);
@@ -63,9 +63,9 @@ for (const w of [360, 390, 768, 1440]) {
   const bad = await page.evaluate(() => [...document.querySelectorAll('a[href^="#"]')].filter(a => a.getAttribute('href').length > 1 && !document.querySelector(a.getAttribute('href'))).map(a => a.getAttribute('href')));
   log(bad.length === 0, 'all in-page links resolve', bad.join(','));
   // native scroll-driven animations wired up (Chromium supports them)
-  const anim = await page.evaluate(() => ({ rv: getComputedStyle(document.querySelector('.rv')).animationName, tl: getComputedStyle(document.querySelector('.progress')).animationName, hero: getComputedStyle(document.querySelector('.hero-in')).animationName, words: document.querySelectorAll('#hero-title .wi').length }));
+  const anim = await page.evaluate(() => ({ rv: getComputedStyle(document.querySelector('.rv')).animationName, tl: getComputedStyle(document.querySelector('.progress')).animationName, h1: document.querySelector('h1').id }));
   log(anim.rv.includes('rv-in') && anim.tl === 'grow-progress', 'scroll-driven reveal and progress bar are active', JSON.stringify(anim));
-  log(anim.words >= 8, 'hero headline split into animated words', String(anim.words));
+  log(anim.h1 === 'hbd-title', 'the page headline sits on the film at the top', String(anim.h1));
   // scrolling brings a reveal element to full opacity and moves the scroll progress bar
   await page.evaluate(() => document.querySelector('#services').scrollIntoView({ behavior: 'instant', block: 'start' }));
   await page.waitForTimeout(500);
@@ -150,11 +150,9 @@ for (const w of [360, 390, 768, 1440]) {
 // Cinematic layer: hero film, ticker, gallery, backdrops, pause control
 { const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } }); const page = await ctx.newPage();
   await page.goto(BASE + '/index.html'); await page.waitForTimeout(1200);
-  const hp = await page.evaluate(async () => { const st = document.getElementById('l2l'), h = document.getElementById('l2l-handle'); const imgs = [...st.querySelectorAll('img')];
-    await new Promise(r => setTimeout(r, 2800)); const rest = h.getAttribute('aria-valuenow');
-    h.focus(); h.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowLeft', bubbles: true })); const moved = h.getAttribute('aria-valuenow');
-    return { loaded: imgs.length === 2 && imgs.every(i => i.complete && i.naturalWidth >= 960), alts: imgs.every(i => i.alt.length > 20), role: h.getAttribute('role'), rest, moved, clip: getComputedStyle(st.querySelector('.l2l-ph')).clipPath, cap: /Harrison Development/.test(st.querySelector('.l2l-cap').textContent) && /conceptual rendering/.test(st.querySelector('.l2l-cap').textContent), noGlow: getComputedStyle(document.querySelector('.hero'), '::before').display === 'none', noVbcInHero: !document.querySelector('.hero .hero-vbc'), featuredNext: document.querySelector('.hero').nextElementSibling.id === 'featured' }; });
-  log(hp.loaded && hp.alts && hp.role === 'slider' && hp.rest === '56' && hp.moved === '54' && /inset/.test(hp.clip) && hp.cap && hp.noGlow && hp.noVbcInHero && hp.featuredNext, 'hero is the line-to-light slider (plan to finished home), keyboard-operable, captioned; the VBC film sits right below it (Charles 2026-12-07)', JSON.stringify(hp));
+  const hp = await page.evaluate(() => { const first = document.querySelector('main').firstElementChild, v = first.querySelector('#hbd-cover video');
+    return { first: first.id, film: !!v && /cover\.mp4/.test(v.querySelector('source').dataset.src), aria: !!v && /floor plan/.test(v.getAttribute('aria-label')), noSlider: !document.getElementById('l2l'), featuredNext: first.nextElementSibling.id === 'featured', talk: !!first.querySelector('a.hbd-talk[href="#contact"]') }; });
+  log(hp.first === 'build-demo' && hp.film && hp.aria && hp.noSlider && hp.featuredNext && hp.talk, 'the top of the page is the photoreal film (slider replaced, Charles 2026-12-09); the VBC film sits right below it', JSON.stringify(hp));
   log(await page.locator('.ticker').count() === 0, 'no scrolling word ticker (Charles removed it 2026-12-06)');
   const tiles = await page.evaluate(() => [...document.querySelectorAll('.bento .tile')].map(t => ({ credit: !!t.querySelector('.tile-credit') && t.querySelector('.tile-credit').textContent.length > 5, alt: t.querySelector('img') ? !!t.querySelector('img').alt : !!t.querySelector('video').getAttribute('aria-label') })));
   log(tiles.length === 6 && tiles.every(x => x.credit && x.alt), 'places gallery has 6 tiles, each credited and described', JSON.stringify(tiles.length));
@@ -264,8 +262,8 @@ async function fillValid(page) {
   await page.goto(BASE + '/index.html'); await page.waitForTimeout(300);
   const info = await page.evaluate(() => ({
     rvjs: document.querySelectorAll('.rv-js').length, sb: getComputedStyle(document.documentElement).scrollBehavior,
-    heroAnim: getComputedStyle(document.querySelector('.hero-in')).animationName, wordAnim: getComputedStyle(document.querySelector('#hero-title .wi')).animationName,
-    rvAnim: getComputedStyle(document.querySelector('.rv')).animationName, logoAnim: document.querySelector('.hero-logo') ? getComputedStyle(document.querySelector('.hero-logo')).animationName : 'none', photoAnim: document.getElementById('l2l-handle').getAttribute('aria-valuenow') === '56' ? 'none' : 'moving',
+    heroAnim: 'none', wordAnim: 'none',
+    rvAnim: getComputedStyle(document.querySelector('.rv')).animationName, logoAnim: document.querySelector('.hero-logo') ? getComputedStyle(document.querySelector('.hero-logo')).animationName : 'none', photoAnim: 'none',
     progress: getComputedStyle(document.querySelector('.progress')).display, op: getComputedStyle(document.querySelector('.services li')).opacity }));
   log(info.rvjs === 0 && info.sb === 'auto' && info.heroAnim === 'none' && info.wordAnim === 'none' && info.rvAnim === 'none' && info.logoAnim === 'none' && info.photoAnim === 'none' && info.progress === 'none' && info.op === '1', 'reduced motion: every animation off, content fully visible', JSON.stringify(info));
   await ctx.close(); }

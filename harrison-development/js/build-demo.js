@@ -4,14 +4,14 @@
   var root = document.documentElement, go = document.getElementById("hbd-go"), msg = document.getElementById("hbd-msg"), cover = document.getElementById("hbd-cover"), f = null, h = 0, full = false;
   function start() {
     if (f) return; cover.classList.add("hbd-busy");
-    f = document.createElement("iframe"); f.title = "HD Build Studio: make your own project film"; f.src = "assets/studio/index.html?v=20261209fp"; f.allow = "fullscreen"; box.appendChild(f);
+    f = document.createElement("iframe"); f.title = "HD Build Studio: make your own project film"; f.src = "assets/studio/index.html?v=20261209fp"; f.allow = "fullscreen"; f.tabIndex = -1; box.appendChild(f);
     setTimeout(function () { if (!box.classList.contains("hbd-on") && msg.textContent) msg.textContent = "Still loading. On a slow connection this can take a minute."; }, 15000);
   }
   function fill(name) { var d = document.getElementById("f-desc"); if (d && !d.value.trim()) { d.value = "I tried the HD Build Studio" + (name ? " (" + name + ")" : "") + " and would like to talk about a film for my project: "; d.dispatchEvent(new Event("input", { bubbles: true })); } }
   addEventListener("message", function (e) {
     if (!f || e.source !== f.contentWindow || e.origin !== location.origin || !e.data) return; var k = e.data.hbs, v = e.data.v;
     if (k === "h" && !full) { h = v; f.style.height = v + "px"; }
-    if (k === "ready") { box.classList.add("hbd-on"); cover.classList.remove("hbd-busy"); if (msg.textContent) { msg.textContent = "The studio is ready below."; f.scrollIntoView(); } }
+    if (k === "ready") { f.removeAttribute("tabindex"); box.classList.add("hbd-on"); cover.classList.remove("hbd-busy"); if (msg.textContent) { msg.textContent = "The studio is ready below."; f.scrollIntoView(); } }
     if (k === "open") {
       full = !!v; if (full) box.style.height = box.offsetHeight + "px";
       f.classList.toggle("hbd-full", full); root.classList.toggle("hbd-lock", full); if (!full) box.style.height = "";
@@ -34,5 +34,5 @@
   if (vid) { var tk = null; vid.addEventListener("timeupdate", sync); vid.addEventListener("play", function () { clearInterval(tk); tk = setInterval(sync, 200); }); vid.addEventListener("pause", function () { clearInterval(tk); sync(); }); sync(); }
   document.querySelectorAll("[data-hbd-cta]").forEach(function (a) { a.addEventListener("click", function () { fill(""); }); });
   var c = navigator.connection, light = matchMedia("(pointer: coarse)").matches || innerWidth < 800 || (c && c.saveData);
-  if (!light && "IntersectionObserver" in window) new IntersectionObserver(function (es, o) { if (es[es.length - 1].isIntersecting) { o.disconnect(); start(); } }, { rootMargin: "500px" }).observe(box);
+  if (!light && "IntersectionObserver" in window) new IntersectionObserver(function (es, o) { if (es[es.length - 1].isIntersecting) { o.disconnect(); start(); } }, { rootMargin: "0px" }).observe(box.parentElement.querySelector(".hbd-plans") || box);
 })();
