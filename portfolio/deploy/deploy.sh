@@ -21,14 +21,14 @@ BULK=$(mktemp -d)
 python3 -I - . "$BULK" <<'PY'
 import sys,os,json,base64
 root,out=sys.argv[1:3]
-files=[('index.html','index.html')]
+files=[('robots.txt','robots.txt'),('sitemap.xml','sitemap.xml'),('index.html','index.html')]
 for d,_,fs in os.walk(os.path.join(root,'assets')):
     for f in fs:
         p=os.path.join(d,f); files.insert(0,(os.path.relpath(p,root).replace(os.sep,'/'),p))
 batch=[];size=0;n=0
 for k,p in files:
     v=base64.b64encode(open(p,'rb').read()).decode()
-    if batch and (size+len(v)>40_000_000 or k=='index.html'):
+    if batch and (size+len(v)>40_000_000 or (k=='index.html' and not batch[-1]['key'].endswith(('.txt','.xml')))):
         json.dump(batch,open(f'{out}/{n:03d}.json','w')); n+=1; batch=[]; size=0
     batch.append({"key":k,"value":v,"base64":True}); size+=len(v)
 json.dump(batch,open(f'{out}/{n:03d}.json','w'))

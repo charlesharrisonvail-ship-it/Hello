@@ -1,16 +1,15 @@
 // Serves Charles's portfolio from Workers KV (binding: SITE) at charles.harrisondev.org.
-// Supports byte ranges so video plays on iOS Safari. Kept out of search engines
-// (X-Robots-Tag) until Charles says to list it.
+// Supports byte ranges so video plays on iOS Safari. Open to search engines
+// (Charles, 2026-12-09: he wants all his sites found).
 const TYPES = {
   html: "text/html; charset=utf-8", png: "image/png", jpg: "image/jpeg", svg: "image/svg+xml",
-  mp4: "video/mp4", txt: "text/plain; charset=utf-8"
+  mp4: "video/mp4", txt: "text/plain; charset=utf-8", xml: "application/xml; charset=utf-8"
 };
 const BASE = {
   "X-Content-Type-Options": "nosniff",
   "Referrer-Policy": "strict-origin-when-cross-origin",
   "X-Frame-Options": "SAMEORIGIN",
-  "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
-  "X-Robots-Tag": "noindex, nofollow"
+  "Permissions-Policy": "camera=(), microphone=(), geolocation=()"
 };
 export default {
   async fetch(request, env) {
