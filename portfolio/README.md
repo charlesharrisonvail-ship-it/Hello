@@ -3,8 +3,15 @@
 A one-page, scroll-driven portfolio for the job search. Built 2026-12-09 with the
 Cinematic Portfolio skill (`tools/cinematic-portfolio/`), Ocean palette.
 
-Not published anywhere yet. It is plain HTML: open `index.html` through any local
-web server, or put the whole folder on any static host.
+Live at **https://charles.harrisondev.org** (published 2026-12-09). It has its own
+Cloudflare Worker and KV store, separate from the Harrison Development site, so
+publishing one never touches the other. Kept out of search engines (`X-Robots-Tag:
+noindex`) until Charles says to list it.
+
+Publish a change from a Claude Code cloud session: `bash portfolio/deploy/deploy.sh`,
+then load the address and check it. Only `index.html` and `assets/` go up.
+
+Preview locally:
 
     cd portfolio && python3 -m http.server 8000    # then open http://localhost:8000
 
