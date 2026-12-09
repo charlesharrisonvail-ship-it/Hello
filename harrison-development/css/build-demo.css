@@ -104,3 +104,6 @@ html.hbd-lock,html.hbd-lock body{overflow:hidden}
 .hbd-copy .btn.hbd-talk{background:transparent;color:#EEF1F3;border:1px solid rgba(238,241,243,.55)}
 .hbd-copy .btn.hbd-talk:hover{background:rgba(238,241,243,.1);border-color:#EEF1F3}
 .hbd-studio iframe:focus{outline:3px solid var(--accent,#DFFF1A);outline-offset:2px}
+/* Site-to-sell-out headline back on the film (Charles, 2026-12-09) */
+.hbd-copy h1{font-size:clamp(2.2rem,4.6vw,4.4rem);margin:0 0 14px}
+.hbd-copy .hbd-sub{margin:0 0 18px;font:300 clamp(1.3rem,2.1vw,1.9rem)/1.2 var(--serif);letter-spacing:-.01em;color:#EEF1F3}
