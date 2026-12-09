@@ -2,7 +2,8 @@
 
 70 s, 1080×1920, 30 fps. Output: `../output/berthoud-pass-ghost.mp4`, Lofty thumbnail
 `../output/berthoud-pass-ghost-thumbnail.jpg`, caption in `caption.md`. Name pill: "Charles Harrison - Mountain Area
-Leader Epique Colorado". First of the lost-ski-area series.
+Leader Epique Colorado". First of the lost-ski-area series. Music: an original creepy score (`ghostmusic.py`: low drone, wind, theremin,
+music-box lullaby, swells at each step change), not Eternal Hope; muxed over the render with ffmpeg `-c:v copy`.
 
 Berthoud Pass ran lifts from 1937 (rope tow) to the 2000–01 season. The reel skis it as a ghost resort, about 3.4 miles:
 1. START at the old lodge site: ride the ghost of the Mines Peak triple to about 12,000 ft
