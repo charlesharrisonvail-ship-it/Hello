@@ -6,6 +6,20 @@
 # injected by the session proxy; no API key is stored here). Usage: bash harrison-development/deploy/deploy.sh
 set -euo pipefail
 cd "$(dirname "$0")/.."
+# 0. Safety lock (Charles, 2026-12-10): publish only what is on main, unchanged, so an old branch or
+#    another session can never put an older page live again. Merge to main FIRST, then deploy.
+#    Every film must be yuv420p, or Windows/Mac/iPhone browsers show only the poster.
+git fetch -q origin main || { echo "REFUSED: could not reach origin/main to check this copy" >&2; exit 1; }
+if ! git diff --quiet origin/main -- . || [ -n "$(git status --porcelain -- .)" ]; then
+  echo "REFUSED: harrison-development/ here differs from main. Merge it to main first (pull request), then deploy from a copy that matches main." >&2
+  git diff --stat origin/main -- . | tail -3 >&2; exit 1
+fi
+if command -v ffprobe >/dev/null; then
+  for v in $(find assets -name '*.mp4'); do
+    pf=$(ffprobe -v error -select_streams v:0 -show_entries stream=pix_fmt -of csv=p=0 "$v" | tr -d ',')
+    [ "$pf" = yuv420p ] || { echo "REFUSED: $v is $pf; re-encode with -vf format=yuv420p -profile:v high" >&2; exit 1; }
+  done
+fi
 NAME=harrison-development
 API_ROOT=https://api.cloudflare.com/client/v4
 ACC=$(curl -sS "$API_ROOT/accounts" | python3 -I -c "import sys,json; print(json.load(sys.stdin)['result'][0]['id'])")
