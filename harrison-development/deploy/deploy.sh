@@ -10,9 +10,10 @@ cd "$(dirname "$0")/.."
 #    another session can never put an older page live again. Merge to main FIRST, then deploy.
 #    Every film must be yuv420p, or Windows/Mac/iPhone browsers show only the poster.
 git fetch -q origin main || { echo "REFUSED: could not reach origin/main to check this copy" >&2; exit 1; }
-if ! git diff --quiet origin/main -- . || [ -n "$(git status --porcelain -- .)" ]; then
+PUB="index.html privacy.html robots.txt sitemap.xml css js assets deploy"
+if ! git diff --quiet origin/main -- $PUB || [ -n "$(git status --porcelain -- $PUB)" ]; then
   echo "REFUSED: harrison-development/ here differs from main. Merge it to main first (pull request), then deploy from a copy that matches main." >&2
-  git diff --stat origin/main -- . | tail -3 >&2; exit 1
+  git diff --stat origin/main -- $PUB | tail -3 >&2; exit 1
 fi
 if command -v ffprobe >/dev/null; then
   for v in $(find assets -name '*.mp4'); do
