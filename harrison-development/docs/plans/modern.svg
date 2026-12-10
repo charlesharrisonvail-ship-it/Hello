@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<style>
+text{font-family:Inter,Helvetica,Arial,sans-serif;fill:#E8ECEF}
+.ttl{font-family:"Space Grotesk",Inter,sans-serif;font-size:44px;font-weight:600;letter-spacing:.5px}
+.sub{font-size:20px;letter-spacing:4px;fill:#9BA6AE}
+.lvl{font-size:18px;letter-spacing:4px;fill:#C9D0D5;font-weight:600}
+.rm{font-size:15px;text-anchor:middle;letter-spacing:1.5px;font-weight:600}
+.dm{font-size:13px;text-anchor:middle;fill:#9BA6AE}
+.ft{font-size:15px;fill:#9BA6AE;letter-spacing:1px}
+.wall{fill:none;stroke:#E8ECEF;stroke-width:2.2}
+.ext{fill:none;stroke:#F4F1EA;stroke-width:7}
+.gap{stroke:#0E1114;stroke-width:9}
+.gl{stroke:#9FD3F0;stroke-width:1.6}
+.thin{fill:none;stroke:#C9D0D5;stroke-width:1.3}
+.pool{fill:rgba(110,180,220,.18);stroke:#9FD3F0;stroke-width:1.6}
+.deck{fill:none;stroke:#B9A27E;stroke-width:1.4;stroke-dasharray:7 5}
+.open{fill:none;stroke:#C9D0D5;stroke-width:1.2;stroke-dasharray:4 4}
+.stone{fill:#6E6A63;stroke:#E8ECEF;stroke-width:2}
+</style>
+<rect width="1920" height="1080" fill="#0E1114"/>
+<g id="art">
+<text x="96" y="118" class="ttl">The Modern</text>
+<text x="98" y="156" class="sub">CONCEPTUAL FLOOR PLAN · NOT FOR CONSTRUCTION</text>
+<text x="96.0" y="296" class="lvl">MAIN LEVEL</text>
+<rect x="360.0" y="378.0" width="48.0" height="168.0" class="stone d"/>
+<rect x="540.0" y="336.0" width="96.0" height="84.0" class="thin d"/>
+<line x1="552.0" y1="336.0" x2="552.0" y2="420.0" class="thin d"/>
+<line x1="564.0" y1="336.0" x2="564.0" y2="420.0" class="thin d"/>
+<line x1="576.0" y1="336.0" x2="576.0" y2="420.0" class="thin d"/>
+<line x1="588.0" y1="336.0" x2="588.0" y2="420.0" class="thin d"/>
+<line x1="600.0" y1="336.0" x2="600.0" y2="420.0" class="thin d"/>
+<line x1="612.0" y1="336.0" x2="612.0" y2="420.0" class="thin d"/>
+<line x1="624.0" y1="336.0" x2="624.0" y2="420.0" class="thin d"/>
+<rect x="768.0" y="582.0" width="96.0" height="36.0" rx="3" class="thin d"/>
+<text x="660.0" y="821.0" class="dm">POOL</text>
+<rect x="480.0" y="750.0" width="360.0" height="132.0" class="pool d"/>
+<text x="648.0" y="701.0" class="dm">TERRACE</text>
+<rect x="408.0" y="666.0" width="480.0" height="60.0" class="deck d"/>
+<rect x="96.0" y="330.0" width="264.0" height="312.0" class="wall d"/>
+<text x="228.0" y="484.0" class="rm">GARAGE</text>
+<text x="228.0" y="503.0" class="dm">22' × 26'</text>
+<rect x="360.0" y="330.0" width="48.0" height="312.0" class="wall d"/>
+<rect x="408.0" y="330.0" width="120.0" height="96.0" class="wall d"/>
+<text x="468.0" y="376.0" class="rm">MUD</text>
+<rect x="528.0" y="330.0" width="120.0" height="96.0" class="wall d"/>
+<rect x="648.0" y="330.0" width="120.0" height="96.0" class="wall d"/>
+<text x="708.0" y="376.0" class="rm">PANTRY</text>
+<rect x="768.0" y="330.0" width="120.0" height="96.0" class="wall d"/>
+<text x="828.0" y="376.0" class="rm">POWDER</text>
+<rect x="408.0" y="426.0" width="216.0" height="240.0" class="wall d"/>
+<text x="516.0" y="544.0" class="rm">LIVING</text>
+<text x="516.0" y="563.0" class="dm">18' × 20'</text>
+<rect x="624.0" y="426.0" width="120.0" height="240.0" class="wall d"/>
+<text x="684.0" y="544.0" class="rm">DINING</text>
+<text x="684.0" y="563.0" class="dm">10' × 20'</text>
+<rect x="744.0" y="426.0" width="144.0" height="240.0" class="wall d"/>
+<text x="816.0" y="544.0" class="rm">KITCHEN</text>
+<text x="816.0" y="563.0" class="dm">12' × 20'</text>
+<rect x="96.0" y="330.0" width="312.0" height="312.0" class="ext d"/>
+<rect x="408.0" y="330.0" width="480.0" height="336.0" class="ext d"/>
+<line x1="432.0" y1="666.0" x2="864.0" y2="666.0" class="gap"/>
+<line x1="432.0" y1="663.0" x2="864.0" y2="663.0" class="gl d"/>
+<line x1="432.0" y1="669.0" x2="864.0" y2="669.0" class="gl d"/>
+<line x1="888.0" y1="450.0" x2="888.0" y2="642.0" class="gap"/>
+<line x1="885.0" y1="450.0" x2="885.0" y2="642.0" class="gl d"/>
+<line x1="891.0" y1="450.0" x2="891.0" y2="642.0" class="gl d"/>
+<line x1="408.0" y1="570.0" x2="408.0" y2="654.0" class="gap"/>
+<line x1="405.0" y1="570.0" x2="405.0" y2="654.0" class="gl d"/>
+<line x1="411.0" y1="570.0" x2="411.0" y2="654.0" class="gl d"/>
+<line x1="456.0" y1="426.0" x2="420.0" y2="426.0" class="thin d"/><path d="M420.0,426.0 A36.0,36.0 0 0 0 456.0,462.0" class="thin d"/>
+<line x1="792.0" y1="426.0" x2="760.8" y2="426.0" class="thin d"/><path d="M760.8,426.0 A31.200000000000003,31.200000000000003 0 0 0 792.0,457.2" class="thin d"/>
+<text x="980.0" y="296" class="lvl">UPPER LEVEL</text>
+<text x="1112.0" y="491.0" class="dm">DECK</text>
+<rect x="980.0" y="330.0" width="264.0" height="312.0" class="deck d"/>
+<rect x="1424.0" y="336.0" width="96.0" height="84.0" class="thin d"/>
+<line x1="1436.0" y1="336.0" x2="1436.0" y2="420.0" class="thin d"/>
+<line x1="1448.0" y1="336.0" x2="1448.0" y2="420.0" class="thin d"/>
+<line x1="1460.0" y1="336.0" x2="1460.0" y2="420.0" class="thin d"/>
+<line x1="1472.0" y1="336.0" x2="1472.0" y2="420.0" class="thin d"/>
+<line x1="1484.0" y1="336.0" x2="1484.0" y2="420.0" class="thin d"/>
+<line x1="1496.0" y1="336.0" x2="1496.0" y2="420.0" class="thin d"/>
+<line x1="1508.0" y1="336.0" x2="1508.0" y2="420.0" class="thin d"/>
+<rect x="1196.0" y="378.0" width="48.0" height="168.0" class="stone d"/>
+<rect x="1244.0" y="330.0" width="168.0" height="96.0" class="wall d"/>
+<text x="1328.0" y="376.0" class="rm">BATH</text>
+<rect x="1244.0" y="426.0" width="168.0" height="216.0" class="wall d"/>
+<text x="1328.0" y="532.0" class="rm">BEDROOM</text>
+<text x="1328.0" y="551.0" class="dm">14' × 18'</text>
+<rect x="1412.0" y="330.0" width="120.0" height="96.0" class="wall d"/>
+<rect x="1532.0" y="330.0" width="72.0" height="96.0" class="wall d"/>
+<text x="1568.0" y="376.0" class="rm">BATH</text>
+<rect x="1412.0" y="426.0" width="192.0" height="216.0" class="wall d"/>
+<text x="1508.0" y="532.0" class="rm">DEN</text>
+<text x="1508.0" y="551.0" class="dm">16' × 18'</text>
+<rect x="1604.0" y="330.0" width="120.0" height="96.0" class="wall d"/>
+<text x="1664.0" y="376.0" class="rm">CLOSET</text>
+<rect x="1724.0" y="330.0" width="144.0" height="96.0" class="wall d"/>
+<text x="1796.0" y="376.0" class="rm">BATH</text>
+<rect x="1604.0" y="426.0" width="264.0" height="216.0" class="wall d"/>
+<text x="1736.0" y="532.0" class="rm">PRIMARY SUITE</text>
+<text x="1736.0" y="551.0" class="dm">22' × 18'</text>
+<rect x="1244.0" y="330.0" width="624.0" height="312.0" class="ext d"/>
+<line x1="1268.0" y1="642.0" x2="1388.0" y2="642.0" class="gap"/>
+<line x1="1268.0" y1="639.0" x2="1388.0" y2="639.0" class="gl d"/>
+<line x1="1268.0" y1="645.0" x2="1388.0" y2="645.0" class="gl d"/>
+<line x1="1436.0" y1="642.0" x2="1580.0" y2="642.0" class="gap"/>
+<line x1="1436.0" y1="639.0" x2="1580.0" y2="639.0" class="gl d"/>
+<line x1="1436.0" y1="645.0" x2="1580.0" y2="645.0" class="gl d"/>
+<line x1="1628.0" y1="642.0" x2="1844.0" y2="642.0" class="gap"/>
+<line x1="1628.0" y1="639.0" x2="1844.0" y2="639.0" class="gl d"/>
+<line x1="1628.0" y1="645.0" x2="1844.0" y2="645.0" class="gl d"/>
+<line x1="1868.0" y1="450.0" x2="1868.0" y2="618.0" class="gap"/>
+<line x1="1865.0" y1="450.0" x2="1865.0" y2="618.0" class="gl d"/>
+<line x1="1871.0" y1="450.0" x2="1871.0" y2="618.0" class="gl d"/>
+<line x1="1292.0" y1="426.0" x2="1258.4" y2="426.0" class="thin d"/><path d="M1258.4,426.0 A33.599999999999994,33.599999999999994 0 0 0 1292.0,459.6" class="thin d"/>
+<line x1="1556.0" y1="426.0" x2="1524.8" y2="426.0" class="thin d"/><path d="M1524.8,426.0 A31.200000000000003,31.200000000000003 0 0 0 1556.0,457.2" class="thin d"/>
+<line x1="1748.0" y1="426.0" x2="1714.4" y2="426.0" class="thin d"/><path d="M1714.4,426.0 A33.599999999999994,33.599999999999994 0 0 0 1748.0,459.6" class="thin d"/>
+<text x="96" y="1010" class="ft">About 2,470 sq ft heated  ·  2 bedrooms + den  ·  2-car garage  ·  pool terrace</text>
+<g transform="translate(1660,990)"><line x1="0" y1="0" x2="120.0" y2="0" stroke="#C9D0D5" stroke-width="2"/><line x1="0" y1="-6" x2="0" y2="6" stroke="#C9D0D5" stroke-width="2"/><line x1="120.0" y1="-6" x2="120.0" y2="6" stroke="#C9D0D5" stroke-width="2"/><text x="60.0" y="26" class="dm">10 ft</text></g>
+<g transform="translate(1820,980)"><path d="M0,-34 L9,0 L0,-8 L-9,0 Z" fill="#E8ECEF"/><text x="0" y="22" class="dm">N</text></g>
+</g>
+</svg>

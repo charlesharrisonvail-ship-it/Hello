@@ -20,8 +20,7 @@
   <link rel="preload" href="assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css?v=20261208ft">
   <link rel="stylesheet" href="css/motion3.css?v=20261124a">
-  <link rel="stylesheet" href="css/build-demo.css?v=20261207na1">
-<link rel="stylesheet" href="css/compact.css?v=20261207c1">
+  <link rel="stylesheet" href="css/build-demo.css?v=20261209ss">
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
@@ -57,28 +56,53 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="hero" aria-labelledby="hero-title">
-      <div class="l2l-stage" id="l2l" style="--x:56%">
-        <div class="l2l-layer"><img src="assets/hero/l2l-line-1920.webp" srcset="assets/hero/l2l-line-960.webp 960w, assets/hero/l2l-line-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Line drawing of the Eagle River Residence, a mountain modern home in a spruce and aspen forest." fetchpriority="high"></div>
-        <div class="l2l-layer l2l-ph"><img src="assets/hero/l2l-photo-1920.webp" srcset="assets/hero/l2l-photo-960.webp 960w, assets/hero/l2l-photo-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="The same home as a finished rendering: cedar siding, a stone chimney, a black metal roof and tall glass at golden hour."></div>
-        <div class="l2l-shade" aria-hidden="true"></div>
-        <p class="l2l-cap"><b>Eagle River Residence</b>Sample home &middot; original concept &middot; conceptual rendering<br>&copy; Harrison Development</p>
-        <div class="l2l-handle" id="l2l-handle" role="slider" tabindex="0" aria-label="Compare the line drawing with the finished home" aria-valuemin="0" aria-valuemax="100" aria-valuenow="56" aria-valuetext="44% finished home"><span class="l2l-grip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
-      </div>
-      <div class="l2l-scrim" aria-hidden="true"></div>
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow hero-in" style="--d:0">Development Advisory &amp; Project Sales</p>
-          <h1 id="hero-title">From site to sell-out in Colorado&rsquo;s mountain communities.</h1>
-          <p class="lede hero-in" style="--d:6">Positioning, launch and licensed sales for developers, builders and landowners, with Charles Harrison on your project from first plan to final closing.</p>
-          <div class="cta-row hero-in" style="--d:7">
-            <a class="btn btn-light magnetic" href="#contact">Discuss Your Project</a>
-            <a class="btn btn-ghost" href="#concepts" data-concepts-link>Explore Our Work</a>
+    <!-- Build studio -->
+    <section class="section section-tint hbd" id="build-demo" aria-labelledby="hbd-title">
+      <div class="hbd-studio" id="hbd-studio">
+        <div class="hbd-cover" id="hbd-cover"><video data-bg muted loop playsinline preload="none" poster="assets/studio/cover.jpg?v=20261209fp" width="1920" height="1080" aria-label="Sample film, conceptual: the floor plan of a modern mountain home drawing itself, the home built from an empty lot in summer, the same residence landscaped in early fall at golden hour, then the floor plan of a chalet and the chalet built from an empty lot to finished landscaping in fall, rising out over the mountain valley"><source data-src="assets/studio/cover.mp4?v=20261210yuv" type="video/mp4"></video>
+          <div class="hbd-top"><p class="hbd-kicker">HD Build Studio</p><span>Conceptual rendering</span></div>
+          <div class="hbd-copy">
+            <h1 id="hbd-title">From site to <span class="nw">sell&#8209;out</span> in Colorado&rsquo;s mountain communities.</h1>
+            <p class="hbd-sub">Your project, in every season.</p>
+            <p class="lede-dark">From a single residence to a full subdivision or a commercial center, we film it from your plans before ground is broken. Then we market it, list it and sell it.</p>
+            <div class="hbd-btns"><button type="button" class="btn btn-light" id="hbd-go">Open the HD Build Studio <span aria-hidden="true">&rarr;</span></button><a class="btn btn-ghost hbd-talk" href="#contact" data-hbd-cta>Discuss Your Project</a></div>
+            <p id="hbd-msg" role="status"></p>
           </div>
-          <a class="hero-new hero-in" style="--d:8" href="#featured" data-concepts-link><span class="pulse-dot" aria-hidden="true"></span>New: Vail &#8644; Beaver Creek 3D concept film</a>
+          <div class="hbd-panel" aria-hidden="true">
+            <div class="hbd-row"><small>Project</small><div class="hbd-seg" data-k="scale"><span>Residence</span><span>Subdivision</span><span>Commercial</span></div></div>
+            <div class="hbd-row"><small>Architecture</small><div class="hbd-seg" data-k="home"><span>Modern</span><span>Chalet</span></div></div>
+            <div class="hbd-row"><small>Exterior finish</small><div class="hbd-sw" data-k="finish"><i style="background:#B0713C"></i><i style="background:#3A3430"></i><i style="background:#D8CBB4"></i></div></div>
+            <div class="hbd-row"><small>Season</small><div class="hbd-seg" data-k="season"><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+            <div class="hbd-row"><small>Hour of light</small><div class="hbd-sl"><b></b></div><div class="hbd-lbl"><span>Dawn</span><span>Night</span></div></div>
+            <div class="hbd-rail" data-k="stage"><span>Plan</span><span>Lot</span><span>Frame</span><span>Finish</span></div>
+          </div>
         </div>
       </div>
-      <a class="scroll-cue" href="#featured" aria-label="Scroll to the next section"><span aria-hidden="true"></span></a>
+      <div class="wrap">
+        <div class="hbd-plans">
+          <h3>From plan to post</h3>
+          <p>Every film starts from the floor plan. These are the conceptual plans for the two sample homes in the film above.</p>
+          <div class="hbd-pp">
+            <figure><div><a class="hbd-pl" href="assets/studio/plans/modern-plan.jpg?v=20261209fq" target="_blank" rel="noopener" aria-label="Open the Modern floor plan full size"><img src="assets/studio/plans/modern-plan.jpg?v=20261209fq" width="1600" height="666" loading="lazy" decoding="async" alt="Conceptual floor plan of the Modern: main level with two-car garage, stone fireplace wall, living, dining and kitchen opening to a pool terrace; upper level with a deck, bedroom, den and primary suite."></a><img src="assets/studio/ph/m3.jpg?v=20261209" width="1600" height="904" loading="lazy" decoding="async" alt="Conceptual rendering of the finished Modern in summer, cedar and black siding over glass, with a pool and gardens."></div><figcaption><b>The Modern</b>About 2,470 sq ft heated &middot; 2 bedrooms + den &middot; 2-car garage &middot; pool terrace</figcaption></figure>
+            <figure><div><a class="hbd-pl" href="assets/studio/plans/chalet-plan.jpg?v=20261209fq" target="_blank" rel="noopener" aria-label="Open the Chalet floor plan full size"><img src="assets/studio/plans/chalet-plan.jpg?v=20261209fq" width="1600" height="666" loading="lazy" decoding="async" alt="Conceptual floor plan of the Chalet: main level with mudroom, kitchen and dining, a vaulted great room with stone fireplace and an attached two-car garage; upper level with primary suite, bedroom, loft, front balcony and a roof deck over the garage."></a><img src="assets/studio/ph/c3.jpg?v=20261209" width="1600" height="904" loading="lazy" decoding="async" alt="Conceptual rendering of the finished Chalet in fall, cedar and stone under a steep black metal roof, aspens turning gold."></div><figcaption><b>The Chalet</b>About 2,520 sq ft heated &middot; 2 bedrooms + loft &middot; 2-car garage &middot; balcony and roof deck</figcaption></figure>
+          </div>
+        </div>
+        <div class="hbd-real">
+          <h3>Have a real project?</h3>
+          <p>Your home, finishes, landscape and site, in wide, vertical and square, with your project&rsquo;s name and no sample watermark.</p>
+          <div class="hbd-acts"><a class="btn btn-light" href="#contact" data-hbd-cta>Discuss a real project</a><a class="hbd-tel" href="tel:+19709040600">Charles Harrison 970.904.0600</a><a class="hbd-tel" href="mailto:charlesharrison@epique.me">charlesharrison@epique.me</a></div>
+        </div>
+        <div class="hbd-path">
+          <h3>One team, start to finish</h3>
+          <ol>
+            <li><b>Show it</b>Films and images made from your plans, before the home is framed.</li>
+            <li><b>Market it</b>The project&rsquo;s identity, website, launch and inquiry follow-up.</li>
+            <li><b>List it</b>Pricing recommendations, the listing and showings.</li>
+            <li><b>Sell it</b>Negotiation, contracts and closing, handled by Charles.</li>
+          </ol>
+        </div>
+        <p class="hbd-legal">Conceptual renderings of sample homes. No home shown is offered for sale. &copy; 2026 Harrison Development. All rights reserved.</p>
+      </div>
     </section>
 
     <section class="section featured" id="featured" aria-label="Featured concept: Vail to Beaver Creek" data-concepts>
@@ -116,45 +140,6 @@
       </div>
     </section>
 
-    <!-- Build studio -->
-    <section class="section section-tint hbd" id="build-demo" aria-labelledby="hbd-title">
-      <div class="hbd-studio" id="hbd-studio">
-        <div class="hbd-cover" id="hbd-cover"><video data-bg muted loop playsinline preload="none" poster="assets/studio/cover.jpg?v=20261208rb" width="1920" height="1080" aria-label="Sample film, conceptual: two mountain homes built from an empty lot in summer and fall, then Silver Larch, an illustrative mountain subdivision, then its village main street of shops and cafés, built from raw land into dusk"><source data-src="assets/studio/cover.mp4?v=20261208rb" type="video/mp4"></video>
-          <div class="hbd-top"><p class="hbd-kicker">HD Build Studio</p><span>Conceptual rendering</span></div>
-          <div class="hbd-copy">
-            <h2 id="hbd-title">Your project, in every season.</h2>
-            <p class="lede-dark">From a single residence to a full subdivision or a commercial center, we film it from your plans before ground is broken. Then we market it, list it and sell it.</p>
-            <button type="button" class="btn btn-light" id="hbd-go">Open the HD Build Studio <span aria-hidden="true">&rarr;</span></button>
-            <p id="hbd-msg" role="status"></p>
-          </div>
-          <div class="hbd-panel" aria-hidden="true">
-            <div class="hbd-row"><small>Project</small><div class="hbd-seg" data-k="scale"><span>Residence</span><span>Subdivision</span><span>Commercial</span></div></div>
-            <div class="hbd-row"><small>Architecture</small><div class="hbd-seg" data-k="home"><span>Modern</span><span>Chalet</span></div></div>
-            <div class="hbd-row"><small>Exterior finish</small><div class="hbd-sw" data-k="finish"><i style="background:#B0713C"></i><i style="background:#3A3430"></i><i style="background:#D8CBB4"></i></div></div>
-            <div class="hbd-row"><small>Season</small><div class="hbd-seg" data-k="season"><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
-            <div class="hbd-row"><small>Hour of light</small><div class="hbd-sl"><b></b></div><div class="hbd-lbl"><span>Dawn</span><span>Night</span></div></div>
-            <div class="hbd-rail" data-k="stage"><span>Lot</span><span>Frame</span><span>Finish</span></div>
-          </div>
-        </div>
-      </div>
-      <div class="wrap">
-        <div class="hbd-real">
-          <h3>Have a real project?</h3>
-          <p>Your home, finishes, landscape and site, in wide, vertical and square, with your project&rsquo;s name and no sample watermark.</p>
-          <div class="hbd-acts"><a class="btn btn-light" href="#contact" data-hbd-cta>Discuss a real project</a><a class="hbd-tel" href="tel:+19709040600">Charles Harrison 970.904.0600</a><a class="hbd-tel" href="mailto:charlesharrison@epique.me">charlesharrison@epique.me</a></div>
-        </div>
-        <div class="hbd-path">
-          <h3>One team, start to finish</h3>
-          <ol>
-            <li><b>Show it</b>Films and images made from your plans, before the home is framed.</li>
-            <li><b>Market it</b>The project&rsquo;s identity, website, launch and inquiry follow-up.</li>
-            <li><b>List it</b>Pricing recommendations, the listing and showings.</li>
-            <li><b>Sell it</b>Negotiation, contracts and closing, handled by Charles.</li>
-          </ol>
-        </div>
-        <p class="hbd-legal">Conceptual renderings of sample homes. No home shown is offered for sale. &copy; 2026 Harrison Development. All rights reserved.</p>
-      </div>
-    </section>
 
     <section class="section trio" aria-labelledby="trio-title">
       <div class="wrap">
@@ -243,11 +228,21 @@
       <div class="wrap">
         <p class="eyebrow eyebrow-dark rv">Concept studies</p>
         <h2 id="concepts-title" class="rv">How we would launch a project.</h2>
-        <p class="lede-dark rv">Two concept studies built from public information, and a sales tool for new construction you can try yourself.</p>
+        <p class="lede-dark rv">Two more concept studies, built by Charles Harrison from public information, to show how we think about a launch. Scroll inside each preview, or press play. Below them is a sales tool for new construction that you can try yourself.</p>
         <p class="disclaimer rv"><strong>Not client work.</strong> These are independent concept studies prepared on public information. Harrison Development and EpiVail are not engaged by, affiliated with, or endorsed by the Town of Avon, the Town of Eagle, the Town of Minturn, Vail Resorts, the U.S. Forest Service, or any owner, developer, architect or agency, and do not represent these projects. No homes are offered for sale or rent here.</p>
 
+        <!-- Motion Prompt #152 Zoom on scroll: the concept page grows to fill the window -->
+        <div class="zstage" data-zoom>
+          <div class="zstage-pin">
+            <p class="zstage-kicker">Concept study 01 &middot; Eagle, Colorado</p>
+            <figure class="zstage-frame">
+              <img src="assets/concepts/red-mountain-ranch-hero.webp" width="1440" height="900" loading="lazy" alt="The Red Mountain Ranch concept page: Home, on the Eagle River, over a photograph of the river and a steel bridge.">
+              <p class="zstage-head" aria-hidden="true">Red Mountain Ranch</p>
+            </figure>
+            <p class="zstage-cap">From the public record to a launch plan. Keep scrolling.</p>
+          </div>
+        </div>
 
-        <div class="studies">
         <article class="study study-flip" aria-labelledby="study-rmr">
           <div class="study-media rv">
             <div class="phones">
@@ -273,12 +268,12 @@
             <p class="kicker">A planned riverfront neighborhood in Eagle</p>
             <h3 id="study-rmr">Red Mountain Ranch</h3>
             <p class="record"><strong>The public record.</strong> Town filings reviewed in November 2026 describe about 66 homes on the Eagle River. Sale or rental terms have not been published, so this study assumes neither.</p>
-            <details class="more"><summary>The concept</summary>
+            <h4>The concept</h4>
             <ol class="concept-list">
               <li>A story and brand direction drawn from the river, the site and the people likely to live there.</li>
               <li>Positioning and an interest list that stay accurate whatever the final terms turn out to be.</li>
               <li>A launch timeline with inquiry follow-up, plus a 30-second concept reel in which any AI-made visuals are labeled as concept art.</li>
-            </ol></details>
+            </ol>
             <p class="study-cta"><a href="#contact">Ask about this study</a></p>
           </div>
         </article>
@@ -298,12 +293,12 @@
             <p class="kicker">Planned community housing on the Eagle River near Avon</p>
             <h3 id="study-dowd">Dowd Junction</h3>
             <p class="record"><strong>The public record.</strong> Planning documents reviewed in October 2026 describe roughly 100 community homes in a first phase. Whether they will be rentals or for sale, and who will develop them, was not final in the public record.</p>
-            <details class="more"><summary>The concept</summary>
+            <h4>The concept</h4>
             <ol class="concept-list">
               <li>Plain-language eligibility guides and one clear interest list, so the people the homes are meant for can find them.</li>
               <li>A fair-housing-minded outreach plan in English and Spanish that reaches local employers and the wider eligible community.</li>
               <li>Application, lottery and move-in support designed to work for either rentals or sales.</li>
-            </ol></details>
+            </ol>
             <p class="study-cta"><a href="#contact">Ask about this study</a></p>
           </div>
         </article>
@@ -321,16 +316,15 @@
             <p class="kicker">A sales tool for new construction</p>
             <h3 id="study-rx">Residence Explorer</h3>
             <p class="record"><strong>What it is.</strong> A 3D model of a home, built from the builder&rsquo;s plans, that buyers can walk before it is framed. The home shown here is a sample; its rooms and square footage are demonstration data.</p>
-            <details class="more"><summary>What a buyer can do</summary>
+            <h4>What a buyer can do</h4>
             <ol class="concept-list">
               <li>Pick a level. The roof lifts away and that floor opens, furnished and lit.</li>
               <li>Tap a room for its size, the way it faces, its features and a view from inside, in square feet or square meters.</li>
               <li>Fly out to the grounds to see the hardscape and planting, then request a consultation from any room.</li>
-            </ol></details>
+            </ol>
             <p class="study-cta"><a href="#contact">Ask about an explorer for your project</a></p>
           </div>
         </article>
-        </div>
       </div>
     </section>
 
@@ -627,10 +621,9 @@
   </div>
   <script src="js/config.js?v=20261206b"></script>
   <script src="js/main.js?v=20261207a"></script>
-  <script src="js/hero-slider.js?v=20261207a" defer></script>
   <script src="js/motion3.js?v=20261124a"></script>
   <script src="js/eva-chat.js?v=20261124a" defer></script>
-  <script src="js/build-demo.js?v=20261207c1" defer></script>
+  <script src="js/build-demo.js?v=20261209tv" defer></script>
   <script src="js/explorer.js?v=20261206b" defer></script>
   <script type="module" src="js/terrain.js?v=20261202a"></script>
 </body>

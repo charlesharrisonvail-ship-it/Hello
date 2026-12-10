@@ -43,7 +43,7 @@ html.hbd-lock,html.hbd-lock body{overflow:hidden}
 .hbd-studio{margin:0 0 56px}
 .hbd-cover{width:100%;max-width:none;margin:0;aspect-ratio:auto;height:min(92vh,920px);min-height:600px;border-radius:0;background:#07090B}
 .hbd-cover video{object-position:50% 58%}
-.hbd-cover::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(7,9,11,.55) 0,rgba(7,9,11,0) 26%,rgba(7,9,11,0) 46%,rgba(7,9,11,.9) 100%),linear-gradient(90deg,rgba(7,9,11,.66) 0,rgba(7,9,11,.18) 50%,rgba(7,9,11,0) 72%)}
+.hbd-cover::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(7,9,11,.32) 0,rgba(7,9,11,0) 16%,rgba(7,9,11,0) 72%,rgba(7,9,11,.45) 100%),linear-gradient(90deg,rgba(7,9,11,.5) 0,rgba(7,9,11,.12) 38%,rgba(7,9,11,0) 55%)}.hbd-cover .hbd-copy{text-shadow:0 2px 18px rgba(0,0,0,.55),0 1px 3px rgba(0,0,0,.4)}
 .hbd-cover>div{background:none;padding:0;text-align:left;inset:auto}
 .hbd-cover .hbd-top{position:absolute;z-index:2;top:44px;left:var(--gutter,24px);right:var(--gutter,24px);display:flex;justify-content:space-between;align-items:center;gap:16px}
 .hbd-top .hbd-kicker::after{display:none}
@@ -76,6 +76,34 @@ html.hbd-lock,html.hbd-lock body{overflow:hidden}
 .hbd-studio.hbd-on iframe{margin-top:8px}
 @media(min-width:900px){.hbd-cover .hbd-top{top:52px}.hbd-cover .hbd-copy{bottom:80px}}
 @media(max-width:1100px){.hbd-cover .hbd-panel{width:290px}}
-@media(max-width:900px){.hbd-cover .hbd-panel{display:none}.hbd-cover .hbd-copy{max-width:none}.hbd-cover .hbd-top{flex-direction:column;align-items:flex-start;gap:10px}.hbd-top .hbd-kicker{letter-spacing:.24em;font-size:14px}.hbd-top span{font-size:14px;letter-spacing:.14em}.hbd-cover{height:min(88vh,760px);min-height:560px}.hbd-cover video{object-position:62% 58%}.hbd-cover::after{background:linear-gradient(180deg,rgba(7,9,11,.55) 0,rgba(7,9,11,0) 25%,rgba(7,9,11,.2) 45%,rgba(7,9,11,.94) 100%)}.hbd-cover .hbd-copy{right:var(--gutter,24px);bottom:36px}}
+@media(max-width:900px){.hbd-cover .hbd-panel{display:none}.hbd-cover .hbd-copy{max-width:none}.hbd-cover .hbd-top{flex-direction:column;align-items:flex-start;gap:10px}.hbd-top .hbd-kicker{letter-spacing:.24em;font-size:14px}.hbd-top span{font-size:14px;letter-spacing:.14em}.hbd-cover{height:min(88vh,760px);min-height:560px}.hbd-cover video{object-position:62% 58%}.hbd-cover::after{background:linear-gradient(180deg,rgba(7,9,11,.35) 0,rgba(7,9,11,0) 18%,rgba(7,9,11,0) 50%,rgba(7,9,11,.78) 100%)}.hbd-cover .hbd-copy{right:var(--gutter,24px);bottom:36px}}
 @media(prefers-reduced-motion:reduce){.hbd-seg span,.hbd-sw i,.hbd-sl b,.hbd-rail span{transition:none}}
 .hbd-seg[data-k="scale"] span{font-size:12px;letter-spacing:-.01em}
+
+/* From plan to post (Charles, 2026-12-09): the conceptual plans beside the finished homes from the film */
+.hbd-plans{margin:8px 0 44px}
+.hbd-plans h3{margin:0 0 10px;font-size:clamp(1.4rem,3vw,1.9rem)}
+.hbd-plans>p{margin:0;max-width:70ch;color:#AEB6BD}
+.hbd-pp{display:grid;gap:28px;margin-top:24px}
+.hbd-pp figure{margin:0}
+.hbd-pp figure>div{display:grid;grid-template-columns:1.45fr 1fr;gap:10px;align-items:stretch}
+.hbd-pp img{display:block;width:100%;height:100%;object-fit:cover;border-radius:8px;background:#0E1114}
+.hbd-pl{display:block}
+.hbd-pl img{object-fit:contain;aspect-ratio:2.4}
+.hbd-pp figcaption{margin-top:12px;font-size:15px;color:#AEB6BD}
+.hbd-pp figcaption b{display:block;font:600 1.2rem/1.3 var(--serif);color:#EEF1F3;margin-bottom:2px}
+@media(max-width:700px){.hbd-pp figure>div{grid-template-columns:1fr}}
+
+/* The film is the top of the page (Charles, 2026-12-09: "Replace top slider with video") */
+.hbd-copy h1{font-family:var(--serif);font-weight:300;font-size:clamp(2.6rem,6.4vw,5.8rem);line-height:1.02;letter-spacing:-.035em;margin:0 0 22px;color:#EEF1F3;text-wrap:balance}
+.hbd-cover{height:100vh;height:100svh;max-height:1000px}
+.hbd-cover .hbd-panel{margin-top:36px}
+@media(min-width:900px){.hbd-cover .hbd-top{top:112px}}
+@media(max-width:900px){.hbd-cover .hbd-top{top:96px}}
+.hbd-btns{display:flex;flex-wrap:wrap;gap:12px}
+.hbd-copy .btn.hbd-talk{background:transparent;color:#EEF1F3;border:1px solid rgba(238,241,243,.55)}
+.hbd-copy .btn.hbd-talk:hover{background:rgba(238,241,243,.1);border-color:#EEF1F3}
+.hbd-studio iframe:focus{outline:3px solid var(--accent,#DFFF1A);outline-offset:2px}
+/* Site-to-sell-out headline back on the film (Charles, 2026-12-09) */
+.hbd-copy h1{font-size:clamp(2.2rem,4.6vw,4.4rem);margin:0 0 14px}
+.hbd-copy .hbd-sub{margin:0 0 18px;font:300 clamp(1.3rem,2.1vw,1.9rem)/1.2 var(--serif);letter-spacing:-.01em;color:#EEF1F3}

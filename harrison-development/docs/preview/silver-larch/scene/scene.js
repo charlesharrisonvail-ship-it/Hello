@@ -84,7 +84,7 @@ SL.forest=(pts,kinds)=>{ // pts: [x,z,scale,rot]
  K.flora(fg,(x,z)=>H(x,z));
  const F=window.__FL;F.oe.children.forEach(c=>{c.visible=false});
  const out=[];
- for(const [name,look,filter] of kinds){const L=pts.filter(filter);const e=F.H(name,L.length,{look,cast:true,sway:0,bias:.45,tall:i=>.9+.24*(i*53%100/100)});e.list=L;F.de(e,1);F.Me(e,'winter');out.push(e)}
+ for(const [name,look,filter] of kinds){const L=pts.filter(filter);const e=F.H(name,L.length,{look,cast:true,sway:0,bias:.45,tall:i=>.9+.24*(i*53%100/100)});e.list=L;F.de(e,1);F.Me(e,window.SEASON||'winter');out.push(e)}
  return out};
 // ---------- camera / render ----------
 const cam=new t.PerspectiveCamera(32,(SL.W||1920)/(SL.Hh||1080),2,9000);SL.cam=cam;
