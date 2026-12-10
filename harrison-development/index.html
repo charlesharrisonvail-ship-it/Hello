@@ -18,9 +18,10 @@
   <link rel="icon" href="assets/brand/hd-favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=20261206b">
+  <link rel="stylesheet" href="css/styles.css?v=20261208ft">
   <link rel="stylesheet" href="css/motion3.css?v=20261124a">
-  <link rel="stylesheet" href="css/build-demo.css?v=20261205c">
+  <link rel="stylesheet" href="css/build-demo.css?v=20261207na1">
+<link rel="stylesheet" href="css/compact.css?v=20261207c1">
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
@@ -57,9 +58,14 @@
 
   <main id="main">
     <section class="hero" id="hero" aria-labelledby="hero-title">
-      <div class="hero-photo" aria-hidden="true"><img src="assets/media/eagle-river-minturn.webp" alt="" width="1600" height="1130" fetchpriority="high"></div>
-      <div class="hero-scrim" aria-hidden="true"></div>
-      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="l2l-stage" id="l2l" style="--x:56%">
+        <div class="l2l-layer"><img src="assets/hero/l2l-line-1920.webp" srcset="assets/hero/l2l-line-960.webp 960w, assets/hero/l2l-line-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Line drawing of the Eagle River Residence, a mountain modern home in a spruce and aspen forest." fetchpriority="high"></div>
+        <div class="l2l-layer l2l-ph"><img src="assets/hero/l2l-photo-1920.webp" srcset="assets/hero/l2l-photo-960.webp 960w, assets/hero/l2l-photo-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="The same home as a finished rendering: cedar siding, a stone chimney, a black metal roof and tall glass at golden hour."></div>
+        <div class="l2l-shade" aria-hidden="true"></div>
+        <p class="l2l-cap"><b>Eagle River Residence</b>Sample home &middot; original concept &middot; conceptual rendering<br>&copy; Harrison Development</p>
+        <div class="l2l-handle" id="l2l-handle" role="slider" tabindex="0" aria-label="Compare the line drawing with the finished home" aria-valuemin="0" aria-valuemax="100" aria-valuenow="56" aria-valuetext="44% finished home"><span class="l2l-grip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+      </div>
+      <div class="l2l-scrim" aria-hidden="true"></div>
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <p class="eyebrow hero-in" style="--d:0">Development Advisory &amp; Project Sales</p>
@@ -70,36 +76,66 @@
             <a class="btn btn-ghost" href="#concepts" data-concepts-link>Explore Our Work</a>
           </div>
           <a class="hero-new hero-in" style="--d:8" href="#featured" data-concepts-link><span class="pulse-dot" aria-hidden="true"></span>New: Vail &#8644; Beaver Creek 3D concept film</a>
-          <p class="support hero-in" style="--d:8">Serving developers, builders, and landowners across Colorado, with a focus on the mountain markets.</p>
         </div>
-        <figure class="hero-art hero-work hero-in" style="--d:3" data-concepts>
-          <a class="work-shot" href="#study-rmr">
-            <span class="work-tag">Concept study</span>
-            <img src="assets/concepts/red-mountain-ranch-hero.webp" width="1440" height="900" alt="The Red Mountain Ranch concept page on a laptop screen: a riverfront neighborhood in Eagle, Colorado." fetchpriority="high">
-            <span class="work-cap"><b>Red Mountain Ranch</b> Website, reel and launch plan</span>
-          </a>
-          <a class="work-phone" href="#study-rmr" aria-label="Red Mountain Ranch concept reel">
-            <video data-bg muted loop playsinline preload="none" poster="assets/concepts/red-mountain-ranch-reel-poster.jpg" width="540" height="960" aria-hidden="true"><source data-src="assets/concepts/red-mountain-ranch-reel.mp4" type='video/mp4; codecs="avc1.640028"'><source data-src="assets/concepts/red-mountain-ranch-reel.webm" type="video/webm"></video>
-          </a>
-        </figure>
       </div>
-      <p class="hero-credit">Eagle River near Minturn. Photo: Jeffrey Beall, CC BY 4.0.</p>
-      <a class="scroll-cue" href="#build-demo" aria-label="Scroll to the next section"><span aria-hidden="true"></span></a>
+      <a class="scroll-cue" href="#featured" aria-label="Scroll to the next section"><span aria-hidden="true"></span></a>
     </section>
 
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track"><span class="t">Development advisory</span><span class="sep">&#10022;</span><span class="t o">Licensed sales</span><span class="sep">&#10022;</span><span class="t">AI-powered launches</span><span class="sep">&#10022;</span><span class="t o">Colorado statewide</span><span class="sep">&#10022;</span><span class="t">Concept to closing</span><span class="sep">&#10022;</span><span class="t o">Mountain markets</span><span class="sep">&#10022;</span><span class="t">Development advisory</span><span class="sep">&#10022;</span><span class="t o">Licensed sales</span><span class="sep">&#10022;</span><span class="t">AI-powered launches</span><span class="sep">&#10022;</span><span class="t o">Colorado statewide</span><span class="sep">&#10022;</span><span class="t">Concept to closing</span><span class="sep">&#10022;</span><span class="t o">Mountain markets</span><span class="sep">&#10022;</span></div>
-    </div>
+    <section class="section featured" id="featured" aria-label="Featured concept: Vail to Beaver Creek" data-concepts>
+      <div class="wrap">
+          <article class="study study-feature" aria-labelledby="study-vbc">
+            <div class="study-media rv">
+              <div class="phones">
+                <figure class="phone">
+                  <div class="phone-screen">
+                    <video id="vbcReel" data-bg muted loop controls playsinline preload="none" poster="assets/concepts/vail-beaver-creek-reel-poster.jpg" width="540" height="960" aria-label="Vail to Beaver Creek concept film, 42 seconds: a 3D map flight along the Minturn Mile, a concept gondola from Minturn up Meadow Mountain, and the ski into Beaver Creek. A concept route, not an official plan.">
+                      <source data-src="assets/concepts/vail-beaver-creek-reel.mp4" type='video/mp4; codecs="avc1.640028"'><source data-src="assets/concepts/vail-beaver-creek-reel.webm" type="video/webm">
+                    </video>
+                  </div>
+                  <figcaption>42-second 3D route film, playing</figcaption>
+                </figure>
+              </div>
+              <p class="media-note">Map data &copy; OpenStreetMap contributors. Terrain, river and place names: USGS.</p>
+            </div>
+            <div class="study-copy rv">
+              <p class="feature-badge"><span class="pulse-dot" aria-hidden="true"></span>New · Original concept</p>
+              <p class="kicker">A concept ski connection through Minturn</p>
+              <h3 id="study-vbc" class="feature-title"><span class="nw">Vail <span class="feature-arrow" aria-label="to and from">&#8644;</span></span> <span class="nw">Beaver Creek</span></h3>
+              <p class="record"><strong>Not an official plan.</strong> A concept route drawn on public map data: ski the Minturn Mile down Game Creek into Minturn, ride a gondola across the Eagle River and up Meadow Mountain, then ski over the top into Beaver Creek. About 9.4 miles, village to village. No resort, town or agency has proposed it.</p>
+              <h4>What it could open up</h4>
+              <ol class="concept-list">
+                <li>A Minturn gondola base: lodging, dining, parking and local shops where skiers would arrive, positioned to fit the town's character.</li>
+                <li>Homes and homesites within reach of a lift, with buyer profiles and pricing guidance for land that gains ski access.</li>
+                <li>A 3D route film like this one, for community, stakeholder and investor presentations before a single drawing exists.</li>
+              </ol>
+              <p class="rights"><strong>&copy; 2026 Harrison Development. All rights reserved.</strong> Original concept, route design and film by Charles Harrison, Harrison Development. No copying, reposting, redistribution or commercial use without written permission.</p>
+              <p class="study-cta"><a href="#contact">Ask about this study</a></p>
+            </div>
+          </article>
+        <p class="disclaimer featured-note">Independent concept study on public information. Harrison Development is not engaged by, affiliated with, or endorsed by Vail Resorts, the Town of Minturn, the U.S. Forest Service or any owner or agency. <a href="#concepts">More concept studies</a></p>
+      </div>
+    </section>
 
     <!-- Build studio -->
     <section class="section section-tint hbd" id="build-demo" aria-labelledby="hbd-title">
-      <div class="wrap">
-        <p class="eyebrow eyebrow-dark">Build studio</p>
-        <h2 id="hbd-title">Pick a home. Build it yourself.</h2>
-        <p class="lede-dark">Open any card, choose the home, the finish, the season and the light, and make your own short film. For a real project we work from your plans, then we market it, list it and sell it.</p>
-      </div>
       <div class="hbd-studio" id="hbd-studio">
-        <div class="hbd-cover" id="hbd-cover"><video data-bg muted loop playsinline preload="none" poster="assets/studio/cover.jpg" width="960" height="540" aria-label="Sample film: three mountain homes, in summer, fall and winter, built from an empty lot to a finished, landscaped home in the build studio"><source data-src="assets/studio/cover.mp4" type="video/mp4"></video><div><button type="button" class="btn btn-light" id="hbd-go">Open the build studio</button><p id="hbd-msg" role="status">Free to try. About 17 MB, best on Wi-Fi.</p></div></div>
+        <div class="hbd-cover" id="hbd-cover"><video data-bg muted loop playsinline preload="none" poster="assets/studio/cover.jpg?v=20261208rb" width="1920" height="1080" aria-label="Sample film, conceptual: two mountain homes built from an empty lot in summer and fall, then Silver Larch, an illustrative mountain subdivision, then its village main street of shops and cafés, built from raw land into dusk"><source data-src="assets/studio/cover.mp4?v=20261208rb" type="video/mp4"></video>
+          <div class="hbd-top"><p class="hbd-kicker">HD Build Studio</p><span>Conceptual rendering</span></div>
+          <div class="hbd-copy">
+            <h2 id="hbd-title">Your project, in every season.</h2>
+            <p class="lede-dark">From a single residence to a full subdivision or a commercial center, we film it from your plans before ground is broken. Then we market it, list it and sell it.</p>
+            <button type="button" class="btn btn-light" id="hbd-go">Open the HD Build Studio <span aria-hidden="true">&rarr;</span></button>
+            <p id="hbd-msg" role="status"></p>
+          </div>
+          <div class="hbd-panel" aria-hidden="true">
+            <div class="hbd-row"><small>Project</small><div class="hbd-seg" data-k="scale"><span>Residence</span><span>Subdivision</span><span>Commercial</span></div></div>
+            <div class="hbd-row"><small>Architecture</small><div class="hbd-seg" data-k="home"><span>Modern</span><span>Chalet</span></div></div>
+            <div class="hbd-row"><small>Exterior finish</small><div class="hbd-sw" data-k="finish"><i style="background:#B0713C"></i><i style="background:#3A3430"></i><i style="background:#D8CBB4"></i></div></div>
+            <div class="hbd-row"><small>Season</small><div class="hbd-seg" data-k="season"><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+            <div class="hbd-row"><small>Hour of light</small><div class="hbd-sl"><b></b></div><div class="hbd-lbl"><span>Dawn</span><span>Night</span></div></div>
+            <div class="hbd-rail" data-k="stage"><span>Lot</span><span>Frame</span><span>Finish</span></div>
+          </div>
+        </div>
       </div>
       <div class="wrap">
         <div class="hbd-real">
@@ -120,17 +156,6 @@
       </div>
     </section>
 
-    <section class="section value vband" aria-labelledby="value-title">
-      <video class="vband-bg" data-bg muted loop playsinline preload="none" poster="assets/media/water-motion-poster.jpg" aria-hidden="true"><source data-src="assets/media/water-motion.mp4" type='video/mp4; codecs="avc1.640028"'><source data-src="assets/media/water-motion.webm" type="video/webm"></video>
-      <div class="wrap split">
-        <h2 id="value-title" class="rv">One connected path from site to sell-out.</h2>
-        <div class="rv">
-          <p class="lede-dark scrub">Strong marketing starts with understanding what buyers need. We connect market research, project presentation, inquiry follow-up, and licensed sales representation so your project has a clear path from initial interest to a closing conversation.</p>
-          <p class="vband-credit">Footage animated from a photo by Jeffrey Beall, CC BY 4.0.</p>
-        </div>
-      </div>
-    </section>
-
     <section class="section trio" aria-labelledby="trio-title">
       <div class="wrap">
         <p class="eyebrow eyebrow-dark rv">Why Harrison Development</p>
@@ -147,7 +172,7 @@
       <div class="backdrop" aria-hidden="true"><video data-bg muted loop playsinline preload="none" poster="assets/media/build-motion-poster.jpg" width="1280" height="720"><source data-src="assets/media/build-motion.mp4" type="video/mp4"><source data-src="assets/media/build-motion.webm" type="video/webm"></video></div>
       <div class="wrap">
         <p class="eyebrow eyebrow-dark rv">Services</p>
-        <h2 id="services-title" class="rv">Five services, one path from site to sell-out.</h2>
+        <h2 id="services-title" class="rv">Five services. One accountable team.</h2>
         <ol class="services">
           <li data-media="assets/media/nottingham-lake-avon.webp" class="rv">
             <span class="num" aria-hidden="true">01</span>
@@ -176,7 +201,7 @@
           <li data-media="assets/media/eagle-river-minturn-close.webp" class="rv featured">
             <span class="num" aria-hidden="true">05</span>
             <h3>New-Development Sales</h3>
-            <p>Showings, negotiations, contracts, and closing coordination through the brokerage arrangement described above. The sales side is what turns the marketing into closings.</p>
+            <p>Showings, negotiations, contracts and closing coordination, with Charles as your broker. The sales side is what turns the marketing into closings.</p>
           <p class="deliv"><span>You get</span> Showings, negotiations, contracts and closing coordination, handled by Charles himself.</p>
           </li>
         </ol>
@@ -218,21 +243,11 @@
       <div class="wrap">
         <p class="eyebrow eyebrow-dark rv">Concept studies</p>
         <h2 id="concepts-title" class="rv">How we would launch a project.</h2>
-        <p class="lede-dark rv">Two more concept studies, built by Charles Harrison from public information, to show how we think about a launch. Scroll inside each preview, or press play. Below them is a sales tool for new construction that you can try yourself.</p>
+        <p class="lede-dark rv">Two concept studies built from public information, and a sales tool for new construction you can try yourself.</p>
         <p class="disclaimer rv"><strong>Not client work.</strong> These are independent concept studies prepared on public information. Harrison Development and EpiVail are not engaged by, affiliated with, or endorsed by the Town of Avon, the Town of Eagle, the Town of Minturn, Vail Resorts, the U.S. Forest Service, or any owner, developer, architect or agency, and do not represent these projects. No homes are offered for sale or rent here.</p>
 
-        <!-- Motion Prompt #152 Zoom on scroll: the concept page grows to fill the window -->
-        <div class="zstage" data-zoom>
-          <div class="zstage-pin">
-            <p class="zstage-kicker">Concept study 01 &middot; Eagle, Colorado</p>
-            <figure class="zstage-frame">
-              <img src="assets/concepts/red-mountain-ranch-hero.webp" width="1440" height="900" loading="lazy" alt="The Red Mountain Ranch concept page: Home, on the Eagle River, over a photograph of the river and a steel bridge.">
-              <p class="zstage-head" aria-hidden="true">Red Mountain Ranch</p>
-            </figure>
-            <p class="zstage-cap">From the public record to a launch plan. Keep scrolling.</p>
-          </div>
-        </div>
 
+        <div class="studies">
         <article class="study study-flip" aria-labelledby="study-rmr">
           <div class="study-media rv">
             <div class="phones">
@@ -258,12 +273,12 @@
             <p class="kicker">A planned riverfront neighborhood in Eagle</p>
             <h3 id="study-rmr">Red Mountain Ranch</h3>
             <p class="record"><strong>The public record.</strong> Town filings reviewed in November 2026 describe about 66 homes on the Eagle River. Sale or rental terms have not been published, so this study assumes neither.</p>
-            <h4>The concept</h4>
+            <details class="more"><summary>The concept</summary>
             <ol class="concept-list">
               <li>A story and brand direction drawn from the river, the site and the people likely to live there.</li>
               <li>Positioning and an interest list that stay accurate whatever the final terms turn out to be.</li>
               <li>A launch timeline with inquiry follow-up, plus a 30-second concept reel in which any AI-made visuals are labeled as concept art.</li>
-            </ol>
+            </ol></details>
             <p class="study-cta"><a href="#contact">Ask about this study</a></p>
           </div>
         </article>
@@ -283,12 +298,12 @@
             <p class="kicker">Planned community housing on the Eagle River near Avon</p>
             <h3 id="study-dowd">Dowd Junction</h3>
             <p class="record"><strong>The public record.</strong> Planning documents reviewed in October 2026 describe roughly 100 community homes in a first phase. Whether they will be rentals or for sale, and who will develop them, was not final in the public record.</p>
-            <h4>The concept</h4>
+            <details class="more"><summary>The concept</summary>
             <ol class="concept-list">
               <li>Plain-language eligibility guides and one clear interest list, so the people the homes are meant for can find them.</li>
               <li>A fair-housing-minded outreach plan in English and Spanish that reaches local employers and the wider eligible community.</li>
               <li>Application, lottery and move-in support designed to work for either rentals or sales.</li>
-            </ol>
+            </ol></details>
             <p class="study-cta"><a href="#contact">Ask about this study</a></p>
           </div>
         </article>
@@ -306,15 +321,16 @@
             <p class="kicker">A sales tool for new construction</p>
             <h3 id="study-rx">Residence Explorer</h3>
             <p class="record"><strong>What it is.</strong> A 3D model of a home, built from the builder&rsquo;s plans, that buyers can walk before it is framed. The home shown here is a sample; its rooms and square footage are demonstration data.</p>
-            <h4>What a buyer can do</h4>
+            <details class="more"><summary>What a buyer can do</summary>
             <ol class="concept-list">
               <li>Pick a level. The roof lifts away and that floor opens, furnished and lit.</li>
               <li>Tap a room for its size, the way it faces, its features and a view from inside, in square feet or square meters.</li>
               <li>Fly out to the grounds to see the hardscape and planting, then request a consultation from any room.</li>
-            </ol>
+            </ol></details>
             <p class="study-cta"><a href="#contact">Ask about an explorer for your project</a></p>
           </div>
         </article>
+        </div>
       </div>
     </section>
 
@@ -458,40 +474,6 @@
       </div>
     </section>
 
-    <section class="section featured" id="featured" aria-label="Featured concept: Vail to Beaver Creek" data-concepts>
-      <div class="wrap">
-          <article class="study study-feature" aria-labelledby="study-vbc">
-            <div class="study-media rv">
-              <div class="phones">
-                <figure class="phone">
-                  <div class="phone-screen">
-                    <video id="vbcReel" data-bg muted loop controls playsinline preload="none" poster="assets/concepts/vail-beaver-creek-reel-poster.jpg" width="540" height="960" aria-label="Vail to Beaver Creek concept film, 42 seconds: a 3D map flight along the Minturn Mile, a concept gondola from Minturn up Meadow Mountain, and the ski into Beaver Creek. A concept route, not an official plan.">
-                      <source data-src="assets/concepts/vail-beaver-creek-reel.mp4" type='video/mp4; codecs="avc1.640028"'><source data-src="assets/concepts/vail-beaver-creek-reel.webm" type="video/webm">
-                    </video>
-                  </div>
-                  <figcaption>42-second 3D route film, playing</figcaption>
-                </figure>
-              </div>
-              <p class="media-note">Map data &copy; OpenStreetMap contributors. Terrain, river and place names: USGS.</p>
-            </div>
-            <div class="study-copy rv">
-              <p class="feature-badge"><span class="pulse-dot" aria-hidden="true"></span>New · Original concept</p>
-              <p class="kicker">A concept ski connection through Minturn</p>
-              <h3 id="study-vbc" class="feature-title"><span class="nw">Vail <span class="feature-arrow" aria-label="to and from">&#8644;</span></span> <span class="nw">Beaver Creek</span></h3>
-              <p class="record"><strong>Not an official plan.</strong> A concept route drawn on public map data: ski the Minturn Mile down Game Creek into Minturn, ride a gondola across the Eagle River and up Meadow Mountain, then ski over the top into Beaver Creek. About 9.4 miles, village to village. No resort, town or agency has proposed it.</p>
-              <h4>What it could open up</h4>
-              <ol class="concept-list">
-                <li>A Minturn gondola base: lodging, dining, parking and local shops where skiers would arrive, positioned to fit the town's character.</li>
-                <li>Homes and homesites within reach of a lift, with buyer profiles and pricing guidance for land that gains ski access.</li>
-                <li>A 3D route film like this one, for community, stakeholder and investor presentations before a single drawing exists.</li>
-              </ol>
-              <p class="rights"><strong>&copy; 2026 Harrison Development. All rights reserved.</strong> Original concept, route design and film by Charles Harrison, Harrison Development. No copying, reposting, redistribution or commercial use without written permission.</p>
-              <p class="study-cta"><a href="#contact">Ask about this study</a></p>
-            </div>
-          </article>
-        <p class="disclaimer featured-note">Independent concept study on public information. Harrison Development is not engaged by, affiliated with, or endorsed by Vail Resorts, the Town of Minturn, the U.S. Forest Service or any owner or agency. <a href="#concepts">More concept studies</a></p>
-      </div>
-    </section>
 
     <section class="section section-dark final has-backdrop" id="contact" aria-labelledby="contact-title">
       <div class="backdrop" aria-hidden="true"><img src="assets/media/eagle-river-minturn-close.webp" alt="" width="1400" height="933" loading="lazy"></div>
@@ -645,9 +627,10 @@
   </div>
   <script src="js/config.js?v=20261206b"></script>
   <script src="js/main.js?v=20261207a"></script>
+  <script src="js/hero-slider.js?v=20261207a" defer></script>
   <script src="js/motion3.js?v=20261124a"></script>
   <script src="js/eva-chat.js?v=20261124a" defer></script>
-  <script src="js/build-demo.js?v=20261205b" defer></script>
+  <script src="js/build-demo.js?v=20261207c1" defer></script>
   <script src="js/explorer.js?v=20261206b" defer></script>
   <script type="module" src="js/terrain.js?v=20261202a"></script>
 </body>

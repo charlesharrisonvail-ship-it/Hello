@@ -15,10 +15,11 @@ Finished videos and thumbnails: `tools/vail-flyover/output/`.
 
 - **All winter.** No half-summer look: snow everywhere, forests snow-loaded, never dark summer-green blocks.
 - **Realistic 3D trees, always** (Charles, 2026-12-01) — the snow-loaded spruce below. Not needed retroactively on the older reels.
+- **Photoreal ground** (Charles, 2026-12-07: the painted look "looks exactly the same"): drape real NAIP aerial photo, winterized, not a painted trail-map texture — `vail-villages/photo_tex.py` (`photo()`: keep real crowns cooled + snow dusting, snow open ground with hillshade + photo detail, rock on steep faces above ~3200 m) and `photo_bg.py` for the backdrop.
 - **Real buildings** from aerial photos (USDA NAIP), winterized: real roofs with snow, plowed streets.
 - **Ski runs labeled** trail-map style (● green, ■ blue, ◆ black, ◆◆ double) from OpenSkiMap names.
 - **No credit lines anywhere** — not on screen, not in captions (memory `epivail-reels-no-credits`).
-- **On-screen name:** "Charles Harrison - Mountain Area Leader Epique Colorado" pill throughout and on the closing card (Charles, 2026-12-05; replaces "Charles Harrison - Epique Realty Vail" on every new reel and thumbnail). This is the on-screen line only; captions are still signed `Charles Harrison, Epique Area/Growth Leader`.
+- **On-screen name:** "Charles Harrison - Mountain Area Leader Epique Colorado" pill throughout and on the closing card (Charles, 2026-12-05; replaces "Charles Harrison - Epique Realty Vail" on every new reel and thumbnail). **Current wording (Charles, 2026-12-07): "Charles Harrison - Epique Colorado - Area Leader"** — "Mountain" taken out; use this on new reels and thumbnails. This is the on-screen line only; captions are still signed `Charles Harrison, Epique Area/Growth Leader`.
 - **Music:** "Eternal Hope" (Kevin MacLeod), `atrim=58:103` for a 45 s reel, fades in/out, loudnorm -15 LUFS.
 - **Facts must be real.** Lift and run names from OpenSkiMap; elevations from USGS 3DEP at the lift station; place
   labels only where verified (OSM, lift geometry). Drop a label rather than guess (e.g. East Wall was dropped).
@@ -40,7 +41,7 @@ A good story is village-to-village or base-to-summit-and-home on real lifts and 
 Scene coordinates: metres east/north of UTM 13N (360123, 4380285).
 1. OpenSkiMap (`runs.geojson`, `lifts.geojson` from openskimap.org): extract the resort's lifts and runs (filter by `skiAreas` name) → `ski_local.json`.
 2. `fetch_*.py`: USGS 3DEP 10 m detail DEM (~11–16 km box) + 20 m backdrop (~40 km), NAIP 2 m mountain tiles,
-   NAIP 8–10 m backdrop tiles, NAIP 0.63 m village tiles + near-infrared (`bandIds=3`). The NAIP server 502/504s — retry.
+   NAIP 8–10 m backdrop tiles, NAIP 0.63 m village tiles + near-infrared (`bandIds=3`). The NAIP server 502/504s — retry. If it is down outright, `vail-villages/fetch_pc.py` cuts the same tiles from the open NAIP 2023 copies on Planetary Computer (retune the village conifer thresholds; see `vail-villages/README.md`).
 3. Overture via duckdb (`roads.py`; unset `AWS_*`, empty anonymous S3 secret): buildings + roads; rivers from
    Overture `theme=base/type=water` (Overpass is often down).
 4. `prep_*.py` → winter `stylize()`; then `beaver-creek-villages/frost.py` to snow-load the painted timber.
