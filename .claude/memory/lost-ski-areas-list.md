@@ -6,7 +6,7 @@ description: Order of the ghost-resort (lost ski area) reels; "next on list" mea
 Ghost-resort reels follow coloradoskihistory.com's "Well known lost resorts" Colorado list, in its order
 (https://www.coloradoskihistory.com/lost/index_wellknown.html):
 1. Arapahoe East (Golden) 2. Berthoud Pass (done 2026-12-09, started here at Charles's pick)
-3. Ski Broadmoor (Colorado Springs) 4. Conquistador (Westcliffe) 5. Cuchara Valley 6. Fun Valley (Lakewood)
+3. Ski Broadmoor (Colorado Springs; done 2026-12-10, night ghost look in `tools/vail-flyover/ski-broadmoor`) 4. Conquistador (Westcliffe) 5. Cuchara Valley 6. Fun Valley (Lakewood)
 7. Geneva Basin (Grant) 8. Hidden Valley (Estes Park) 9. Idlewild (Winter Park) 10. Saint Mary's Glacier (Alice)
 11. Squaw Pass (Evergreen) 12. Stagecoach (Steamboat Springs).
 Arapahoe East (1) was skipped because Charles started at Berthoud; do it after 12 unless he says otherwise.
