@@ -3,9 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
 <title>Cargo Ridge · Concept study · Harrison Development</title>
-<meta name="claude:search" content="An interactive 3D concept study of a 10-acre mountain estate of large shipping-container homes with glass-and-timber great rooms, horse stables, a club with pools, a restaurant and a sled hill. Visitors orbit the model, switch winter or summer and day or dusk, and click a home to read its plan. Dark, minimal design with neon-yellow accents.">
+<meta name="claude:search" content="An interactive 3D concept study of a private mountain neighborhood of nine large shipping-container estate homes, each on its own wooded homesite of about 10 acres, with glass-and-timber great rooms, horse stables, a club with pools, a restaurant and a sled hill. Visitors orbit the model, switch winter or summer and day or dusk, and click a home to read its plan. Dark, minimal design with neon-yellow accents.">
 <style>
 @font-face{font-family:"Space Grotesk";src:url(data:font/woff2;base64,__SG__) format("woff2");font-weight:300 700;font-display:swap}
 @font-face{font-family:"Inter";src:url(data:font/woff2;base64,__INTER__) format("woff2");font-weight:100 900;font-display:swap}
@@ -44,6 +43,7 @@ main{max-width:1180px;margin:0 auto;padding:0 1.4rem}
 section{padding:4.5rem 0;border-bottom:1px solid var(--line)}
 .lead{font-size:1.15rem;color:var(--text);max-width:62ch}
 .muted{color:var(--soft)}
+.gal{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:2rem}.gal figure{margin:0}.gal .wide{grid-column:1/-1}.gal img{display:block;width:100%;height:auto;border-radius:6px}.gal figcaption{font-size:.85rem;color:#9aa3ab;margin-top:.5rem}
 .grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:2rem}
 .card{background:var(--raised);border:1px solid var(--line);border-radius:12px;padding:1.3rem 1.3rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;transition:border-color .25s,transform .25s}
 .card:hover{border-color:rgba(223,255,26,.55);transform:translateY(-3px)}
@@ -84,7 +84,7 @@ footer img{height:36px;mix-blend-mode:screen;display:block;margin-bottom:1rem}
     <div class="panel">
       <div class="seg" role="group" aria-label="Season"><button type="button" data-set="winter:true">Winter</button><button type="button" data-set="winter:false">Summer</button></div>
       <div class="seg" role="group" aria-label="Light"><button type="button" data-set="dusk:false">Day</button><button type="button" data-set="dusk:true">Dusk</button></div>
-      <div class="seg" role="group" aria-label="Camera"><button type="button" data-view="orbit">Fly-around</button><button type="button" data-view="plan">Site plan</button><button type="button" data-view="roof">Rooftop</button><button type="button" data-view="village">Village</button><button type="button" data-view="stables">Stables</button><button type="button" data-view="sled">Sled hill</button></div>
+      <div class="seg" role="group" aria-label="Camera"><button type="button" data-view="orbit">Fly-around</button><button type="button" data-view="plan">Site plan</button><button type="button" data-view="home">A homesite</button><button type="button" data-view="roof">Rooftop</button><button type="button" data-view="village">Commons</button><button type="button" data-view="stables">Stables</button><button type="button" data-view="sled">Sled hill</button></div>
       <button type="button" class="btn" id="pause" aria-pressed="false">Pause motion</button>
       <span class="hint">Drag to orbit · scroll to zoom · click a home</span>
     </div>
@@ -92,7 +92,7 @@ footer img{height:36px;mix-blend-mode:screen;display:block;margin-bottom:1rem}
   <div class="title">
     <p class="k">Concept study · Harrison Development</p>
     <h1>Cargo Ridge</h1>
-    <p>A 10-acre mountain estate of shipping-container residences, with stables, a club, a restaurant and a sled hill.</p>
+    <p>Nine shipping-container estates, each on its own wooded 10-acre homesite, with stables, a club, a restaurant and a sled hill by the gate.</p>
   </div>
   <div class="badge">Independent concept study. Illustrative 3D model, not a design, survey, engineering or offering. © 2026 Harrison Development.</div>
   <aside id="info" hidden aria-live="polite"></aside>
@@ -101,11 +101,12 @@ footer img{height:36px;mix-blend-mode:screen;display:block;margin-bottom:1rem}
 <main>
   <section>
     <p class="k">The idea</p>
-    <h2>A 10-acre mountain estate, built from steel boxes</h2>
-    <p class="lead" style="margin-top:1.2rem">Cargo Ridge takes the 40-foot high-cube shipping container and builds it up into estate living. Nine large residences, each with a timber-and-glass great room under a steep gable, sit on generous lots across ten fenced acres, with their own stables, a private club, a restaurant, a sled hill and a skating pond.</p>
+    <h2>A mountain neighborhood of estates, built from steel boxes</h2>
+    <p class="lead" style="margin-top:1.2rem">Cargo Ridge takes the 40-foot high-cube shipping container and builds it up into estate living. Nine large residences, each with a timber-and-glass great room under a steep gable, sit on their own wooded homesites of about 10 acres, roughly 200 meters apart, so each home sees forest and peaks rather than a neighbor. One winding road and long private drives connect them. By the gate, a small commons holds the stables, a private club, a restaurant, a sled hill and a skating pond. There is no perimeter fence: the forest is the boundary.</p>
     <p class="muted" style="max-width:62ch">It is a working concept for developers and landowners: a modular product with a strong story, positioned for the top of Colorado's mountain markets.</p>
     <div class="stats">
-      <div><b>10</b><span>acres, ranch-fenced</span></div>
+      <div><b>~145</b><span>acres of forest and meadow</span></div>
+      <div><b>~10</b><span>acres per homesite</span></div>
       <div><b>9</b><span>estate residences</span></div>
       <div><b>3,900–6,400</b><span>sq ft per home, gross</span></div>
       <div><b>136</b><span>40-ft containers in all</span></div>
@@ -114,16 +115,30 @@ footer img{height:36px;mix-blend-mode:screen;display:block;margin-bottom:1rem}
   </section>
 
   <section>
+    <p class="k">Concept renderings</p>
+    <h2>What it could look like</h2>
+    <p class="muted" style="max-width:62ch">AI concept art made from this 3D model, to show the materials and the setting. Illustrative only: not a design or a real place.</p>
+    <div class="gal">
+      <figure class="wide"><img src="data:image/webp;base64,__P_aerial__" width="1376" height="768" alt="AI concept art: an aerial view at dusk of a few container estate homes, lit warm, each alone in a snowy clearing in spruce forest, joined by a winding road."><figcaption>The neighborhood at dusk: homes far apart in the trees</figcaption></figure>
+      <figure><img src="data:image/webp;base64,__P_ridge__" width="1376" height="768" loading="lazy" alt="AI concept art: the Ridge Estate, black container wings around a glass-and-fir gable great room with a stone chimney and a steaming infinity pool in the snow."><figcaption>The Ridge Estate</figcaption></figure>
+      <figure><img src="data:image/webp;base64,__P_pinnacle__" width="1376" height="768" loading="lazy" alt="AI concept art: the Pinnacle at dusk, stacked black containers and a glass gable great room glowing amber above a long lit pool."><figcaption>The Pinnacle</figcaption></figure>
+      <figure><img src="data:image/webp;base64,__P_lodge__" width="1376" height="768" loading="lazy" alt="AI concept art: the Lodge Residence, a tall glass gable framed in fir between two black container wings, with a stone chimney and hot tub."><figcaption>The Lodge Residence</figcaption></figure>
+      <figure><img src="data:image/webp;base64,__P_commons__" width="1376" height="768" loading="lazy" alt="AI concept art: the club's glass pool hall and steaming outdoor pool at dusk, with the gabled restaurant behind, framed by aspen trunks."><figcaption>The club and restaurant</figcaption></figure>
+      <figure><img src="data:image/webp;base64,__P_stables__" width="1376" height="768" loading="lazy" alt="AI concept art: a cedar-clad container barn under a timber gable beside a sand riding arena with two horses, in deep snow."><figcaption>The stables and arena</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
     <p class="k">The residences</p>
     <h2>Three estate plans</h2>
-    <p class="muted">Areas are rough gross figures: about 320 sq ft per 40-foot high-cube container plus each home's glass great room. Concept only.</p>
+    <p class="muted">Each home sits on its own wooded homesite of about 10 acres. Areas are rough gross figures: about 320 sq ft per 40-foot high-cube container plus each home's glass great room. Concept only.</p>
     <div class="grid" id="cards-homes"></div>
   </section>
 
   <section>
     <p class="k">The estate</p>
     <h2>Stables, club, restaurant, sled hill</h2>
-    <p class="muted" style="max-width:62ch">Everything an owner would otherwise drive to, inside the fence.</p>
+    <p class="muted" style="max-width:62ch">Gathered in one commons by the entrance, so the homesites stay quiet and private.</p>
     <div class="grid" id="cards-amen"></div>
   </section>
 
@@ -146,7 +161,7 @@ footer img{height:36px;mix-blend-mode:screen;display:block;margin-bottom:1rem}
     <h2>What an estate like this has to answer first</h2>
     <div class="two">
       <ul class="list">
-        <li><b>Zoning and density.</b><span>Nine homes, a restaurant and a club on ten acres is a land-use question before it is a design. County or town zoning, a PUD, or an HOA decides what fits.</span></li>
+        <li><b>Zoning and density.</b><span>Nine homesites, a restaurant and a club on about 145 acres is a land-use question before it is a design. County or town zoning, a PUD, or an HOA decides what fits.</span></li>
         <li><b>Horses.</b><span>Equestrian use, manure handling, water and the number of horses per acre are set locally.</span></li>
         <li><b>A real roof.</b><span>Container roofs are not built for mountain snow. Every box sits under an engineered roof, which also gives the deep eaves.</span></li>
       </ul>
@@ -167,7 +182,7 @@ footer img{height:36px;mix-blend-mode:screen;display:block;margin-bottom:1rem}
 </main>
 <footer>
   <img src="data:image/png;base64,__LOGO__" alt="Harrison Development">
-  <p>© 2026 Harrison Development. All rights reserved. Cargo Ridge is an independent concept study and a working name. The 10-acre site, layout, home count, amenities and areas are illustrative placeholders: no real parcel, developer or builder is shown, and nothing here is a design, survey, engineering, construction document or offer to sell.</p>
+  <p>© 2026 Harrison Development. All rights reserved. Cargo Ridge is an independent concept study and a working name. The ~145-acre site, the ~10-acre homesites, layout, home count, amenities and areas are illustrative placeholders: no real parcel, developer or builder is shown, and nothing here is a design, survey, engineering, construction document or offer to sell.</p>
   <p>3D model built in code with three.js (MIT). Fonts: Space Grotesk and Inter (SIL OFL).</p>
 </footer>
 <script>
@@ -176,10 +191,10 @@ window.CARGO_RIDGE_TYPES = {
   ridge: { group: "homes", kicker: "Plan B · 4 homes", name: "The Ridge Estate", line: "Two-storey wings either side of a fir-and-glass great room; the east wing cantilevers about 16 ft over the terrace.", n: "12", facts: ["12 containers + great room", "~5,100 sq ft gross", "5 bedrooms; guest suite over the garage", "Heated infinity-edge pool and hot tub", "Stone chimney, fire terrace"] },
   lodge: { group: "homes", kicker: "Plan A · 2 homes", name: "The Lodge Residence", line: "A steep-gabled great room framed by two-storey container wings.", n: "8", facts: ["8 containers + great room", "~3,900 sq ft gross", "4 bedrooms", "Hot tub and fire-pit terrace"] },
   club: { group: "amen", kicker: "Shared · The Club", name: "Gym, pools & spa", line: "A glass pool hall with container wings for the gym and spa.", n: "10", facts: ["Indoor lap pool under glass", "Two-storey gym: weights, cardio, studio", "Spa: sauna, steam, cold plunge", "Outdoor heated pool, two hot tubs, fire pit"] },
-  restaurant: { group: "amen", kicker: "Shared · The Ridge House", name: "Restaurant", line: "A tall fir-and-glass dining hall on the village green, beside the skating pond.", n: "6", facts: ["Dining hall under a 7 m gable, stone hearth", "Container kitchen wing and wine room", "Rooftop bar", "Fire terrace with three fire pits"] },
-  stables: { group: "amen", kicker: "Shared · The Stables", name: "Equestrian center", line: "Container stall rows under one timber gable, with a riding arena and turnout paddock.", n: "6", facts: ["Barn with center aisle, tack and feed rooms", "40 × 20 m riding arena", "Fenced turnout paddock", "Black ranch fence around all ten acres"] },
-  sled: { group: "amen", kicker: "Shared · Sled Hill", name: "Sled hill", line: "Four groomed lanes on the north slope, a magic-carpet lift and a warming hut at the top.", n: "1", facts: ["Four flagged sled lanes", "Magic-carpet lift back up", "Container warming hut with fire pit", "Skating pond on the green below"] },
-  gate: { group: "", kicker: "Entry", name: "Gate & gatehouse", line: "Stone-pillar gate on the east lane, with a container gatehouse.", n: "1", facts: ["Heated lanes and driveways", "Lamp-lit loop road"] }
+  restaurant: { group: "amen", kicker: "Shared · The Ridge House", name: "Restaurant", line: "A tall fir-and-glass dining hall on the commons by the gate, near the skating pond.", n: "6", facts: ["Dining hall under a 7 m gable, stone hearth", "Container kitchen wing and wine room", "Rooftop bar", "Fire terrace with three fire pits"] },
+  stables: { group: "amen", kicker: "Shared · The Stables", name: "Equestrian center", line: "Container stall rows under one timber gable, with a riding arena and turnout paddock.", n: "6", facts: ["Barn with center aisle, tack and feed rooms", "40 × 20 m riding arena", "Post-and-rail fence around the arena and paddock only", "No perimeter fence: the forest is the boundary"] },
+  sled: { group: "amen", kicker: "Shared · Sled Hill", name: "Sled hill", line: "Four groomed lanes on the north slope, a magic-carpet lift and a warming hut at the top.", n: "1", facts: ["Four flagged sled lanes", "Magic-carpet lift back up", "Container warming hut with fire pit", "Skating pond on the commons"] },
+  gate: { group: "", kicker: "Entry", name: "Gate & gatehouse", line: "Stone-pillar gate on the east lane, with a container gatehouse.", n: "1", facts: ["One winding estate road, no street lights", "Long private drives to each homesite"] }
 };
 (function(){
   var T = window.CARGO_RIDGE_TYPES;

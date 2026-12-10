@@ -770,3 +770,9 @@ html.motion-paused .vbc-phone{animation:none}
 /* Footer: "More from" cards first, logo and contact below (Charles, 2026-12-08) */
 .foot-clean .foot-more{order:-1;border-top:0;border-bottom:1px solid rgba(238,241,243,.1);padding:0 0 40px;margin-bottom:12px}
 .foot-clean .foot-more .foot-h{margin-top:0!important}
+
+/* Cargo Ridge concept study */
+.cr-hero{margin:0}.cr-hero img{display:block;width:100%;height:auto;border-radius:6px}
+.cr-thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}.cr-thumbs img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+.study .rx-open{text-decoration:none}
+@media(max-width:560px){.cr-thumbs{grid-template-columns:repeat(2,1fr)}}
