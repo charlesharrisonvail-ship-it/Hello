@@ -31,3 +31,7 @@ lower left to upper right, never tiled. Every gallery card uses the photoreal st
 is the top of harrisondev.org, h1 "From site to sell-out in Colorado's mountain communities." with "Your project, in every season." under it (Charles); the line-to-light slider hero is gone (markup kept in git history). The Vail ⇄
 Beaver Creek film follows it. The studio iframe loads only when the visitor scrolls to "From plan to post"
 or taps Open the HD Build Studio.
+
+**Encode web video as yuv420p, High profile, +faststart** (2026-12-10). The first cover.mp4 came out yuv444p
+(High 4:4:4, inherited from the master), which plays in the test browser but not in Chrome/Edge on Windows,
+Safari or iPhone: visitors saw only the poster. Always add `-vf format=yuv420p -profile:v high` and check with ffprobe.
