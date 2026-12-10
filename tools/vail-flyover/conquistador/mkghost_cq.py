@@ -56,7 +56,7 @@ R("const LB=[['Top of Village Express · 10,469 ft',[694, 721],60,[[520,640]],2]
  """const LB=[['R.I.P. Conquistador · 1978 to 1992–93',[1932,1921],12,[[240,335],[1846,1940]],2],
  ['Hermit Peak',[-4157,-781],60,[[60,300]],2],
  ['Westcliffe',[12464,3931],60,[[1960,2080]],2],
- ['Top of the ghost summit chair · about 9,900 ft',[956,1584],40,[[560,640]],2],
+ ['Top of the ghost summit chair · about 9,900 ft',[956,1584],40,[[605,650]],2],
  ['Top of the ghost south chair · about 9,400 ft',[1530,1414],40,[[1270,1345]],2],
  ['Old base lodge · Hermit Basin today',[2093,2052],30,[[1040,1080],[1780,1838]],2]];""")
 R("const ST=[[335,565,'<b>①</b> START at Purgatory Village: Purgatory Village Express up to 10,469 feet'],[570,875,'<b>②</b> Ski Nirvana and Peace down the back side to Hermosa Park'],\n [880,1100,'<b>③</b> Hermosa Park Express up to 10,548 feet'],[1105,1835,\"<b>④</b> Ski Silvertip, Sa's Psyche and Demon home to the FINISH\"]];",
