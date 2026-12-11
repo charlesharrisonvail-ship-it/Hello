@@ -49,6 +49,7 @@ and the site is plain HTML.
 - `tools/hd-architecture/` — Windows install script and notes for the HD architecture tools: Pascal Editor, the Revit MCP server and Revit add-in (mcp-servers-for-revit, MIT, v1.0.0; **Revit itself is Autodesk's paid software and is not installed**), and the concept-design engine's Python packages; Revit source is not vendored
 - `tools/img2threejs/` — free Windows setup notes for img2threejs (img2threejs/img2threejs, Apache-2.0; Claude Code skill that rebuilds an object from one photo as a procedural Three.js model); installed on Charles's PC, source is not vendored
 - `tools/vail-flyover/` — free Windows notes for a Google-Earth-style 3D flyover reel of the Vail Valley (Blender + BlenderGIS + QGIS, public-domain USGS terrain and USDA NAIP imagery) plus the EpiVail reel copy; Google Earth Studio is not used because Google bars its footage from business promotion
+- `tools/agent-reach/` — free Windows setup notes for Agent Reach (Panniantong/Agent-Reach, MIT, v1.6.1; read-only `agent-reach` CLI and skill for searching and reading YouTube, Reddit, GitHub, X, LinkedIn jobs and web pages); never install the unrelated PyPI package of that name; logged-in channels use a secondary account; paid sponsor services skipped; source is not vendored
 - `is-this-for-you-script.md` — script for the Lead to Keys screening video
 
 ## Conventions
