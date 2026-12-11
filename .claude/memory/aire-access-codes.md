@@ -67,9 +67,11 @@ renumbered 01-07 to match its sales pages.
 
 **First buyer got no email (2026-12-11):** Rebecca Brooks (Epique agent sale,
 $33.50, Listing Media) paid, then wrote to hello@aireestate.com that she got no
-receipt and no login email. The confirmation page alone is not enough: buyers
-expect an email. Fix in Stripe (free): Settings > Customer emails > turn on
-"Successful payments" receipts. A session missed her email at first; when
+receipt and no login email. Stripe "Successful payments" receipts were already
+ON (Charles checked 2026-12-11), so the receipt likely landed in spam or another
+folder. A receipt never carries the course link or code anyway; only the
+confirmation page does. Charles declined an automatic welcome-email draft
+(2026-12-11). Don't offer it again unprompted. A session missed her email at first; when
 checking on a buyer, search Gmail by the buyer's name AND hello@aireestate.com,
 in:anywhere, before saying nothing has arrived.
 
