@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cargo Ridge · Concept study · Harrison Development</title>
-<meta name="claude:search" content="An interactive 3D concept study of a private mountain neighborhood of nine large shipping-container estate homes, each on its own wooded homesite of about 10 acres, with glass-and-timber great rooms, horse stables, a club with pools, a restaurant and a sled hill. Visitors orbit the model, switch winter or summer and day or dusk, and click a home to read its plan. Dark, minimal design with neon-yellow accents.">
+<meta name="claude:search" content="An interactive 3D concept study of a private mountain neighborhood of nine modern shipping-container estate homes (stacked, cantilevered boxes under flat roofs), each on its own wooded homesite of about 10 acres, with glass great rooms, horse stables, a club with pools, a restaurant and a sled hill. A 30-second film opens the page; below it visitors can load the 3D model, orbit it, switch winter or summer and day or dusk, and click a home to read its plan. Dark, minimal design with neon-yellow accents.">
 <style>
 @font-face{font-family:"Space Grotesk";src:url(data:font/woff2;base64,__SG__) format("woff2");font-weight:300 700;font-display:swap}
 @font-face{font-family:"Inter";src:url(data:font/woff2;base64,__INTER__) format("woff2");font-weight:100 900;font-display:swap}
@@ -17,11 +17,27 @@ h2{font-weight:400;font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.1}
 h3{font-weight:400;font-size:1.25rem}
 a{color:var(--neon)}
 .k{font:500 .72rem/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--neon);margin:0 0 .7rem}
-.stage{position:relative;height:min(92vh,960px);min-height:560px;background:var(--deep);overflow:hidden}
+.film{position:relative;background:#000;line-height:0}
+.film video{display:block;width:100%;height:auto;max-height:88vh;object-fit:cover;background:#000}
+.film .brand{position:absolute;top:1.1rem;left:1.4rem;z-index:2;line-height:0}
+.snd{position:absolute;right:1.2rem;bottom:1.2rem;z-index:2;font:500 .8rem/1 Inter,sans-serif;color:var(--text);background:rgba(14,17,20,.72);border:1px solid var(--line);border-radius:999px;padding:.6rem .95rem;cursor:pointer;backdrop-filter:blur(8px)}
+.snd:hover{border-color:var(--neon)}
+.intro{max-width:1180px;margin:0 auto;padding:3rem 1.4rem 3.4rem;border-bottom:1px solid var(--line)}
+.intro p.lede{color:var(--text);font-size:1.1rem;max-width:58ch;margin:.9rem 0 0}
+.intro .acts{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-top:1.6rem}
+.intro .acts .cta{margin-top:0}
+.ghost{display:inline-block;color:var(--text);text-decoration:none;border:1px solid var(--line);padding:.85rem 1.3rem;border-radius:999px;font-weight:500}
+.ghost:hover{border-color:var(--neon)}
+.stage{position:relative;height:min(84vh,860px);min-height:520px;background:var(--deep);overflow:hidden;border-radius:12px;margin-top:2rem}
+.cover{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;background:center/cover no-repeat;text-align:center;padding:1.4rem}
+.cover::before{content:"";position:absolute;inset:0;background:rgba(14,17,20,.55)}
+.cover>*{position:relative}
+.cover .cta{margin-top:0;border:0;cursor:pointer;font:600 1rem/1 Inter,sans-serif}
+.cover span{color:var(--soft);font-size:.85rem}
 #scene{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
 .top{position:absolute;inset:0 0 auto 0;display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;padding:1.2rem 1.4rem;pointer-events:none;background:linear-gradient(180deg,rgba(14,17,20,.78),rgba(14,17,20,0))}
 .brand img{height:44px;width:auto;mix-blend-mode:screen;display:block}
-.stage::after{content:"";position:absolute;inset:auto 0 0 0;height:42%;background:linear-gradient(0deg,rgba(14,17,20,.82),rgba(14,17,20,0));pointer-events:none}
+.stage::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(0deg,rgba(14,17,20,.82),rgba(14,17,20,0));pointer-events:none}
 .title{position:absolute;z-index:2;left:1.4rem;bottom:1.4rem;max-width:min(560px,calc(100% - 2.8rem));pointer-events:none;text-shadow:0 2px 24px rgba(0,0,0,.55)}
 .title p{color:var(--text);margin:.6rem 0 0;max-width:46ch}
 .panel{pointer-events:auto;display:flex;flex-direction:column;gap:.45rem;align-items:flex-end}
@@ -77,32 +93,26 @@ footer img{height:36px;mix-blend-mode:screen;display:block;margin-bottom:1rem}
 </style>
 </head>
 <body>
-<div class="stage">
-  <canvas id="scene" aria-label="Interactive 3D concept model of Cargo Ridge. Drag to orbit, scroll or pinch to zoom, click a home for details."></canvas>
-  <div class="top">
-    <a class="brand" href="https://harrisondev.org" style="pointer-events:auto"><img src="data:image/png;base64,__LOGO__" alt="Harrison Development"></a>
-    <div class="panel">
-      <div class="seg" role="group" aria-label="Season"><button type="button" data-set="winter:true">Winter</button><button type="button" data-set="winter:false">Summer</button></div>
-      <div class="seg" role="group" aria-label="Light"><button type="button" data-set="dusk:false">Day</button><button type="button" data-set="dusk:true">Dusk</button></div>
-      <div class="seg" role="group" aria-label="Camera"><button type="button" data-view="orbit">Fly-around</button><button type="button" data-view="plan">Site plan</button><button type="button" data-view="home">A homesite</button><button type="button" data-view="roof">Rooftop</button><button type="button" data-view="village">Commons</button><button type="button" data-view="stables">Stables</button><button type="button" data-view="sled">Sled hill</button></div>
-      <button type="button" class="btn" id="pause" aria-pressed="false">Pause motion</button>
-      <span class="hint">Drag to orbit · scroll to zoom · click a home</span>
-    </div>
-  </div>
-  <div class="title">
-    <p class="k">Concept study · Harrison Development</p>
-    <h1>Cargo Ridge</h1>
-    <p>Nine shipping-container estates, each on its own wooded 10-acre homesite, with stables, a club, a restaurant and a sled hill by the gate.</p>
-  </div>
-  <div class="badge">Independent concept study. Illustrative 3D model, not a design, survey, engineering or offering. © 2026 Harrison Development.</div>
-  <aside id="info" hidden aria-live="polite"></aside>
+<header class="film">
+  <video id="film" autoplay muted loop playsinline preload="auto" poster="/assets/concepts/cargo-ridge-film-poster.jpg" width="1920" height="1080" aria-label="Cargo Ridge concept film, 30 seconds: an aerial of nine modern container estates far apart in snowy forest, then the Ridge Estate, the Pinnacle and the Lodge Residence, stacked steel boxes cantilevered under flat roofs, then the club and the stables. AI concept art, illustrative only.">
+    <source src="/assets/concepts/cargo-ridge-film.mp4" type='video/mp4; codecs="avc1.640028"'><source src="/assets/concepts/cargo-ridge-film.webm" type="video/webm">
+  </video>
+  <script>(function(){if(!matchMedia('(max-width:700px)').matches)return;var v=document.getElementById('film');v.poster='/assets/concepts/cargo-ridge-reel-poster.jpg';v.width=720;v.height=1280;var ss=v.querySelectorAll('source');ss[0].src='/assets/concepts/cargo-ridge-reel.mp4';ss[1].src='/assets/concepts/cargo-ridge-reel.webm';v.load();})();</script>
+  <button type="button" class="snd" id="snd" aria-pressed="false">Sound on</button>
+</header>
+<div class="intro">
+  <a class="brand" href="https://harrisondev.org" style="display:inline-block;margin-bottom:1.6rem"><img src="data:image/png;base64,__LOGO__" alt="Harrison Development"></a>
+  <p class="k">Concept study · Harrison Development</p>
+  <h1>Cargo Ridge</h1>
+  <p class="lede">Nine modern shipping-container estates, stacked and cantilevered under flat roofs, each alone on a wooded homesite of about 10 acres, with stables, a club, a restaurant and a sled hill by the gate.</p>
+  <div class="acts"><a class="cta" href="#model">Explore the 3D model</a><a class="ghost" href="#renderings">See the renderings</a></div>
+  <p class="muted" style="font-size:.8rem;margin-top:1.4rem;max-width:70ch">Independent concept study. The film and renderings are AI concept art; the model is illustrative. Not a design, survey, engineering or offering. © 2026 Harrison Development.</p>
 </div>
-
 <main>
   <section>
     <p class="k">The idea</p>
     <h2>A mountain neighborhood of estates, built from steel boxes</h2>
-    <p class="lead" style="margin-top:1.2rem">Cargo Ridge takes the 40-foot high-cube shipping container and builds it up into estate living. Nine large residences, each with a timber-and-glass great room under a steep gable, sit on their own wooded homesites of about 10 acres, roughly 200 meters apart, so each home sees forest and peaks rather than a neighbor. One winding road and long private drives connect them. By the gate, a small commons holds the stables, a private club, a restaurant, a sled hill and a skating pond. There is no perimeter fence: the forest is the boundary.</p>
+    <p class="lead" style="margin-top:1.2rem">Cargo Ridge takes the 40-foot high-cube shipping container and builds it up into estate living. Nine large modern residences, stacked steel boxes cantilevered over glass great rooms under thin flat roofs, sit on their own wooded homesites of about 10 acres, roughly 200 meters apart, so each home sees forest and peaks rather than a neighbor. One winding road and long private drives connect them. By the gate, a small commons holds the stables, a private club, a restaurant, a sled hill and a skating pond. There is no perimeter fence: the forest is the boundary.</p>
     <p class="muted" style="max-width:62ch">It is a working concept for developers and landowners: a modular product with a strong story, positioned for the top of Colorado's mountain markets.</p>
     <div class="stats">
       <div><b>~145</b><span>acres of forest and meadow</span></div>
@@ -114,18 +124,48 @@ footer img{height:36px;mix-blend-mode:screen;display:block;margin-bottom:1rem}
     </div>
   </section>
 
-  <section>
+  <section id="renderings">
     <p class="k">Concept renderings</p>
     <h2>What it could look like</h2>
     <p class="muted" style="max-width:62ch">AI concept art made from this 3D model, to show the materials and the setting. Illustrative only: not a design or a real place.</p>
     <div class="gal">
-      <figure class="wide"><img src="data:image/webp;base64,__P_aerial__" width="1376" height="768" alt="AI concept art: an aerial view at dusk of a few container estate homes, lit warm, each alone in a snowy clearing in spruce forest, joined by a winding road."><figcaption>The neighborhood at dusk: homes far apart in the trees</figcaption></figure>
-      <figure><img src="data:image/webp;base64,__P_ridge__" width="1376" height="768" loading="lazy" alt="AI concept art: the Ridge Estate, black container wings around a glass-and-fir gable great room with a stone chimney and a steaming infinity pool in the snow."><figcaption>The Ridge Estate</figcaption></figure>
-      <figure><img src="data:image/webp;base64,__P_pinnacle__" width="1376" height="768" loading="lazy" alt="AI concept art: the Pinnacle at dusk, stacked black containers and a glass gable great room glowing amber above a long lit pool."><figcaption>The Pinnacle</figcaption></figure>
-      <figure><img src="data:image/webp;base64,__P_lodge__" width="1376" height="768" loading="lazy" alt="AI concept art: the Lodge Residence, a tall glass gable framed in fir between two black container wings, with a stone chimney and hot tub."><figcaption>The Lodge Residence</figcaption></figure>
-      <figure><img src="data:image/webp;base64,__P_commons__" width="1376" height="768" loading="lazy" alt="AI concept art: the club's glass pool hall and steaming outdoor pool at dusk, with the gabled restaurant behind, framed by aspen trunks."><figcaption>The club and restaurant</figcaption></figure>
-      <figure><img src="data:image/webp;base64,__P_stables__" width="1376" height="768" loading="lazy" alt="AI concept art: a cedar-clad container barn under a timber gable beside a sand riding arena with two horses, in deep snow."><figcaption>The stables and arena</figcaption></figure>
+      <figure class="wide"><img src="data:image/webp;base64,__P_aerial__" width="1376" height="768" alt="AI concept art: an aerial view at dusk of a few modern flat-roofed container homes, lit warm, each alone in a snowy clearing in spruce forest, joined by a winding road."><figcaption>The neighborhood at dusk: homes far apart in the trees</figcaption></figure>
+      <figure><img src="data:image/webp;base64,__P_ridge__" width="1376" height="768" loading="lazy" alt="AI concept art: the Ridge Estate, a modern container home: a black-steel lower floor and a cedar upper box cantilevered on black posts under a flat roof, with a stone chimney and a steaming infinity pool in the snow."><figcaption>The Ridge Estate</figcaption></figure>
+      <figure><img src="data:image/webp;base64,__P_pinnacle__" width="1376" height="768" loading="lazy" alt="AI concept art: the Pinnacle at dusk, three levels of stacked black and cedar containers under flat cantilevered roofs, glowing amber above a long lit pool."><figcaption>The Pinnacle</figcaption></figure>
+      <figure><img src="data:image/webp;base64,__P_lodge__" width="1376" height="768" loading="lazy" alt="AI concept art: the Lodge Residence, a cedar box with tall glass set on black container wings under flat roofs, with a stone chimney, fire pit and hot tub."><figcaption>The Lodge Residence</figcaption></figure>
+      <figure><img src="data:image/webp;base64,__P_commons__" width="1376" height="768" loading="lazy" alt="AI concept art: the club at dusk, a long glass pool hall under a flat roof with a cantilevered container wing above and a steaming outdoor pool, framed by aspen trunks."><figcaption>The club and restaurant</figcaption></figure>
+      <figure><img src="data:image/webp;base64,__P_stables__" width="1376" height="768" loading="lazy" alt="AI concept art: a cedar-clad container barn under a flat cantilevered roof beside a sand riding arena with two horses, in deep snow."><figcaption>The stables and arena</figcaption></figure>
     </div>
+  </section>
+
+  <section id="model">
+    <p class="k">Explore</p>
+    <h2>The whole estate in 3D</h2>
+    <p class="muted" style="max-width:62ch">A simple massing model built in code: every home and amenity placed on ~145 acres of forest. Drag to orbit, scroll to zoom, click a home.</p>
+<div class="stage">
+  <canvas id="scene" aria-label="Interactive 3D concept model of Cargo Ridge. Drag to orbit, scroll or pinch to zoom, click a home for details."></canvas>
+  <div class="top">
+    <span></span>
+    <div class="panel">
+      <div class="seg" role="group" aria-label="Season"><button type="button" data-set="winter:true">Winter</button><button type="button" data-set="winter:false">Summer</button></div>
+      <div class="seg" role="group" aria-label="Light"><button type="button" data-set="dusk:false">Day</button><button type="button" data-set="dusk:true">Dusk</button></div>
+      <div class="seg" role="group" aria-label="Camera"><button type="button" data-view="orbit">Fly-around</button><button type="button" data-view="plan">Site plan</button><button type="button" data-view="home">A homesite</button><button type="button" data-view="roof">Rooftop</button><button type="button" data-view="village">Commons</button><button type="button" data-view="stables">Stables</button><button type="button" data-view="sled">Sled hill</button></div>
+      <button type="button" class="btn" id="pause" aria-pressed="false">Pause motion</button>
+      <span class="hint">Drag to orbit · scroll to zoom · click a home</span>
+    </div>
+  </div>
+  <div class="title">
+    <p class="k">Interactive 3D model</p>
+    <p>Nine estates on ~10-acre homesites, the commons by the gate.</p>
+  </div>
+  <div class="cover" id="cover" style="background-image:url(data:image/webp;base64,__P_model__)">
+    <button type="button" class="cta" id="load3d">Load the 3D model</button>
+    <span>Orbit it, switch winter or summer, day or dusk. Runs in your browser.</span>
+  </div>
+  <div class="badge">Independent concept study. Illustrative 3D model, not a design, survey, engineering or offering. © 2026 Harrison Development.</div>
+  <aside id="info" hidden aria-live="polite"></aside>
+</div>
+
   </section>
 
   <section>
@@ -144,13 +184,13 @@ footer img{height:36px;mix-blend-mode:screen;display:block;margin-bottom:1rem}
 
   <section>
     <p class="k">Materials</p>
-    <h2>Steel, cedar, glass, fir and stone</h2>
-    <p class="muted" style="max-width:62ch">The containers stay legible, so the idea reads at a glance, but the finish is mountain lodge: warm fir beams under every great-room gable, stone chimneys and pool surrounds. One bright note: every front door is painted Harrison Development yellow.</p>
+    <h2>Steel, cedar, glass and stone</h2>
+    <p class="muted" style="max-width:62ch">The containers stay legible, so the idea reads at a glance: black ribbed steel, cedar-clad boxes cantilevered on slim black posts, flat roofs with deep overhangs and cedar soffits, stone chimneys and pool surrounds. Modern, not lodge. One bright note: every front door is painted Harrison Development yellow.</p>
     <div class="sw">
       <div><i style="background:repeating-linear-gradient(90deg,#2b3035 0 6px,#3a4046 6px 12px)"></i><b>Blackened steel</b><span>The container shell, matte charcoal</span></div>
       <div><i style="background:repeating-linear-gradient(180deg,#232427 0 9px,#151617 9px 10px)"></i><b>Charred cedar</b><span>Shou sugi ban cladding over exterior insulation</span></div>
       <div><i style="background:linear-gradient(135deg,#1d2c38,#3c5568 55%,#ffb36b)"></i><b>Low-iron glass</b><span>Full-height great rooms and box ends</span></div>
-      <div><i style="background:#7a5f45"></i><b>Douglas fir</b><span>Exposed beams, posts and soffits</span></div>
+      <div><i style="background:#7a5f45"></i><b>Cedar soffits</b><span>Under every cantilevered roof</span></div>
       <div><i style="background:#6a6865"></i><b>Stone</b><span>Chimneys, plinths and pool surrounds</span></div>
       <div><i style="background:#DFFF1A"></i><b>HD yellow</b><span>Front doors only</span></div>
     </div>
@@ -163,12 +203,12 @@ footer img{height:36px;mix-blend-mode:screen;display:block;margin-bottom:1rem}
       <ul class="list">
         <li><b>Zoning and density.</b><span>Nine homesites, a restaurant and a club on about 145 acres is a land-use question before it is a design. County or town zoning, a PUD, or an HOA decides what fits.</span></li>
         <li><b>Horses.</b><span>Equestrian use, manure handling, water and the number of horses per acre are set locally.</span></li>
-        <li><b>A real roof.</b><span>Container roofs are not built for mountain snow. Every box sits under an engineered roof, which also gives the deep eaves.</span></li>
+        <li><b>A real roof.</b><span>Container roofs are not built for mountain snow. Every box sits under an engineered flat roof, built for the snow load, which also gives the deep overhangs.</span></li>
       </ul>
       <ul class="list">
         <li><b>A warm envelope.</b><span>Insulation outside the steel, behind the cedar, keeps the shell warm and dry and the glass free of cold bridges.</span></li>
         <li><b>Steel where walls open.</b><span>Every cut for glass is framed back in steel; the cantilevers are engineered, not improvised.</span></li>
-        <li><b>Design review.</b><span>Many mountain towns have design guidelines. The cladding, fir and stone are meant to read as mountain modern, not industrial.</span></li>
+        <li><b>Design review.</b><span>Many mountain towns have design guidelines. The cedar, glass and stone are meant to read as mountain modern, not industrial.</span></li>
       </ul>
     </div>
   </section>
@@ -187,12 +227,12 @@ footer img{height:36px;mix-blend-mode:screen;display:block;margin-bottom:1rem}
 </footer>
 <script>
 window.CARGO_RIDGE_TYPES = {
-  pinnacle: { group: "homes", kicker: "Plan C · 3 homes", name: "The Pinnacle", line: "Three storeys of containers stacked crosswise over a glass great room, with the upper floor cantilevered toward the view.", n: "16", facts: ["16 containers + 10 × 12 m great room", "~6,400 sq ft gross", "6 bedrooms, guest suite, garage", "Rooftop terrace with hot tub", "Heated pool, fire pit, 40 m terrace"] },
-  ridge: { group: "homes", kicker: "Plan B · 4 homes", name: "The Ridge Estate", line: "Two-storey wings either side of a fir-and-glass great room; the east wing cantilevers about 16 ft over the terrace.", n: "12", facts: ["12 containers + great room", "~5,100 sq ft gross", "5 bedrooms; guest suite over the garage", "Heated infinity-edge pool and hot tub", "Stone chimney, fire terrace"] },
-  lodge: { group: "homes", kicker: "Plan A · 2 homes", name: "The Lodge Residence", line: "A steep-gabled great room framed by two-storey container wings.", n: "8", facts: ["8 containers + great room", "~3,900 sq ft gross", "4 bedrooms", "Hot tub and fire-pit terrace"] },
+  pinnacle: { group: "homes", kicker: "Plan C · 3 homes", name: "The Pinnacle", line: "Three storeys of containers stacked crosswise beside a glass great room, the top floor cantilevered toward the view under a flat roof.", n: "16", facts: ["16 containers + 10 × 12 m great room", "~6,400 sq ft gross", "6 bedrooms, guest suite, garage", "Rooftop terrace with hot tub", "Heated pool, fire pit, 40 m terrace"] },
+  ridge: { group: "homes", kicker: "Plan B · 4 homes", name: "The Ridge Estate", line: "Two-storey wings either side of a glass great room under a flat roof; the east wing cantilevers about 16 ft over the terrace on black posts.", n: "12", facts: ["12 containers + great room", "~5,100 sq ft gross", "5 bedrooms; guest suite over the garage", "Heated infinity-edge pool and hot tub", "Stone chimney, fire terrace"] },
+  lodge: { group: "homes", kicker: "Plan A · 2 homes", name: "The Lodge Residence", line: "A glass great room under a cantilevered flat roof, framed by two-storey container wings.", n: "8", facts: ["8 containers + great room", "~3,900 sq ft gross", "4 bedrooms", "Hot tub and fire-pit terrace"] },
   club: { group: "amen", kicker: "Shared · The Club", name: "Gym, pools & spa", line: "A glass pool hall with container wings for the gym and spa.", n: "10", facts: ["Indoor lap pool under glass", "Two-storey gym: weights, cardio, studio", "Spa: sauna, steam, cold plunge", "Outdoor heated pool, two hot tubs, fire pit"] },
-  restaurant: { group: "amen", kicker: "Shared · The Ridge House", name: "Restaurant", line: "A tall fir-and-glass dining hall on the commons by the gate, near the skating pond.", n: "6", facts: ["Dining hall under a 7 m gable, stone hearth", "Container kitchen wing and wine room", "Rooftop bar", "Fire terrace with three fire pits"] },
-  stables: { group: "amen", kicker: "Shared · The Stables", name: "Equestrian center", line: "Container stall rows under one timber gable, with a riding arena and turnout paddock.", n: "6", facts: ["Barn with center aisle, tack and feed rooms", "40 × 20 m riding arena", "Post-and-rail fence around the arena and paddock only", "No perimeter fence: the forest is the boundary"] },
+  restaurant: { group: "amen", kicker: "Shared · The Ridge House", name: "Restaurant", line: "A tall glass dining hall under a flat roof, on the commons by the gate, near the skating pond.", n: "6", facts: ["Double-height dining hall, stone hearth", "Container kitchen wing and wine room", "Rooftop bar", "Fire terrace with three fire pits"] },
+  stables: { group: "amen", kicker: "Shared · The Stables", name: "Equestrian center", line: "Container stall rows under one flat cantilevered roof, with a riding arena and turnout paddock.", n: "6", facts: ["Barn with center aisle, tack and feed rooms", "40 × 20 m riding arena", "Post-and-rail fence around the arena and paddock only", "No perimeter fence: the forest is the boundary"] },
   sled: { group: "amen", kicker: "Shared · Sled Hill", name: "Sled hill", line: "Four groomed lanes on the north slope, a magic-carpet lift and a warming hut at the top.", n: "1", facts: ["Four flagged sled lanes", "Magic-carpet lift back up", "Container warming hut with fire pit", "Skating pond on the commons"] },
   gate: { group: "", kicker: "Entry", name: "Gate & gatehouse", line: "Stone-pillar gate on the east lane, with a container gatehouse.", n: "1", facts: ["One winding estate road, no street lights", "Long private drives to each homesite"] }
 };
@@ -204,9 +244,21 @@ window.CARGO_RIDGE_TYPES = {
     el.innerHTML = '<p class="k">'+d.kicker+'</p><span class="n">'+d.n+'</span><span class="muted" style="font-size:.8rem;margin-top:-.4rem">container'+(d.n==='1'?'':'s')+'</span><h3>'+d.name+'</h3><p class="muted" style="margin:0;font-size:.92rem">'+d.line+'</p><ul>'+d.facts.map(function(f){return '<li>'+f+'</li>';}).join('')+'</ul><button type="button" class="btn" data-show="'+k+'">Show in the model</button>';
     c.appendChild(el);
   });
-  document.addEventListener('click', function(e){ var b = e.target.closest('main [data-show]'); if(b) document.querySelector('.stage').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); });
+  document.addEventListener('click', function(e){ var b = e.target.closest('main [data-show]'); if(b) document.getElementById('model').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); });
 })();
 </script>
-<script>__APP__</script>
+<script type="text/plain" id="app-src">__APP__</script>
+<script>
+(function(){
+  var film=document.getElementById('film'), snd=document.getElementById('snd');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { film.removeAttribute('autoplay'); film.pause(); film.controls = true; }
+  snd.addEventListener('click', function(){ var on = film.muted; film.muted = !on; if (on) { film.currentTime = 0; film.play(); } snd.textContent = on ? 'Sound off' : 'Sound on'; snd.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+  var loaded=false;
+  function load3d(){ if(loaded) return; loaded=true; var c=document.getElementById('cover'); c.parentNode.removeChild(c); var s=document.createElement('script'); s.textContent=document.getElementById('app-src').textContent; document.body.appendChild(s); }
+  window.__load3d = load3d;
+  document.getElementById('load3d').addEventListener('click', load3d);
+  document.addEventListener('click', function(e){ var b=e.target.closest('main [data-show]'); if(b && !loaded){ load3d(); setTimeout(function(){ b.click(); }, 60); } });
+})();
+</script>
 </body>
 </html>

@@ -184,24 +184,21 @@ function firePit(g, x, y, z) {
   const fl = mesh(new THREE.ConeGeometry(0.55, 1.0, 10), new THREE.MeshBasicMaterial({ color: 0xffa040 }), false); fl.position.set(x, y + 1.05, z); g.add(fl);
   fires.push(fl);
 }
-function gableRoof(g, w, d, eaveY, rise, x, z) {
-  const ang = Math.atan2(rise, w / 2), len = Math.hypot(w / 2, rise) + 1.4;
-  for (const sx of [-1, 1]) {
-    const r = mesh(new THREE.BoxGeometry(len, 0.42, d + 2.4), [plainSteel, plainSteel, roofTopMat, timberMat, plainSteel, plainSteel]);
-    r.position.set(x + sx * w / 4, eaveY + rise / 2 + 0.2, z); r.rotation.z = -sx * ang; g.add(r);
-  }
-  boxAt(g, 0.5, 0.5, d + 2.4, x, eaveY + rise + 0.05, z, timberMat);
+// Flat roof slab that cantilevers past the glass: dark steel fascia, cedar soffit, snow on top.
+function flatRoof(g, w, d, y, x, z, { side = 1.6, front = 4.2, back = 1.0 } = {}) {
+  const r = mesh(new THREE.BoxGeometry(w + 2 * side, 0.5, d + front + back), [plainSteel, plainSteel, roofTopMat, timberMat, plainSteel, plainSteel]);
+  r.position.set(x, y + 0.25, z + (front - back) / 2); g.add(r);
 }
-// Glass-and-timber great room with a steep gable that faces the view.
-function pavilion(g, w, d, x, z, { wallH = 2 * H, rise = 5.5, chimney = true, y = 0 } = {}) {
+// Glass-and-timber great room under a flat roof that cantilevers toward the view (modern, no gable).
+function pavilion(g, w, d, x, z, { wallH = 2 * H, rise = 0, chimney = true, y = 0 } = {}) {
+  wallH += rise * 0.35;
   boxAt(g, w, wallH, d, x, y + wallH / 2, z, glassMat);
-  const tri = new THREE.Shape(); tri.moveTo(-w / 2, 0); tri.lineTo(w / 2, 0); tri.lineTo(0, rise); tri.lineTo(-w / 2, 0);
-  const gm = mesh(new THREE.ExtrudeGeometry(tri, { depth: d, bevelEnabled: false }), glassMat); gm.position.set(x, y + wallH, z - d / 2); g.add(gm);
-  for (const sx of [-1, 1]) for (const sz of [-1, 1]) boxAt(g, 0.5, wallH, 0.5, x + sx * (w / 2 - 0.2), y + wallH / 2, z + sz * (d / 2 - 0.2), timberMat);
-  for (const k of [-1, 0, 1]) { const hh = wallH + (k === 0 ? rise : rise / 2); boxAt(g, 0.22, hh, 0.24, x + k * w / 4, y + hh / 2, z + d / 2 + 0.06, timberMat, false); }
-  boxAt(g, w, 0.3, 0.26, x, y + wallH, z + d / 2 + 0.06, timberMat, false);
-  gableRoof(g, w, d, y + wallH, rise, x, z);
-  if (chimney) { const ch = wallH + rise + 2.6; boxAt(g, 2, ch, 2, x + w * 0.24, y + ch / 2, z - d * 0.28, stoneMat); }
+  for (const sx of [-1, 1]) for (const sz of [-1, 1]) boxAt(g, 0.5, wallH, 0.5, x + sx * (w / 2 - 0.2), y + wallH / 2, z + sz * (d / 2 - 0.2), plainSteel);
+  for (const k of [-1, 0, 1]) boxAt(g, 0.16, wallH, 0.2, x + k * w / 4, y + wallH / 2, z + d / 2 + 0.06, plainSteel, false);
+  // two slim black posts carry the cantilevered roof at the front corners
+  for (const sx of [-1, 1]) boxAt(g, 0.28, wallH, 0.28, x + sx * (w / 2 + 1.2), y + wallH / 2, z + d / 2 + 3.6, plainSteel);
+  flatRoof(g, w, d, y + wallH, x, z);
+  if (chimney) { const ch = wallH + 3.2; boxAt(g, 2, ch, 2, x + w * 0.24, y + ch / 2, z - d * 0.28, stoneMat); }
 }
 
 // ---------- the homes ----------
@@ -306,7 +303,7 @@ function buildRestaurant() { // timber-and-glass dining hall, kitchen wing with 
   plinth(g, 21, 17, 2, 0);
   return { g, foot: [34, 34] };
 }
-function buildBarn() { // container stalls under one timber gable, center aisle
+function buildBarn() { // container stalls under one flat cantilevered roof, center aisle
   const g = new THREE.Group();
   for (const sx of [-1, 1]) for (const z of [-L40, 0, L40]) {
     place(g, container({ skin: 'cedar' }), sx * 4.22, 0, z, RY);
@@ -314,21 +311,16 @@ function buildBarn() { // container stalls under one timber gable, center aisle
   // stall windows/dutch doors on both outer walls
   for (const sx of [-1, 1]) for (let i = -7; i <= 7; i++) boxAt(g, 0.06, 1.1, 1.3, sx * 5.48, 1.9, i * 2.4, glassMat, false);
   boxAt(g, 6, 0.1, 3 * L40, 0, 0.05, 0, sandMat, false);
-  gableRoof(g, 13, 3 * L40, H + 0.1, 4.6, 0, 0);
+  flatRoof(g, 13, 3 * L40, H + 0.1, 0, 0, { side: 0.8, front: 1.5, back: 1.5 });
   for (const sz of [-1, 1]) for (const sx of [-1, 1]) boxAt(g, 0.45, H + 0.1, 0.45, sx * 3, (H + 0.1) / 2, sz * 1.5 * L40, timberMat);
   boxAt(g, 3.2, 3.2, 0.12, 0, 1.6 + 2.3, 1.5 * L40 + 0.1, timberMat, false); // hay door
-  for (const z of [-10, 10]) { // cupolas on the ridge
-    boxAt(g, 1.8, 1.6, 1.8, 0, H + 0.1 + 4.6 + 0.8, z, glassMat);
-    const cap = mesh(new THREE.ConeGeometry(1.6, 1.4, 4), plainSteel); cap.rotation.y = Math.PI / 4; cap.position.set(0, H + 0.1 + 4.6 + 2.3, z); g.add(cap);
-  }
   plinth(g, 11, 3 * L40, 0, 0, 3);
   return { g, foot: [14, 38] };
 }
 function buildHut() { // warming hut at the top of the sled hill
   const g = new THREE.Group();
   cx(g, 0, 0, 0, 'cedar', true, true, [{ s: 1, x: 0, w: 6 }]);
-  gableRoof(g, W + 1, L40, H + 0.05, 2.2, 0, 0);
-  g.children.slice(-3).forEach(o => { o.rotation.y = Math.PI / 2; o.position.set(o.position.z, o.position.y, o.position.x); });
+  flatRoof(g, L40, W, H + 0.05, 0, 0, { side: 0.6, front: 2.4, back: 0.4 });
   boxAt(g, 14, 0.3, 4, 0, 0.15, 3.4, deckMat); firePit(g, 4, 0.3, 3.6);
   plinth(g, L40, W, 0, 0, 4);
   return { g, foot: [14, 8] };

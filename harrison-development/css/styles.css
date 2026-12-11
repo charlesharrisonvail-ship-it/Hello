@@ -772,7 +772,7 @@ html.motion-paused .vbc-phone{animation:none}
 .foot-clean .foot-more .foot-h{margin-top:0!important}
 
 /* Cargo Ridge concept study */
-.cr-hero{margin:0}.cr-hero img{display:block;width:100%;height:auto;border-radius:6px}
+.cr-hero{margin:0}.cr-hero img,.cr-hero video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:6px;background:#0E1114}
 .cr-thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}.cr-thumbs img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
 .study .rx-open{text-decoration:none}
 @media(max-width:560px){.cr-thumbs{grid-template-columns:repeat(2,1fr)}}
