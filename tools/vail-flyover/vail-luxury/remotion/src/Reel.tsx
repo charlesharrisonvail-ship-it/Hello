@@ -213,6 +213,7 @@ const End: React.FC = () => {
         <Pop at={T.end + 0.1}><div style={{fontFamily: display, fontWeight: 700, fontSize: 120, color: c.cream}}>Vail, Colorado.</div></Pop>
         <Pop at={T.end + 0.3}><div style={{fontFamily: display, fontStyle: 'italic', fontWeight: 700, fontSize: 62, color: c.goldBright, marginTop: 6}}>Which street would you pick?</div></Pop>
         <Slam at={T.end + 0.45} from={1.6}><div style={{fontFamily: display, fontWeight: 700, fontSize: 190, color: c.goldBright, lineHeight: 1.05, marginTop: 40}}>EpiVail</div></Slam>
+        <Pop at={T.end + 0.8}><div style={{fontFamily: ui, fontWeight: 700, fontSize: 40, color: c.cream, marginTop: 10}}>Charles Harrison, Epique Area/Growth Leader</div></Pop>
         <Pop at={T.end + 1.0} style={{marginTop: 46}}>
           <div style={{transform: `scale(${pulse})`, background: c.gold, color: c.navy, fontFamily: stamp, fontSize: 56, letterSpacing: '0.12em', padding: '14px 40px', borderRadius: 999}}>
             COMMENT BELOW &amp; FOLLOW
