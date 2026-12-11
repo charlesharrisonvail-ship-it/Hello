@@ -64,3 +64,11 @@ the new `enc:` path. The Prompt Playbook is in both courses (key `P` in Listing 
 `2` in Lead to Keys), so it needs one `.bin` per course, each locked with its own code.
 Listing Media also gained a Capstone section (m9, TOTAL=9). Lead to Keys' lesson text was
 renumbered 01-07 to match its sales pages.
+
+**First buyer got no email (2026-12-11):** Rebecca Brooks (Epique agent sale,
+$33.50, Listing Media) paid, then wrote to hello@aireestate.com that she got no
+receipt and no login email. The confirmation page alone is not enough: buyers
+expect an email. Fix in Stripe (free): Settings > Customer emails > turn on
+"Successful payments" receipts. A session missed her email at first; when
+checking on a buyer, search Gmail by the buyer's name AND hello@aireestate.com,
+in:anywhere, before saying nothing has arrived.
