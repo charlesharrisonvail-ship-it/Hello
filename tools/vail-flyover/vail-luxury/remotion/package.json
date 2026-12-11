@@ -1,0 +1,1 @@
+{"name":"vail-luxury","private":true,"type":"module","dependencies":{"@fontsource/bebas-neue":"^5.3.1","@fontsource/cormorant-garamond":"^5.3.1","@fontsource/dm-sans":"^5.3.1","@remotion/cli":"^4.0.549","@remotion/fonts":"^4.0.549","react":"^18.3.1","react-dom":"^18.3.1","remotion":"^4.0.549","typescript":"^7.0.2"}}
