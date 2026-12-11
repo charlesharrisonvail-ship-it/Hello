@@ -72,3 +72,11 @@ expect an email. Fix in Stripe (free): Settings > Customer emails > turn on
 "Successful payments" receipts. A session missed her email at first; when
 checking on a buyer, search Gmail by the buyer's name AND hello@aireestate.com,
 in:anywhere, before saying nothing has arrived.
+
+**Listing Media re-cut live (2026-12-11):** Modules 4 and 6 now play locked
+`lm-m4.bin` / `lm-m6.bin` (course author's avatar and voice, 720p); Module 4 keeps
+the live-class footage and drone results at its three original spots. Module Two
+(Ground Floor) embeds Eva's terminal video (`media/eva-terminal-lesson.mp4`, public).
+Lead to Keys re-cuts (LK3-7, Capstone) are rendered but NOT installed: Charles
+said 2026-12-11 he doesn't care about Lead to Keys right now. Don't push it.
+A GitHub Pages deploy can time out ("Timeout reached"); the next push retries it.
