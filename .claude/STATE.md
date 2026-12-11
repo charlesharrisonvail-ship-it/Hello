@@ -41,14 +41,14 @@ not rule on it, so ask rather than pick.
 
 ## Working thread (auto-banked)
 
-### banked 2026-12-10 00:27
-(compaction point -- the thread above this line was summarised; anything not written down here is gone)
-
-
 ### banked 2026-12-10 03:06
 (compaction point -- the thread above this line was summarised; anything not written down here is gone)
 
 
 ### banked 2026-12-10 16:41
+(compaction point -- the thread above this line was summarised; anything not written down here is gone)
+
+
+### banked 2026-12-11 16:03
 (compaction point -- the thread above this line was summarised; anything not written down here is gone)
 
