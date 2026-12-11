@@ -1,0 +1,16 @@
+---
+name: aire-epique-agent-sale
+description: AiRE Estate runs a 50%-off sale for Epique agents - a half-price Stripe payment (e.g. $33.50 on the $67 course) is that sale, not an error
+---
+
+**Charles set up a 50%-off sale on AiRE Estate courses for Epique agents** (in
+place by 2026-12-11). Half-price Stripe payments ($33.50 for the $67 Listing
+Media course, $48.50 for a $97 course) are that sale working as intended. Do not
+flag them as odd or ask Charles which code was used.
+
+The first sale, 2026-12-11, was $33.50 from Rebecca Brooks through this sale.
+Charles was frustrated that a session did not know about the sale: check this
+memory before questioning any AiRE price.
+
+AiRE Estate and EpiVail stay separate: this note records a price only. It does
+not put Epique on the AiRE site (the site never mentions Epique).
