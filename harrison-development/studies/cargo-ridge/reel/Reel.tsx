@@ -174,10 +174,38 @@ export const CargoRidge: React.FC = () => {
   );
 };
 
+
+// Cover / thumbnail: one frame, big title, kept inside the 3:4 grid crop of a 9:16 cover
+export const Thumb: React.FC = () => {
+  const {W, H, vertical} = useLayout();
+  const img = vertical ? 'pinnacle' : 'pinnacle';
+  return (
+    <AbsoluteFill style={{background: C.ink}}>
+      <Img src={staticFile(`${img}.png`)} style={{position: 'absolute', height: H, width: vertical ? H * 1376 / 768 : W, left: vertical ? -(H * 1376 / 768 - W) * 0.36 : 0, top: 0, objectFit: 'cover'}} />
+      <AbsoluteFill style={{background: vertical
+        ? 'linear-gradient(180deg, rgba(14,17,20,0.55) 0%, rgba(14,17,20,0) 22%, rgba(14,17,20,0) 48%, rgba(14,17,20,0.92) 78%, rgba(14,17,20,0.97) 100%)'
+        : 'linear-gradient(90deg, rgba(14,17,20,0.92) 0%, rgba(14,17,20,0.6) 38%, rgba(14,17,20,0) 62%)'}} />
+      <div style={{position: 'absolute', top: vertical ? 300 : 70, left: vertical ? 80 : 90, display: 'flex', alignItems: 'center', gap: 16}}>
+        <div style={{width: 12, height: 12, background: C.accent}} />
+        <div style={{font: `600 ${vertical ? 30 : 26}px Inter`, letterSpacing: '0.26em', color: C.paper}}>HARRISON DEVELOPMENT</div>
+      </div>
+      <div style={{position: 'absolute', left: vertical ? 80 : 90, right: vertical ? 80 : undefined, width: vertical ? undefined : 860, top: vertical ? 1010 : 300}}>
+        <div style={{width: 150, height: 6, background: C.accent, marginBottom: 30}} />
+        <div style={{font: `600 ${vertical ? 34 : 30}px Inter`, letterSpacing: '0.2em', color: C.accent}}>MODERN CONTAINER ESTATES</div>
+        <div style={{font: `300 ${vertical ? 200 : 170}px/0.95 SG`, letterSpacing: '-0.03em', color: C.paper, marginTop: 18}}>Cargo<br />Ridge</div>
+        <div style={{font: `400 ${vertical ? 40 : 36}px/1.3 Inter`, color: C.paper, marginTop: 28, maxWidth: 820}}>Nine homes. Ten acres each. The forest is the fence.</div>
+      </div>
+      <div style={{position: 'absolute', bottom: vertical ? 150 : 50, left: vertical ? 80 : 90, font: `400 ${vertical ? 24 : 20}px Inter`, color: C.soft}}>AI concept art · illustrative concept, not an offering</div>
+    </AbsoluteFill>
+  );
+};
+
 const Root: React.FC = () => (
   <>
     <Composition id="CargoRidgeReel" component={CargoRidge} durationInFrames={TOTAL} fps={FPS} width={1080} height={1920} />
     <Composition id="CargoRidgeFilm" component={CargoRidge} durationInFrames={TOTAL} fps={FPS} width={1920} height={1080} />
+    <Composition id="ThumbVertical" component={Thumb} durationInFrames={1} fps={FPS} width={1080} height={1920} />
+    <Composition id="ThumbWide" component={Thumb} durationInFrames={1} fps={FPS} width={1920} height={1080} />
   </>
 );
 registerRoot(Root);
