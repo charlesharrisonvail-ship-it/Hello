@@ -14,3 +14,9 @@ memory before questioning any AiRE price.
 
 AiRE Estate and EpiVail stay separate: this note records a price only. It does
 not put Epique on the AiRE site (the site never mentions Epique).
+
+**2026-12-12:** Charles opened EPIQUE50 to all agents and wants the code name kept
+as EPIQUE50 in AiRE ads (asked and settled; don't raise the Epique-name question
+again). He believes it works on every course. Only Listing Media ($67 -> $33.50) is
+confirmed, so the sale reel (`marketing/ads/leaked-code/`, queued as post 28) names
+only that course.
