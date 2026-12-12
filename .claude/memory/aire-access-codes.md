@@ -92,3 +92,10 @@ To add a code: lock the main code (plain text file, deleted right after) with
 `AIRE_LOCK_CODE=<new> node tools/course-lock/lock.mjs text <file>` and append the
 JSON to `KEYS`. To retire a code, delete its entry. Retiring the MAIN code means
 re-locking everything. Other courses still take one code each.
+
+**Post-payment invoice (2026-12-12):** Charles ticked "Create an invoice PDF" on the
+$67 Listing Media payment link (Stripe fee 0.4%, max $2). The course link and the
+new-buyer code are in Stripe's account-wide **Default memo** (invoice template
+settings); the Default footer is left empty because footers also print on receipts.
+The memo is account-wide: before invoices are turned on for any other course's
+link, its code has to be handled separately, or those buyers get the wrong code.
