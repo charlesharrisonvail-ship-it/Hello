@@ -18,6 +18,8 @@ It didn't.
 
 Code EPIQUE50 takes 50% off Listing Media Without the Invoice: $33.50 instead of $67, one payment.
 
+It works on every AiRE Estate course, too: the $97 courses drop to $48.50.
+
 What you'll make yourself, from your own photos:
 • An AI drone-style video from one listing photo
 • A listing showcase
@@ -33,7 +35,7 @@ Made with AI. Claude Code (not included) runs on a Claude Pro plan, $20/month: c
 
 A discount code meant for one brokerage's agents got out. So we're making it official.
 
-EPIQUE50 takes 50% off Listing Media Without the Invoice: $33.50 instead of $67, one payment. You learn to make an AI drone-style video from one listing photo, a listing showcase, and your social posts, yourself, from your own photos.
+EPIQUE50 takes 50% off Listing Media Without the Invoice: $33.50 instead of $67, one payment. It works on every course; the $97 ones drop to $48.50. You learn to make an AI drone-style video from one listing photo, a listing showcase, and your social posts, yourself, from your own photos.
 
 learn.aireestate.com, code EPIQUE50 at checkout.
 

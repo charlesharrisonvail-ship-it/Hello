@@ -26,3 +26,11 @@ only that course.
 sale reel) was pulled from the queue on ccr-754bcf55-qiikmr; its video stays in
 marketing/social/media/28-leaked-code.mp4. Re-add the queue entry (caption in
 marketing/ads/leaked-code/copy.md) only after the code is re-tested and works.
+
+**Fixed 2026-12-12:** the first coupon had "Maximum redemptions: 1" (Rebecca used it).
+Charles made a new coupon "Epique Agents 50% (all agents)" with no use limit, all
+products, expiring Jan 4, 2027, and the code EPIQUE50 on it. Charles confirmed it on
+his own checkout: Lead to Keys $97 -> $48.50. NOTE: my headless-browser checks of
+Stripe checkout always show "This code is invalid" (Stripe blocks automated promo
+lookups), so they prove nothing; have Charles check on his phone instead.
+Post 28 (the sale reel) is back in the queue.
