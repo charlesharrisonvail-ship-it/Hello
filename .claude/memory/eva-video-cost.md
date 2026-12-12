@@ -19,3 +19,10 @@ Checked 2026-11-02:
 walkthrough: seed_audio with her current voice ref ba8e3c5a-131f-4831-8bda-4fc6a113441c, 3.1 credits
 for 34 s. Higgsfield balance before: 45.83 (Basic). A lip-synced Eva is possible later with wan2_7
 (~7.5 credits per 5 s, per the eva-vail skill) - cheaper than Intone.
+
+2026-12-12: Charles asked for HeyGen for Eva ("I have HeyGen credits"), overriding the
+eva-vail skill's Higgsfield-only rule for that ad. HeyGen has an "Eva Vail" voice
+(285f5bfdccad4687a3e08debde8f1a38) but no Eva avatar; a talking photo from a Higgsfield
+still (create_video_from_image, Avatar 6 Turbo, 1080p) cost 11 premium credits for 32 s.
+Higgsfield's job-status tools (jobs_wait/job_display) failed with a schema error that day;
+the file was found at d8j0ntlcm91z4.cloudfront.net/<user>/hf_<YYYYMMDD_HHMMSS>_<job>.png.
