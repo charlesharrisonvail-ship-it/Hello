@@ -20,3 +20,9 @@ as EPIQUE50 in AiRE ads (asked and settled; don't raise the Epique-name question
 again). He believes it works on every course. Only Listing Media ($67 -> $33.50) is
 confirmed, so the sale reel (`marketing/ads/leaked-code/`, queued as post 28) names
 only that course.
+
+**2026-12-12, later:** tested at real Stripe checkout (no purchase): EPIQUE50 returned
+"This code is invalid" on all four course links, Listing Media included. Post 28 (the
+sale reel) was pulled from the queue on ccr-754bcf55-qiikmr; its video stays in
+marketing/social/media/28-leaked-code.mp4. Re-add the queue entry (caption in
+marketing/ads/leaked-code/copy.md) only after the code is re-tested and works.
