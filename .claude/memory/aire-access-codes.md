@@ -82,3 +82,13 @@ the live-class footage and drone results at its three original spots. Module Two
 Lead to Keys re-cuts (LK3-7, Capstone) are rendered but NOT installed: Charles
 said 2026-12-11 he doesn't care about Lead to Keys right now. Don't push it.
 A GitHub Pages deploy can time out ("Timeout reached"); the next push retries it.
+
+**Several codes per course (Listing Media, 2026-12-12):** `docs/course.html` has a
+`KEYS` list. Each entry is the course's main code locked with another code;
+`resolve()` tries the typed code directly, then through each entry, and opens
+the same lessons and videos. Charles chose to keep the first buyer's code
+working and give new buyers a new code (now in the Stripe confirmation message).
+To add a code: lock the main code (plain text file, deleted right after) with
+`AIRE_LOCK_CODE=<new> node tools/course-lock/lock.mjs text <file>` and append the
+JSON to `KEYS`. To retire a code, delete its entry. Retiring the MAIN code means
+re-locking everything. Other courses still take one code each.

@@ -336,6 +336,17 @@ button{font:inherit;color:inherit;cursor:pointer}
   function b2a(b64){ var s=atob(b64), u=new Uint8Array(s.length);
     for(var i=0;i<s.length;i++) u[i]=s.charCodeAt(i); return u; }
 
+  /* Extra access codes. Each entry is the course's main code, locked with another
+     code, so a newer buyer's code opens the same lessons and older codes keep
+     working. Retire a code by deleting its entry. */
+  var KEYS = [{"salt":"E/rG9qbEuy4hFQZ6Kvkf/A==","iv":"HzjG6vE+ICmCJe/7","ct":"dsVwT1cvbF+DVaBHOla3NElt927paoC8cSGbwtdrbK/E"}];
+  function resolve(pass){
+    return decrypt(pass,VPAYLOAD).then(function(){ return pass; },function(err){
+      if(err && err.message==='insecure') throw err;
+      return KEYS.reduce(function(p,w){ return p.catch(function(){ return decrypt(pass,w); }); },Promise.reject(err));
+    });
+  }
+
   function decrypt(pass,P){
     P=P||PAYLOAD;
     if(!window.crypto||!crypto.subtle) return Promise.reject(new Error('insecure'));
@@ -524,8 +535,8 @@ button{font:inherit;color:inherit;cursor:pointer}
     var btn=gform.querySelector('button');
     btn.textContent='Unlocking…';
     var pass=String(code||'').trim().toUpperCase();
-    return Promise.all([decrypt(pass),decrypt(pass,VPAYLOAD)]).then(function(r){
-      var htmlStr=r[0]; VIDEOS=JSON.parse(r[1]); PASS=pass;
+    return resolve(pass).then(function(m){ return Promise.all([decrypt(m),decrypt(m,VPAYLOAD),m]); }).then(function(r){
+      var htmlStr=r[0]; VIDEOS=JSON.parse(r[1]); PASS=r[2];
       try{ sessionStorage.setItem('aire-k',String(code).trim().toUpperCase()); }catch(e){}
       try{ localStorage.setItem('aire-k',String(code).trim().toUpperCase()); }catch(e){}
       mount(htmlStr);
