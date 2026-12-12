@@ -63,7 +63,7 @@ R("const ST=[[335,565,'<b>①</b> START at Purgatory Village: Purgatory Village 
 const FACT=[[345,445,'Ski Idlewild ran from 1961 to 1986 in Hideaway Park, today’s downtown Winter Park.'],[540,700,'A blue Pomagalski double chair with shields, 1961. 400 feet of vertical, four trails.'],
  [800,940,'Generations learned to ski here. A day ticket cost $4 in 1967.'],[955,1100,'1984: adults $11, kids $8. No snowmaking. Open 9 to 4.'],
  [1210,1400,'March 1986: the sheave train on tower 1 failed and fell. Four riders were evacuated. No one was hurt.'],[1450,1580,'It couldn’t pay the $550 state inspection fee, and it never reopened.'],
- [1595,1720,'For years the lodge sat boarded up, old papers strewn across the floors.'],[1735,1830,'The lodge came down in 2008 to make way for new homes.']];
+ [1585,1670,'For years the lodge sat boarded up, old papers strewn across the floors.'],[1680,1740,'The lodge came down in 2008 to make way for new homes.']];
 const fbox=document.getElementById('facts');const fels=FACT.map(([a,b,h])=>{const d=document.createElement('div');d.className='fact';d.textContent='👻 '+h;fbox.appendChild(d);return d;});""")
 R("const T=[[14,140,'Purgatory','Front side, back side and home'],[1950,2100,'Purgatory.','Village Express and Hermosa Park, about 5.9 miles',true]];",
   "const T=[[14,140,'Ghost Resort:<br>Ski Idlewild','Downtown Winter Park. 1961 to 1986.'],[1950,2100,'Ski Idlewild.','The blue chair, the platter and the papers in the wind. About 1.6 miles',true]];")
