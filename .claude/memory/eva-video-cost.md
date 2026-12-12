@@ -26,3 +26,6 @@ eva-vail skill's Higgsfield-only rule for that ad. HeyGen has an "Eva Vail" voic
 still (create_video_from_image, Avatar 6 Turbo, 1080p) cost 11 premium credits for 32 s.
 Higgsfield's job-status tools (jobs_wait/job_display) failed with a schema error that day;
 the file was found at d8j0ntlcm91z4.cloudfront.net/<user>/hf_<YYYYMMDD_HHMMSS>_<job>.png.
+Charles's verdict on the first HeyGen Eva ad (2026-12-12): "she looks too a.i." and a waste of
+credits. For AiRE ads, keep Eva faded (about 30%) and brief, and lead with real course graphics
+(docs/media bodega-photo/path/flight, ranch, lesson pictures) and the live website.

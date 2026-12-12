@@ -1,5 +1,12 @@
 # AiRE Estate sale ad: Eva on HeyGen (2026-12-12)
 
+**v2 (current, `aire-sale.mp4`):** Charles said v1 made Eva look too AI and wasted credits.
+v2 reuses the same paid HeyGen audio (no new spend): Eva only in the first 4.6 s at 30%
+opacity, then the live learn.aireestate.com homepage, Cargo Ridge, the Monarch map, the
+course's own Bodega sequence (photo -> drawn flight path -> AI flight), price card over the
+flight, end card over the blurred homepage. Lesson: keep AI faces faded and brief; lead
+with real course graphics and the website.
+
 32 s, 9:16. Eva Vail talking (HeyGen talking photo, Avatar 6 Turbo, her HeyGen "Eva Vail"
 voice 285f5bfdccad4687a3e08debde8f1a38) from a Higgsfield still (`eva-talk.png`), cut with:
 - Cargo Ridge concept-study clip (Charles's upload). Top strip cropped off so the
