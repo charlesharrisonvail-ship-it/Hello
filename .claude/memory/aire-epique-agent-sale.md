@@ -33,4 +33,4 @@ products, expiring Jan 4, 2027, and the code EPIQUE50 on it. Charles confirmed i
 his own checkout: Lead to Keys $97 -> $48.50. NOTE: my headless-browser checks of
 Stripe checkout always show "This code is invalid" (Stripe blocks automated promo
 lookups), so they prove nothing; have Charles check on his phone instead.
-Post 28 (the sale reel) is back in the queue.
+Post 28 is NOT queued: Charles posts the sale reel himself (2026-12-12).
