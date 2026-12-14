@@ -160,7 +160,7 @@
   };
   var syncVideos = function () {
     bgVideos.forEach(function (v) {
-      var on = !reduce && !motionPaused && inView.indexOf(v) !== -1;
+      var on = !reduce && !motionPaused && inView.indexOf(v) !== -1 && v.getClientRects().length > 0; // hidden (display:none) films never load
       if (on) { loadVid(v); var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }
       else if (!v.paused) { v.pause(); }
     });
