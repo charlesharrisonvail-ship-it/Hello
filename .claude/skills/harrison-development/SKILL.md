@@ -117,7 +117,11 @@ results, clients, testimonials or production numbers.
   `js/config.js`).
 - Test: `python3 -m http.server 8765 --directory harrison-development`, then
   `node harrison-development/tests/check.mjs`. All checks must pass.
-- Publish: `bash harrison-development/deploy/deploy.sh` (Cloudflare Workers + KV).
+- Publish: `bash harrison-development/deploy/deploy.sh` (Cloudflare Workers + KV), **only from a checkout that
+  matches `origin/main`**. First `git fetch origin main && git merge origin/main`; get the change into main through a
+  pull request; then deploy. Never deploy from a branch based on an older main: on 2026-12-10 and again on
+  2026-12-11 an old branch's deploy put the retired slider page back over Charles's approved page. If your
+  `deploy.sh` has no "REFUSED" safety lock, your copy is out of date: merge main before anything else.
   Then load https://harrisondev.org in a browser and confirm the change.
 - The Markets map is Google's 3D map. Its key only works on harrisondev.org, so
   it cannot be tested locally; the page falls back to a self-hosted 3D map.
