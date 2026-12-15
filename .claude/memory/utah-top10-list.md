@@ -1,0 +1,13 @@
+---
+name: utah-top10-list
+description: Order of the Utah top-10 ski resort reels (Charles, 2026-12-15); "next on list" in the Utah series means the next one here
+---
+
+Utah reels use the standard all-winter `ski-resort-reel` format (not the ghost look), in the order of
+PeakRankings' 2026-27 Mountain Score ranking of Utah resorts (https://www.peakrankings.com/rankings, Utah rows):
+1. Alta (done 2026-12-15, Collins + Sugarloaf loop in `tools/vail-flyover/alta`) 2. Snowbird 3. Snowbasin
+4. Deer Valley 5. Park City 6. Powder Mountain 7. Brighton 8. Solitude 9. Sundance 10. Brian Head.
+Utah is UTM 12N: start each with `EPSG=26912 python3 newreel.py ...`, filter OpenSkiMap to the Wasatch
+(`ut_lifts.geojson`/`ut_runs.geojson` in scratch `ski/`), and match run names to the resort's own `skiAreas`
+(Alta, Snowbird, Brighton and Solitude share names). On-screen pill and caption signature stay as in the skill.
+The Colorado ghost series (`lost-ski-areas-list`) is parked at #10 Saint Mary's Glacier.
