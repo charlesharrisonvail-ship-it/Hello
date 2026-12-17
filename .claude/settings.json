@@ -40,7 +40,7 @@
   "enabledPlugins": {
     "superpowers@superpowers-marketplace": true,
     "ponytail@ponytail": true,
-    "ecc@ecc": true,
+    "ecc@ecc": false,
     "cli-anything@cli-anything": true,
     "mobbin@mobbin": true,
     "stewdio@stewdio": true
