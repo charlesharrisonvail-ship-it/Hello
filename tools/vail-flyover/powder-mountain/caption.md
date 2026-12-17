@@ -3,9 +3,9 @@
 Draft for Charles to approve before posting. Video: `tools/vail-flyover/output/powder-mountain-winter.mp4` (1:10, 1080×1920).
 Lofty thumbnail: `powder-mountain-thumbnail.jpg`. Utah Top 10 series, #6 (order: `.claude/memory/utah-top10-list.md`).
 
-## Short (under 400 characters: 397)
+## Short (under 400 characters: 381)
 
-> Utah Top 10, #6: Powder Mountain, the upside-down mountain. ❄️ You start up top and ski down first: East 40 and Meadow's Express all the way to Paradise. Ride Paradise Express up to 8,510 feet, cut across on Lake View 3, then Hidden Lake Express carries you home to 8,901 feet. 5.1 miles. Brighton is next, y'all.
+> Utah Top 10, #6: Powder Mountain, the upside-down mountain. ❄️ Start up top, ski down first: East 40 and Meadow's Express down to Paradise. Ride Paradise Express up to 8,510 feet, cut over on Lake View 3, then Hidden Lake Express carries you home to 8,901 feet. 5.1 miles. Brighton is next, y'all.
 >
 > Charles Harrison, Epique Area/Growth Leader
 > #PowderMountain #PowMow #Utah #EpiVail
