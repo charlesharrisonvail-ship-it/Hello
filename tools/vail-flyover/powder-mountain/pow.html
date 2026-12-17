@@ -230,7 +230,7 @@ const ST=[[335,905,"<b>①</b> START at the top of Hidden Lake Express: ski East
  [1200,1425,'<b>③</b> Ski Lake View 3 over to Hidden Lake'],[1430,1835,'<b>④</b> Hidden Lake Express up to the FINISH at 8,901 feet']];
 const sbox=document.getElementById('steps');
 const sels=ST.map(([a,b,h])=>{const d=document.createElement('div');d.className='step';d.innerHTML=h;sbox.appendChild(d);return d;});
-const T=[[14,140,'Powder Mountain','Utah Top 10 · #6 · Ski down first, ride up home'],[1950,2100,'Powder Mountain.','Utah · 5.1 miles',true]];
+const T=[[14,140,'Powder Mountain','Utah Top 10 · #6 · Ski down first'],[1950,2100,'Powder Mountain.','Utah · 5.1 miles',true]];
 const SYM={easy:['●','#3fbf5a'],novice:['●','#3fbf5a'],intermediate:['■','#2f8cff'],advanced:['◆','#111'],expert:['◆◆','#111'],freeride:['◆◆','#111']};
 const RUNS=[];{const seen=new Set();for(const [n,d,e,nn] of await (await fetch('runs_lbl.json')).json()){
   const nm=n.replace(/ - (Upper|Lower|Middle|East|West)$/,'');if(seen.has(nm))continue;seen.add(nm);

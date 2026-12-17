@@ -14,4 +14,4 @@ operating lifts only). Powder Mountain's lodges sit on top, so the loop skis fir
 Built from the Park City scripts (UTM 12N, origin 433941, 4578065; `built_below` 2900 m because the buildings are
 up top). The camera follows from the north-northeast the whole way (`followF`); the close pulls back from the north
 with the target set high so the whole loop sits under the title. The closing title is "Powder Mountain." with
-"Utah · 5.1 miles" under it, because "Powder Mountain, Utah." wrapped. ~29,000 village trees.
+"Utah · 5.1 miles" under it, because "Powder Mountain, Utah." wrapped. The opening subtitle is the short "Ski down first" so the START pin clears it; the first 151 frames were re-rendered with it and spliced onto the first encode. ~29,000 village trees.
