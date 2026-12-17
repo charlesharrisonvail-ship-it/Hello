@@ -2,7 +2,7 @@
 <title>DSM-5-TR to ICD-10-CM codes, FY2027: interactive 3D code map</title>
 <meta name="description" content="All 772 ICD-10-CM codes used with DSM-5-TR diagnoses, each checked against the FY2027 code set (October 1, 2026 to September 30, 2027). Search by code or diagnosis, copy a code, and download the whole crosswalk as a spreadsheet.">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#efeeeb">
+<meta name="theme-color" content="#efeeeb" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1c1c1b" media="(prefers-color-scheme: dark)">
 <!--CANONICAL-->
 <meta property="og:type" content="website">
 <meta property="og:title" content="DSM-5-TR to ICD-10-CM codes, FY2027">
@@ -13,6 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"DSM-5-TR to ICD-10-CM code crosswalk, FY2027","description":"The 772 ICD-10-CM codes assigned to DSM-5-TR diagnoses, specifiers and other conditions, with the DSM-5-TR name and the official FY2027 ICD-10-CM title for each.","temporalCoverage":"2026-10-01/2027-09-30","dateModified":"/*BUILT*/","isAccessibleForFree":true,"keywords":["DSM-5-TR","ICD-10-CM","FY2027","crosswalk","mental health billing","diagnosis codes"],"distribution":{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"/*CSVURL*/"}}</script>
 <meta name="claude:search" content="An interactive 3D map of the ICD-10-CM codes assigned to DSM-5-TR diagnoses. Every block is one code, stacked into a column per diagnosis and grouped into 22 chapters on a round table. Drag to turn it, tap a block to read its code, search by code or diagnosis, copy a code or a link to it, download the whole list as a spreadsheet, and open the full list underneath. Also known as a DSM to ICD-10 crosswalk or code lookup.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--field:light-dark(#efeeeb,#1c1c1b);--ink:light-dark(#171717,#f1f0ee);--mute:light-dark(#5c5a56,#aaa7a1);--line:light-dark(#d6d3cd,#3a3937);--plate:light-dark(#dcd9d3,#32312f);--panel:light-dark(#fff,#262524);--F:light-dark(#257de0,#338ced);--T:light-dark(#f47230,#e76624);--G:light-dark(#00b894,#00a888);--Z:light-dark(#f2a600,#d28e05);--O:light-dark(#ee7fac,#e24d8b)}
@@ -25,8 +26,11 @@ p{margin:0;max-width:66ch}.mute{color:var(--mute)}
 .w{max-width:1240px;margin:auto;padding-inline:max(4vw,16px)}
 button,input{font:inherit;color:inherit}button{cursor:pointer}
 :focus-visible{outline:3px solid var(--F);outline-offset:2px}
+.skip{position:absolute;left:12px;top:-60px;z-index:10;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px;font-weight:700}.skip:focus{top:12px}.nw{white-space:nowrap}
+button{touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:transform 160ms cubic-bezier(.23,1,.32,1)}button:active{transform:scale(.97)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body>
+<a class="skip" href="#list">Skip to the full code list</a>
 <style>
 .hero{background:var(--field)}.top{padding-block:24px 12px;display:grid;gap:12px}
 #stage{position:relative;height:min(74vh,720px);min-height:440px;overflow:hidden}
@@ -34,6 +38,8 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}
 #labs{position:absolute;inset:0;pointer-events:none}
 #labs b{position:absolute;left:0;top:0;font-size:13px;line-height:1.15;font-weight:700;white-space:nowrap;padding:2px 6px;border-radius:4px;background:var(--field);transition:opacity .2s}
 #ctl{position:absolute;right:max(4vw,12px);top:8px;display:grid;gap:6px}
+.view{position:relative}#ctl button:hover{border-color:var(--mute)}#ctl button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:599px){#card{position:static!important;width:auto!important;margin:8px max(4vw,16px) 0}#stage{height:min(112vw,60vh);min-height:340px}}
 #ctl button{width:44px;height:44px;border:1px solid var(--line);border-radius:8px;background:var(--panel);display:grid;place-items:center}
 #ctl svg{width:20px;height:20px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
 #card{position:absolute;left:max(4vw,12px);bottom:12px;width:min(360px,calc(100% - 24px));background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
@@ -43,22 +49,22 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}
 #card .act{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .btn{min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--panel);font-weight:700;font-size:15px;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
 .btn:hover{border-color:var(--mute)}.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-#res{list-style:none;margin:0;padding:0;display:grid;gap:4px;max-width:720px}#res button{width:100%;min-height:44px;text-align:left;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:6px 12px;display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:10px;line-height:1.3}#res button:hover,#res button[aria-current=true]{border-color:var(--F)}#res b{font-variant-numeric:tabular-nums}#res span{color:var(--mute);font-size:15px}
+#res{list-style:none;margin:0;padding:0;display:grid;gap:4px;max-width:720px}#res button{width:100%;min-height:44px;text-align:left;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:6px 12px;display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:10px;line-height:1.3}#res button[aria-current=true]{border-color:var(--F)}@media(hover:hover) and (pointer:fine){#res button:hover{border-color:var(--F)}}#res b{font-variant-numeric:tabular-nums}#res span{color:var(--mute);font-size:15px}
 .tools{display:flex;flex-wrap:wrap;gap:8px}
-#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:9}#toast.on{opacity:1;transform:translate(-50%,0)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-weight:700;opacity:0;pointer-events:none;transition:opacity 160ms ease-out,transform 160ms ease-out;z-index:9}#toast.on{opacity:1;transform:translate(-50%,0);transition:opacity 250ms cubic-bezier(.23,1,.32,1),transform 250ms cubic-bezier(.23,1,.32,1)}
 #q{width:100%;max-width:520px;height:48px;font-size:16px;padding:0 14px;border:1px solid var(--mute);border-radius:8px;background:var(--panel)}
 </style>
-<section class="hero"><div class="w top"><h1>Two chapters hold more than half of the DSM-5-TR's codes</h1>
+<section class="hero"><div class="w top"><h1>Two chapters hold more than half of the <span class="nw">DSM-5-TR’s</span> codes</h1>
 <p>Each block is one ICD-10-CM code. Each column is a diagnosis, so height shows how finely it is coded. Drag to turn, tap a block to read it.</p></div>
-<div id="stage"><div id="labs" aria-hidden="true"></div>
-<div id="ctl"><button id="zin" aria-label="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><button id="zout" aria-label="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><button id="tilt" aria-label="Switch between side and overhead view"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg></button><button id="reset" aria-label="Reset the view"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v5h5"/></svg></button></div>
-<div id="card" aria-live="polite"><div>Loading the 3D view</div></div></div>
+<div class="view"><div id="stage"><div id="labs" aria-hidden="true"></div>
+<div id="ctl"><button id="zin" aria-label="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><button id="zout" aria-label="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><button id="tilt" aria-label="Switch between side and overhead view"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg></button><button id="spinb" aria-label="Pause the turning" aria-pressed="false"><svg viewBox="0 0 24 24"><path id="spini" d="M9 5v14M15 5v14"/></svg></button><button id="reset" aria-label="Reset the view"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v5h5"/></svg></button></div>
+</div><div id="card" aria-live="polite"><div>Loading the 3D view…</div></div></div>
 <div class="w"><div id="key"><span style="--c:var(--F)">F: mental and behavioral</span><span style="--c:var(--Z)">Z: circumstances and history</span><span style="--c:var(--T)">T: maltreatment and adverse effects</span><span style="--c:var(--G)">G: nervous system</span><span style="--c:var(--O)">R, N, E: symptoms and other</span></div>
-<div class="find"><label for="q"><b>Find a code or diagnosis</b></label><input id="q" type="search" placeholder="F43.10, insomnia, remission" autocomplete="off"><p id="hits" class="mute" aria-live="polite"></p><ul id="res"></ul>
+<div class="find"><label for="q"><b>Find a code or diagnosis</b></label><input id="q" name="q" type="search" placeholder="F43.10, insomnia, PTSD…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><p id="hits" class="mute" aria-live="polite"></p><ul id="res"></ul>
 <div class="tools"><button class="btn" id="csv" type="button">Download all codes (CSV)</button><button class="btn" id="prt" type="button">Print the list</button></div></div></div></section>
 <style>
 .band{padding-block:clamp(32px,5vw,60px)}.two{display:grid;gap:40px;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
-#bars{margin-top:16px;display:grid}#bars button{display:grid;grid-template-columns:minmax(0,10.5em) minmax(0,1fr) 2.6em;gap:10px;align-items:center;min-height:44px;background:none;border:0;border-radius:6px;padding:0 4px;text-align:left;font-size:15px;line-height:1.2}#bars button:hover,#bars [aria-pressed=true]{background:var(--field)}#bars i{display:flex;gap:2px;height:16px}#bars u{display:block;height:100%;background:var(--c)}#bars u:last-child{border-radius:0 4px 4px 0}#bars em{font-style:normal;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+#bars{margin-top:16px;display:grid}#bars button{display:grid;grid-template-columns:minmax(0,10.5em) minmax(0,1fr) 2.6em;gap:10px;align-items:center;min-height:44px;background:none;border:0;border-radius:6px;padding:0 4px;text-align:left;font-size:15px;line-height:1.2}#bars [aria-pressed=true]{background:var(--field)}@media(hover:hover) and (pointer:fine){#bars button:hover{background:var(--field)}}#bars i{display:flex;gap:2px;height:16px}#bars u{display:block;height:100%;background:var(--c)}#bars u:last-child{border-radius:0 4px 4px 0}#bars em{font-style:normal;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
 dl{margin:16px 0 0}dl div{padding:12px 0;border-top:1px solid var(--line)}dt{font-weight:700}dd{margin:2px 0 0;color:var(--mute);font-size:15px}
 .num{display:flex;flex-wrap:wrap;gap:20px 36px;margin-bottom:32px}.num b{display:block;font-size:44px;line-height:1;font-weight:800;letter-spacing:-.02em}
 </style>
@@ -77,18 +83,22 @@ h3{font-size:16px;margin:14px 0 4px}table{border-collapse:collapse;width:100%;fo
 <p>Every code was checked against the fiscal year 2027 ICD-10-CM set, in effect October 1, 2026 through September 30, 2027. All 772 exist there, are valid for HIPAA transactions, and carry exactly the titles shown, checked against the CMS code file on /*BUILT*/.</p>
 <p>The pairing of codes with diagnoses was compiled for this page using the American Psychiatric Association's update supplements through September 2025 and a public DSM-5-TR list. Confirm a code in the manual before it goes on a claim.</p>
 <p>Some printed and online lists still show the 2013 choices for substance intoxication and withdrawal, such as F10.129 or F10.239. This page uses the uncomplicated versions, such as F10.120 and F10.230.</p>
-<p>One block can serve several diagnoses. F05, for example, covers four kinds of delirium entry. A code that belongs to two chapters appears once, in its main one. Medical codes that must be listed first, such as G30.9 for Alzheimer's disease, are left out.</p>
+<p>One block can serve several diagnoses. F05, for example, covers four kinds of delirium entry. A code that belongs to two chapters appears once, in its main one. Medical codes that must be listed first, such as G30.9 for Alzheimer’s disease, are left out.</p>
 <p>A reference graphic, not a diagnostic tool. DSM-5-TR is a trademark of the American Psychiatric Association, which did not produce or endorse this page.</p></div></section>
 <script src="three.min.js"></script><div id="toast" role="status"></div>
 <script>{
 const C=/*DATA*/;
 const $=i=>document.getElementById(i),kind=c=>'FGZT'.includes(c[0])?c[0]:'O',esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
-const B=[];C.forEach((c,ci)=>c.f.forEach((f,fi)=>f[1].forEach((x,k)=>B.push({c:x[0],l:x[1],t:x[2],f:f[0],ci,fi,k,kd:kind(x[0]),s:(x.join(' ')+' '+x[0].replace('.','')+' '+f[0]+' '+c.n).toLowerCase()}))));
+const norm=s=>s.toLowerCase().replace(/[’‘`´]/g,"'").replace(/'/g,'').replace(/[“”"(),;:!?]/g,' ').replace(/\s+/g,' ').trim();
+const AL={ptsd:['posttraumatic'],cptsd:['posttraumatic'],ocd:['obsessive-compulsive'],gad:['generalized anxiety'],mdd:['major depressive'],bpd:['borderline'],asd:['autism'],aud:['alcohol use'],oud:['opioid use'],sud:['use disorder'],dmdd:['disruptive mood'],pmdd:['premenstrual'],arfid:['avoidant/restrictive'],did:['dissociative identity'],odd:['oppositional'],ied:['intermittent explosive'],bdd:['body dysmorphic'],add:['attention-deficit'],depression:['depress'],dementia:['dementia'],alzheimer:['f02','Alzheimer’s disease itself (G30.x) is a medical code listed first, so it is not on this map. The F02 codes that go with it are.'],alzheimers:['f02','Alzheimer’s disease itself (G30.x) is a medical code listed first, so it is not on this map. The F02 codes that go with it are.'],parkinsons:['f02','Parkinson’s disease itself (G20.x) is a medical code listed first. The F02 codes that go with it are shown.']};
+let QT=[],note='';const parse=s=>{note='';QT=[];norm(s).split(' ').filter(Boolean).forEach(w=>{const a=AL[w];if(a){if(a[1])note=a[1];a[0].split(' ').forEach(v=>QT.push(v))}else QT.push(w)})};
+const isCode=w=>/^[a-z]$|^[a-z]\d/.test(w),m=b=>QT.length>0&&QT.every(w=>isCode(w)?b.cn.startsWith(w.replace(/\./g,'')):b.s.includes(w)||(w.length>4&&w.endsWith('s')&&b.s.includes(w.slice(0,-1))));
+const B=[];C.forEach((c,ci)=>c.f.forEach((f,fi)=>f[1].forEach((x,k)=>B.push({c:x[0],l:x[1],t:x[2],f:f[0],ci,fi,k,kd:kind(x[0]),cn:x[0].replace('.','').toLowerCase(),s:norm(x.join(' ')+' '+x[0].replace('.','')+' '+f[0]+' '+c.n)}))));
 const cnt=C.map((c,i)=>B.filter(b=>b.ci===i).length),mx=Math.max(...cnt);
 $('bars').innerHTML=C.map((c,i)=>{const by='FGZTO'.split('').map(k=>[k,B.filter(b=>b.ci===i&&b.kd===k).length]).filter(a=>a[1]);return `<button data-i="${i}" aria-pressed="false"><span>${c.s}</span><i>${by.map(a=>`<u style="--c:var(--${a[0]});width:${a[1]/mx*100}%"></u>`).join('')}</i><em>${cnt[i]}</em></button>`}).join('');
 const D=[['F84.0','Autism spectrum disorder'],['F34.1','Persistent depressive disorder'],['F45.21','Illness anxiety disorder'],['F42.2','Obsessive-compulsive disorder'],['F64.0','Gender dysphoria in adolescents and adults'],['F54','Psychological factors affecting other medical conditions'],['F43.0','Acute stress disorder'],['F10.20','Alcohol use disorder, moderate or severe']];
 $('diff').innerHTML=D.map(d=>`<div><dt>${d[0]} ${d[1]}</dt><dd>ICD-10-CM: ${esc(B.find(b=>b.c===d[0]).t)}</dd></div>`).join('');
-let bi=0;$('all').innerHTML=C.map((c,i)=>`<details data-ci="${i}"><summary>${c.n}<span>${cnt[i]}</span></summary>${c.f.map(f=>`<div class="fam"><h3>${esc(f[0])}</h3><table><thead><tr><th>Code</th><th>DSM-5-TR</th><th>ICD-10-CM title</th></tr></thead><tbody>${f[1].map(x=>`<tr data-b="${bi++}"><td><button class="cc" data-copy="${x[0]}" aria-label="Copy ${x[0]}">${x[0]}</button></td><td>${esc(x[1])}</td><td>${esc(x[2])}</td></tr>`).join('')}</tbody></table></div>`).join('')}</details>`).join('');
+let bi=0;$('all').innerHTML=C.map((c,i)=>`<details data-ci="${i}"><summary>${c.n}<span>${cnt[i]}</span></summary>${c.f.map(f=>`<div class="fam"><h3>${esc(f[0])}</h3><table><thead><tr><th>Code</th><th>DSM-5-TR</th><th>ICD-10-CM title</th></tr></thead><tbody>${f[1].map(x=>`<tr data-b="${bi++}"><td><button class="cc" translate="no" data-copy="${x[0]}" aria-label="Copy ${x[0]}">${x[0]}</button></td><td>${esc(x[1])}</td><td>${esc(x[2])}</td></tr>`).join('')}</tbody></table></div>`).join('')}</details>`).join('');
 const top2=cnt.map((n,i)=>[n,i]).sort((a,b)=>b[0]-a[0]).slice(0,2).map(a=>a[1]),pct=n=>Math.round(n/B.length*100)+'%';
 $('num').innerHTML=[[B.length,'codes'],[C.reduce((a,c)=>a+c.f.length,0),'diagnosis columns'],[C.length,'chapters'],[pct(cnt[top2[0]]+cnt[top2[1]]),`sit in ${C[top2[0]].s} and ${C[top2[1]].s}`],[pct(B.filter(b=>b.c[0]!=='F').length),'sit outside the F chapter']].map(a=>`<div><b>${a[0]}</b>${a[1]}</div>`).join('');
 const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),1600)};
@@ -99,22 +109,22 @@ const framed=(()=>{try{return top!==self}catch(e){return true}})();if(framed){$(
 $('csv').onclick=()=>{const rows=[['ICD-10-CM code','DSM-5-TR chapter','DSM-5-TR diagnosis','DSM-5-TR specifier or name','ICD-10-CM FY2027 title']].concat(B.map(b=>[b.c,C[b.ci].n,b.f,b.l,b.t]));if(framed){copy(rows.map(r=>r.map(cq).join(',')).join('\n'),'Copied '+B.length+' codes. Paste into a spreadsheet.');return}const u=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.map(cq).join(',')).join('\r\n')],{type:'text/csv'}));const a=document.createElement('a');a.href=u;a.download='dsm5tr-icd10cm-fy2027.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);toast('Downloading '+B.length+' codes')};
 let opened=null;addEventListener('beforeprint',()=>{opened=[...document.querySelectorAll('#all details')].map(d=>d.open);document.querySelectorAll('#all details').forEach(d=>d.open=true)});addEventListener('afterprint',()=>{if(opened)document.querySelectorAll('#all details').forEach((d,i)=>d.open=opened[i]);opened=null});
 $('prt').onclick=()=>print();
-let sel=-1,chap=-1,q='',show=()=>{},aim=()=>{};
-const card=()=>{const b=B[sel];$('card').innerHTML=b?`<strong>${b.c}</strong><div><b>${esc(b.f)}</b></div>${b.l!==b.f?`<div>${esc(b.l)}</div>`:''}<div class="mute">ICD-10-CM title: ${esc(b.t)}</div><div class="mute">${C[b.ci].n}</div><div class="act"><button class="btn pri" data-copy="${b.c}">Copy ${b.c}</button><button class="btn" data-link>Copy link</button></div>`:chap>=0?`<div><b>${C[chap].n}</b></div><div class="mute">${cnt[chap]} codes across ${C[chap].f.length} diagnosis columns</div>`:'<div>Tap a block to read its code</div>'};
-const lit=b=>(chap<0||b.ci===chap)&&(!q||q.split(/\s+/).every(w=>b.s.includes(w)));
-const hit=b=>!q||q.split(/\s+/).every(w=>b.s.includes(w));let lastQ=null,H=[];
+let rectsDirty=1,sel=-1,chap=-1,q='',show=()=>{},aim=()=>{};
+const card=()=>{rectsDirty=1;const b=B[sel];$('card').innerHTML=b?`<strong translate="no">${b.c}</strong><div><b>${esc(b.f)}</b></div>${b.l!==b.f?`<div>${esc(b.l)}</div>`:''}<div class="mute">ICD-10-CM title: ${esc(b.t)}</div><div class="mute">${C[b.ci].n}</div><div class="act"><button class="btn pri" data-copy="${b.c}">Copy ${b.c}</button><button class="btn" data-link>Copy link</button></div>`:chap>=0?`<div><b>${C[chap].n}</b></div><div class="mute">${cnt[chap]} codes across ${C[chap].f.length} diagnosis columns</div>`:'<div>Tap a block to read its code</div>'};
+const lit=b=>(chap<0||b.ci===chap)&&(!q||m(b));
+const hit=b=>!q||m(b);let lastQ=null,HL=[];
 const syncList=()=>{if(q===lastQ)return;lastQ=q;let n=0;document.querySelectorAll('#all tr[data-b]').forEach(r=>{const on=hit(B[+r.dataset.b]);r.hidden=!on;n+=on});document.querySelectorAll('#all .fam').forEach(f=>f.hidden=!f.querySelector('tr[data-b]:not([hidden])'));document.querySelectorAll('#all details').forEach(d=>{const any=!!d.querySelector('tr[data-b]:not([hidden])');d.hidden=!any;d.open=!!q&&any});$('lhits').textContent=q?(n?`Showing ${n} of ${B.length} codes that match “${q}”.`:'No codes match the search.'):''};
 const pick=i=>{sel=i;chap=-1;upd();aim(B[i].ci);history.replaceState(null,'','#'+B[i].c)};
-const results=()=>{$('res').innerHTML=q?H.slice(0,8).map(i=>`<li><button data-pick="${i}" aria-current="${i===sel}"><b>${B[i].c}</b><span>${esc(B[i].l===B[i].f?B[i].f:B[i].f+', '+B[i].l)}</span></button></li>`).join(''):''};
-$('res').onclick=e=>{const b=e.target.closest('[data-pick]');if(b){pick(+b.dataset.pick);results();$('stage').scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}};
-$('q').addEventListener('keydown',e=>{if(e.key==='Enter'&&H.length){e.preventDefault();pick(H[0]);results()}});
-const fromHash=()=>{const c=decodeURIComponent(location.hash.slice(1)).toUpperCase(),i=B.findIndex(b=>b.c===c);if(i>=0){q='';$('q').value='';pick(i);return true}return false};addEventListener('hashchange',fromHash);
+const results=()=>{$('res').innerHTML=q?HL.slice(0,8).map(i=>`<li><button data-pick="${i}" aria-current="${i===sel}"><b translate="no">${B[i].c}</b><span>${esc(B[i].l===B[i].f?B[i].f:B[i].f+', '+B[i].l)}</span></button></li>`).join(''):''};
+$('res').onclick=e=>{const b=e.target.closest('[data-pick]');if(b){pick(+b.dataset.pick);results();$('stage').parentNode.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}};
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter'&&HL.length){e.preventDefault();pick(HL[0]);results()}});
+const fromHash=()=>{let c=location.hash.slice(1);try{c=decodeURIComponent(c)}catch(e){return false}c=c.trim().toUpperCase();if(!/^[A-Z]\d/.test(c))return false;const i=B.findIndex(b=>b.c===c||b.cn===c.toLowerCase());if(i>=0){q='';QT=[];$('q').value='';pick(i);return true}$('hits').textContent=`The link asked for ${c.slice(0,12)}, which is not on this map. Search for it below.`;return false};addEventListener('hashchange',fromHash);
 const upd=()=>{card();show();syncList();document.querySelectorAll('#bars button').forEach((b,i)=>b.setAttribute('aria-pressed',i===chap))};
-$('bars').onclick=e=>{const b=e.target.closest('button');if(!b)return;chap=chap===+b.dataset.i?-1:+b.dataset.i;sel=-1;q='';H=[];$('q').value='';$('hits').textContent='';results();upd();if(chap>=0){aim(chap);$('stage').scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}};
-$('q').oninput=e=>{q=e.target.value.trim().toLowerCase();chap=-1;const h=B.map((b,i)=>i).filter(i=>q&&lit(B[i]));H=h;sel=h.length&&(h.length===1||B[h[0]].c.toLowerCase()===q)?h[0]:-1;results();$('hits').textContent=!q?'':h.length?`${h.length} ${h.length===1?'code':'codes'} lit in the model: ${h.slice(0,6).map(i=>B[i].c).join(', ')}${h.length>6?' and more':''}. Press Enter for the first.`:'No code matches that. Try a shorter word or part of a code.';upd();if(h.length)aim(B[h[0]].ci)};
+$('bars').onclick=e=>{const b=e.target.closest('button');if(!b)return;chap=chap===+b.dataset.i?-1:+b.dataset.i;sel=-1;q='';HL=[];$('q').value='';$('hits').textContent='';results();upd();if(chap>=0){aim(chap);$('stage').scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}};
+$('q').oninput=e=>{q=e.target.value.trim().toLowerCase();parse(q);chap=-1;const h=B.map((b,i)=>i).filter(i=>q&&lit(B[i]));HL=h;sel=h.length&&(h.length===1||B[h[0]].c.toLowerCase()===q)?h[0]:-1;results();$('hits').textContent=!q?'':h.length?`${h.length} ${h.length===1?'code':'codes'} lit in the model: ${h.slice(0,6).map(i=>B[i].c).join(', ')}${h.length>6?' and more':''}. Press Enter for the first.${note?' '+note:''}`:`Nothing matches “${e.target.value.trim()}”. Try one word, a code such as F43, or an abbreviation such as PTSD.`;upd();if(h.length)aim(B[h[0]].ci)};
 try{
 const st=$('stage'),R=new THREE.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.shadowMap.autoUpdate=false;
-const cv=R.domElement;cv.tabIndex=0;cv.setAttribute('role','img');cv.setAttribute('aria-label','3D model of the codes. Arrow keys turn it. Every code is also in the list below.');st.prepend(cv);
+const cv=R.domElement;cv.tabIndex=0;cv.setAttribute('role','img');cv.setAttribute('aria-label','3D model of the codes. Arrow keys turn it, plus and minus zoom, Home resets. Every code is also in the list below.');st.prepend(cv);
 const S=new THREE.Scene(),cam=new THREE.PerspectiveCamera(32,1,1,200);
 const sun=new THREE.DirectionalLight(0xffffff,.75);sun.position.set(-14,26,12);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.0006;sun.shadow.normalBias=.03;Object.assign(sun.shadow.camera,{left:-16,right:16,top:16,bottom:-16,near:1,far:60});S.add(sun,new THREE.HemisphereLight(0xffffff,0xb8b4ac,.45));
 /* wedge per chapter, sized by its number of columns */
@@ -130,21 +140,22 @@ const geo=new THREE.BoxGeometry(.7,H-.035,.7),M=new THREE.InstancedMesh(geo,new 
 const O=new THREE.Object3D(),col=new THREE.Color(),T={},rd=v=>{const s=document.createElement('i');s.style.color=`var(--${v})`;document.body.append(s);const m=getComputedStyle(s).color;s.remove();return new THREE.Color(m)};
 const theme=()=>{'FGZTO'.split('').forEach(k=>T[k]=rd(k));T.p=rd('plate');T.i=rd('ink');plate.color.copy(T.p);show()};
 show=()=>{const any=chap>=0||q;B.forEach((b,i)=>{const [r,t]=pos[b.ci][b.fi],on=lit(b),s=i===sel;O.position.set(r*Math.cos(t),b.k*H+H/2,-r*Math.sin(t));O.rotation.y=t;O.scale.set(s?1.35:1,1,s?1.35:1);O.updateMatrix();M.setMatrixAt(i,O.matrix);col.copy(T[b.kd]);if(b.k%2)col.multiplyScalar(.92);if(any&&!on)col.lerp(T.p,.86);if(s)col.copy(T.i);M.setColorAt(i,col)});M.instanceMatrix.needsUpdate=M.instanceColor.needsUpdate=true;R.shadowMap.needsUpdate=true;dirty=1};
-let dirty=1,th,ph=.98,zm=1,tth,tph=.98,tz=1,W=1,Hh=1;
+let base=[],dirty=1,th,ph=.98,zm=1,tth,tph=.98,tz=1,W=1,Hh=1;
 /* camera azimuth that puts a chapter at the front */
 const front=i=>mid[i]+Math.PI/2,near=(a,b)=>b+Math.round((a-b)/(Math.PI*2))*Math.PI*2;
 const home=front(15)+Math.PI*.8;th=tth=home;
 const labs=C.map((c,i)=>{const b=document.createElement('b');b.textContent=c.s;$('labs').append(b);return b}),v=new THREE.Vector3();let lw=[];
-const size=()=>{W=st.clientWidth;Hh=st.clientHeight;R.setSize(W,Hh);cam.aspect=W/Hh;cam.updateProjectionMatrix();lw=labs.map(b=>[b.offsetWidth,b.offsetHeight]);dirty=1};
+const size=()=>{W=st.clientWidth;Hh=st.clientHeight;R.setSize(W,Hh);cam.aspect=W/Hh;cam.updateProjectionMatrix();lw=labs.map(b=>[b.offsetWidth,b.offsetHeight]);rectsDirty=1;dirty=1};
 const draw=()=>{const fit=Math.max(edge*1.12/Math.tan(cam.fov*Math.PI/360)/cam.aspect,edge*1.0/Math.tan(cam.fov*Math.PI/360)),d=fit/zm+2;
 const ty=W<600?1.2:2.2;cam.position.set(d*Math.sin(ph)*Math.sin(th),ty+d*Math.cos(ph),d*Math.sin(ph)*Math.cos(th));cam.lookAt(0,ty,0);R.render(S,cam);
-const used=[],cr=$('card').getBoundingClientRect(),sr=st.getBoundingClientRect(),kr=$('ctl').getBoundingClientRect();[cr,kr].forEach(r=>used.push([r.left-sr.left,r.top-sr.top,r.width,r.height]));
+if(rectsDirty){rectsDirty=0;const sr=st.getBoundingClientRect();base=[$('card'),$('ctl')].map(e=>e.getBoundingClientRect()).map(r=>[r.left-sr.left,r.top-sr.top,r.width,r.height])}const used=base.slice();
 const it=C.map((c,i)=>{const big=top2.includes(i),rr=big?rm-1.2:edge+.3;v.set(Math.cos(mid[i])*rr,big?Math.max(...c.f.map(f=>f[1].length))*H+.7:0,-Math.sin(mid[i])*rr);const z=v.distanceTo(cam.position),q=v.clone().project(cam);return{i,z,big,x:(q.x+1)/2*W,y:(1-q.y)/2*Hh}}).sort((a,b)=>(b.i===chap)-(a.i===chap)||b.big-a.big||a.z-b.z);
 const cut=it.map(o=>o.z).sort((a,b)=>a-b)[W<600?8:13];
 it.forEach(o=>{const [w,h]=lw[o.i],x=Math.max(4,Math.min(W-w-4,o.x-w/2)),y=o.y-h/2,ok=o.i===chap||(o.big||o.z<=cut||ph<.45)&&y>0&&y<Hh-h&&Math.abs(o.x-x-w/2)<w*(o.big?.9:W<600?.3:.6)&&!used.some(u=>x<u[0]+u[2]+4&&x+w+4>u[0]&&y<u[1]+u[3]+2&&y+h+2>u[1]);labs[o.i].style.opacity=ok?1:0;if(ok)used.push([x,y,w,h]);labs[o.i].style.transform=`translate(${x}px,${y}px)`})};
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;let spin=!still,vis=true;
 aim=i=>{spin=false;tth=near(tth,front(i))};
-const loop=()=>{if(vis){if(spin)tth+=.0012;const a=still?1:.14;if(Math.abs(tth-th)+Math.abs(tph-ph)+Math.abs(tz-zm)>.0004){th+=(tth-th)*a;ph+=(tph-ph)*a;zm+=(tz-zm)*a;dirty=1}if(dirty){dirty=0;draw()}}requestAnimationFrame(loop)};
+let last=performance.now(),shown=null;const sb=$('spinb');sb.onclick=()=>{spin=!spin};
+const loop=t=>{t=t||performance.now();const dt=Math.min(.1,(t-last)/1000);last=t;if(spin!==shown){shown=spin;sb.setAttribute('aria-pressed',!spin);sb.setAttribute('aria-label',spin?'Pause the turning':'Start the turning');$('spini').setAttribute('d',spin?'M9 5v14M15 5v14':'M8 5l11 7-11 7z')}if(vis){if(spin)tth+=.072*dt;const a=still?1:1-Math.exp(-dt*9);if(Math.abs(tth-th)+Math.abs(tph-ph)+Math.abs(tz-zm)>.0004){th+=(tth-th)*a;ph+=(tph-ph)*a;zm+=(tz-zm)*a;dirty=1}if(dirty){dirty=0;draw()}}requestAnimationFrame(loop)};
 const io=new IntersectionObserver(e=>vis=e[0].isIntersecting);io.observe(st);
 const cl=()=>{tph=Math.max(.12,Math.min(1.42,tph));tz=Math.max(.8,Math.min(4,tz))},P=new Map();let mv=0,pd=0;
 cv.onpointerdown=e=>{P.set(e.pointerId,[e.clientX,e.clientY]);cv.setPointerCapture(e.pointerId);if(P.size===1)mv=0;pd=0;spin=false};
@@ -152,9 +163,9 @@ cv.onpointermove=e=>{const p=P.get(e.pointerId);if(!p)return;const dx=e.clientX-
 const rc=new THREE.Raycaster(),end=e=>{if(!P.delete(e.pointerId))return;pd=0;if(e.type==='pointerup'&&mv<8){const r=cv.getBoundingClientRect();rc.setFromCamera({x:(e.clientX-r.left)/W*2-1,y:1-(e.clientY-r.top)/Hh*2},cam);const h=rc.intersectObject(M)[0];sel=h?h.instanceId:-1;if(!h&&chap>=0)chap=-1;if(h)history.replaceState(null,'','#'+B[sel].c);upd()}};
 cv.onpointerup=cv.onpointercancel=end;
 cv.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();tz*=Math.exp(-e.deltaY*.01);cl()},{passive:false});
-cv.onkeydown=e=>{const k={ArrowLeft:[-.2,0],ArrowRight:[.2,0],ArrowUp:[0,-.12],ArrowDown:[0,.12]}[e.key];if(k){e.preventDefault();spin=false;tth+=k[0];tph+=k[1];cl()}};
+cv.onkeydown=e=>{if(e.key==='+'||e.key==='='){tz*=1.3;spin=false;cl();return}if(e.key==='-'||e.key==='_'){tz/=1.3;spin=false;cl();return}if(e.key==='Home'){e.preventDefault();$('reset').click();return}const k={ArrowLeft:[-.2,0],ArrowRight:[.2,0],ArrowUp:[0,-.12],ArrowDown:[0,.12]}[e.key];if(k){e.preventDefault();spin=false;tth+=k[0];tph+=k[1];cl()}};
 $('zin').onclick=()=>{tz*=1.3;spin=false;cl()};$('zout').onclick=()=>{tz/=1.3;spin=false;cl()};$('tilt').onclick=()=>{tph=tph>.4?.14:.98;spin=false};
-$('reset').onclick=()=>{tth=near(tth,home);tph=.98;tz=1;sel=chap=-1;q='';H=[];$('q').value='';$('hits').textContent='';results();spin=false;history.replaceState(null,'',location.pathname+location.search);upd()};
+$('reset').onclick=()=>{tth=near(tth,home);tph=.98;tz=1;sel=chap=-1;q='';HL=[];QT=[];$('q').value='';$('hits').textContent='';results();spin=false;history.replaceState(null,'',location.pathname+location.search);upd()};
 const ro=new ResizeObserver(size);ro.observe(st);document.fonts&&document.fonts.ready.then(size);
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',theme);const mo=new MutationObserver(theme);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 size();theme();if(!fromHash()){sel=B.findIndex(b=>b.c==='F10.20');upd()}loop();
