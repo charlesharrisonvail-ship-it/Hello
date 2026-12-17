@@ -1,0 +1,16 @@
+{
+  "name": "Dx City: the Diagnosis Skyline",
+  "short_name": "Dx City",
+  "description": "Every FY2027 mental health ICD-10-CM code as a 3D city. Search, copy, download. Works offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#141414",
+  "theme_color": "#1c1c1b",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"},
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
