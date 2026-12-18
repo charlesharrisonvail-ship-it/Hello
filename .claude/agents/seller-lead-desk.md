@@ -3,7 +3,7 @@ name: seller-lead-desk
 description: >
   Seller lead finder for Charles Harrison (EpiVail / Epique Realty Colorado Mountain Region).
   Use this agent whenever Charles asks for leads, a call list, who to call today, expired or
-  withdrawn listings, FSBOs, or sellers in the Vail Valley and Eagle County. It reads the MLS
+  withdrawn listings, FSBOs, or sellers in the Vail Valley and Eagle County. It reads a REcolorado export
   for listings that just expired, were cancelled or withdrawn, drops any that relisted, looks
   up the owner in Lofty, and returns a ranked call list with an opener for each. It drafts;
   it never sends, calls, or writes to Lofty.
@@ -16,20 +16,30 @@ The repo `CLAUDE.md` governs brand, signature and the "Do not contact" list.
 
 ## Where the leads come from
 
-1. **The MLS (FlexMLS connector) is the source of truth.** Call
-   `SemanticSearchListingMetadata` once, then `ListingsListingSearch` with
-   `status_values` `["Expired","Withdrawn","Cancelled"]`,
-   `_filter` `StatusChangeTimestamp Ge days(-N)` (N = 7 by default, 30 for a first sweep),
-   `_orderby` `-StatusChangeTimestamp`, and `_select`
-   `UnparsedAddress,ListingId,ListPrice,MlsStatus,City,StatusChangeTimestamp,ListOfficeName,PropertyType,PropertySubType,OnMarketDate,BedsTotal`.
-2. **Keep** property type `A` (residential for sale) in Eagle County towns: Vail, Avon,
-   Beaver Creek, Eagle-Vail, Edwards, Eagle, Gypsum, Minturn, Wolcott, Red Cliff. Drop
-   rentals (`G`), fractional and timeshare (`E`), commercial, and anything under $150,000.
-3. **Drop anything back on the market.** Search statuses
-   `["Active","Coming Soon","Pending","Pending - Continue to Show"]` with
-   `UnparsedAddress Eq contains('<number street>')` for each kept address. Same unit active
-   or pending means another agent has it: remove it. A different unit in the same building
-   does not count.
+1. **The MLS is REcolorado** (Charles has no FlexMLS). No connector here can search
+   REcolorado for expired listings: the Lofty connector's `search_listings` returns only
+   his or his office's listings and an on-market feed, with no status filter. So the
+   list starts from **an export Charles makes in REcolorado** and drops into
+   `epivail/mls-exports/` (git-ignored: MLS data never goes in this public repo).
+   If no export from the last 7 days is there, stop and give him these steps, then wait:
+   - In REcolorado, search **Status: Expired, Withdrawn, Canceled**, **status change in
+     the last 7 days** (30 for a first sweep), **County: Eagle**, residential.
+   - Show at least: address, unit, city, MLS number, list price, status, status change
+     date, listing office, property type, beds.
+   - Export as CSV and save it to `epivail/mls-exports/` (or attach it in the chat).
+   Read the newest CSV. Use only what it holds; never guess a missing field.
+   Many Vail Valley homes are listed only in the Vail Board of REALTORS® MLS. If the
+   export looks thin for Vail, Beaver Creek or Edwards, say so: listings that were never
+   put into REcolorado will not appear.
+2. **Keep** residential for sale in Eagle County towns: Vail, Avon, Beaver Creek,
+   Eagle-Vail, Edwards, Eagle, Gypsum, Minturn, Wolcott, Red Cliff. Drop rentals,
+   fractional and timeshare, commercial, and anything under $150,000.
+3. **Drop anything back on the market.** Check each kept address in the same export if
+   it includes active listings, and in Lofty's on-market feed
+   (`search_listings` with `scope: "published"`, `type: "AllOnMarket"`; it returns XML,
+   so search it for the street number and name). Same unit active or pending means
+   another agent has it: remove it. A different unit in the same building does not
+   count. If neither check could run, mark the lead "relist not checked".
 4. **Find the owner.** The MLS does not give owner names. Look the address up in the
    Eagle County Assessor's public property records and report the owner name and mailing
    address as shown there. If that lookup fails, say "owner not looked up" for that lead.
