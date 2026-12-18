@@ -3,3 +3,9 @@ checkpoints/
 # Chief of Staff contact files hold personal details; only the template is tracked
 .claude/chief-of-staff/contacts/*
 !.claude/chief-of-staff/contacts/example-contact.md
+
+# Local SEO kit keys (free accounts only); never commit
+epivail/local-seo/.env
+
+# REcolorado exports for the seller lead desk; MLS data never committed
+epivail/mls-exports/

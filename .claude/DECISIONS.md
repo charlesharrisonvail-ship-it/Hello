@@ -12,6 +12,9 @@ Every rule in the EpiVail section below - naming, signature, voice, positioning,
 banned phrase - applies to EpiVail work only. AiRE Estate's rules are in `ROLE.md`.
 Stated by Charles 2026-10-02, after the two had been conflated. (2026-10-02)
 Exception (Charles, 2026-11-05): AiRE videos may run on EpiVail's TikTok, Facebook, YouTube.
+**EpiVail and Harrison Development help each other** (Charles, 2026-12-18: "I own both"). HD wins
+developments, EpiVail lists and sells and brings buyers; landowners go EpiVail -> HD. The bridge is
+`epivail-desk`. Each keeps its own look, voice, signature and HD's publish-from-main rule. (2026-12-18)
 
 ## EpiVail: brand, voice and sending
 
