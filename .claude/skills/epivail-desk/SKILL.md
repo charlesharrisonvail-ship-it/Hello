@@ -7,7 +7,10 @@ description: >
   a lead magnet, a community group, website pages, content, or agent recruits, or asks
   "what should I do today to grow". It picks the right EpiVail agent, skill or command,
   hands it the shared EpiVail facts, and holds every tool to one set of house rules.
-  `/epivail` opens it. Not for AiRE Estate or Harrison Development work.
+  Also the bridge to Harrison Development (harrisondev.org), his sister brand: use it when a
+  developer, builder, landowner, subdivision, new construction, land with development
+  potential or HD Build Studio film comes up, so the two brands feed each other.
+  `/epivail` opens it. Not for AiRE Estate work.
 ---
 
 # EpiVail desk
@@ -62,13 +65,41 @@ them in the order shown and pass each one's output to the next.
 | Numbers on a property (CMA math, rental, comps) | RealEstate-Analytics tools; report their figures as given |
 | His day | `/gm`, `/triage`, `/my-tasks` |
 
+## Sister brand: Harrison Development
+
+Charles owns both and wants them to help each other (2026-12-18). They stay two
+brands: HD keeps its own look, voice, signature and publishing rules (the
+`harrison-development` skill and `.claude/memory/harrison-development.md` govern
+HD work; read them first). The desk decides which brand a job belongs to, then
+passes work across:
+
+| From | To | When |
+|---|---|---|
+| EpiVail | HD | A seller or lead holds land, a lot, an older property on a big parcel, or anything with development potential: offer an HD feasibility conversation (Market & Feasibility Insight) |
+| EpiVail | HD | A builder or developer turns up in Lofty, the MLS or recruiting: HD pitch, not an EpiVail listing pitch |
+| HD | EpiVail | An HD project needs buyers: EpiVail's Lofty buyers, sphere and recruited agents get a first look; lots, homes and resales are listed through Epique |
+| HD | EpiVail | HD Build Studio films and concept studies become EpiVail listing and reel material, labeled as concepts |
+| Both | Both | Local SEO: one Google profile each, each linking to the other's site where Charles approves; directory listings kept consistent |
+
+HD tools: `harrison-development` (brand card, site, publishing),
+`architectural-concept-design`, `pascal-3d`, `pascal-architect`, `furniture-fit`,
+`geolibre` (maps), RealEstate-Analytics (deal math). For HD local SEO, the
+`/local:*` commands read `epivail/local-seo/context-hd/` instead of `context/`.
+
+HD rules that never bend: harrisondev.org publishes only from `main` and only on
+his "publish" (`bash harrison-development/deploy/deploy.sh`); private pitches
+never go in this public repo; no production numbers without a brokerage report;
+HD work is signed with the HD signature, EpiVail work with the EpiVail one.
+
 ## "What should I do today?"
 
-Give three moves, each with the tool and what it needs from him:
+Give three or four moves, each with the tool and what it needs from him:
 
 1. **Money now:** sellers to call (`/leads`) or a lead to answer (`lead-follow-up`).
 2. **Pipeline:** ten sphere contacts to touch (`sphere-activation`).
-3. **Visibility:** the next unfinished local SEO step (read
+3. **Development:** one HD move when there is one (a landowner from the EpiVail
+   side to hand over, a pitch to follow up, an HD project needing buyers).
+4. **Visibility:** the next unfinished local SEO step (read
    `epivail/local-seo/` for what exists: profile, reviews, posts, keyword map, pages).
 
 Keep it short. Say what each move is waiting on.

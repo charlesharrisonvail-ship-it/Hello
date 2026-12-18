@@ -8,7 +8,8 @@ description: >
   made in the HD look: site changes, pitch presentations, social graphics,
   banners, email signatures, video reels, or proposals. It holds the official
   logos, colors, type, voice, site and publishing steps, and the rules Charles
-  has set. HD is separate from EpiVail and AiRE Estate; their rules do not apply.
+  has set. HD keeps its own brand rules, separate from EpiVail and AiRE Estate, but
+  works hand in hand with EpiVail through the `epivail-desk` skill (Charles owns both).
 ---
 
 # Harrison Development brand card
@@ -34,6 +35,16 @@ disagree, the newer dated line in the memory file wins.
 - **Contact:** 970-904-0600, charlesharrison@epique.me (shown as an address
   only).
 - **Signature for HD email:** Charles Harrison, MRP, RSPS / Area Leader - Epique Colorado / Owner, CEO Harrison Development / 970-904-0600 | charlesharrison@epique.me / harrisondev.org (plain text, never a redirect link). Never the EpiVail or AiRE Estate signature.
+
+## Working with EpiVail (Charles, 2026-12-18)
+
+Charles owns both and wants them to help each other. The `epivail-desk` skill
+(`/epivail`) is the bridge and holds the hand-off map. In short: HD wins the
+development, and EpiVail lists and sells the homes, lots and resales and brings
+buyers and agents. EpiVail landowners and builders come to HD for feasibility and
+launch. Each brand keeps its own look, voice and signature, and every rule on
+this card still holds for HD work. HD local SEO facts are in
+`epivail/local-seo/context-hd/`; the `/local:*` commands use them for HD.
 
 ## Official logos
 

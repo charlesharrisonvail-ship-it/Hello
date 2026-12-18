@@ -9,7 +9,10 @@ description: EpiVail review requests and reply drafts - every client gets the Go
 > `keyword-map.*`, `website-index.md`, `gbp-posts-queue.md`) is relative to that
 > folder. `context/business.md`, `context/voice.md` and
 > `context/proof/proof-inventory.md` are already filled for EpiVail: ask only
-> their "ASK CHARLES" lines, once, and write each answer back there. The
+> their "ASK CHARLES" lines, once, and write each answer back there. **For
+> Harrison Development** (harrisondev.org), read `context-hd/` instead, follow the
+> `harrison-development` skill, and treat HD pages as harrisondev.org site files:
+> merged to `main` and published only on Charles's "publish". The
 > `epivail-desk` skill and the repo `CLAUDE.md` govern brand, signature, Do not
 > contact and spending. Free tools only: no Semrush (mark volumes as estimates),
 > no Blotato. `/build-website`, `/publish` and `/blotato` were not installed;

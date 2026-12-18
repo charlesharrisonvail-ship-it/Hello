@@ -96,6 +96,9 @@ repo `CLAUDE.md` govern, and override anything above:
   go-ahead. Check the `CLAUDE.md` Do not contact list before any draft to a person.
 - **Sign exactly:** Charles Harrison, Epique Area/Growth Leader. Never
   "Epique Mountain Collective". One audience per piece.
+- **Harrison Development** (his sister brand, harrisondev.org): for a developer,
+  builder or landowner, use `epivail/local-seo/context-hd/` and the
+  `harrison-development` skill, with HD's own signature and look.
 - **His website is his Lofty site:** improve it with the Lofty site tools
   (`search_site_*`, `manage_site_content`, `manage_page_seo`,
   `manage_feature_areas`, `manage_site_blog`; drafts until he says publish)
