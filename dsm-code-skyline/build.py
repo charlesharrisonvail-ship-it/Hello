@@ -134,6 +134,17 @@ def main():
             sys.exit("DSM still named somewhere in the public edition")
     else:
         page = page.replace("/*D{*/", "").replace("/*}D*/", "")
+    tree = json.loads((HERE / "data/fy2027-tree.json").read_text(encoding="utf-8"))
+    keep = set()
+    for c in codes:  # the map's codes and every header above them, nothing else
+        c = c.replace(".", "")
+        keep.update(c[:n] for n in range(3, len(c) + 1) if c[:n] in tree)
+    if any(tree[c][0] != "1" for c in (x.replace(".", "") for x in codes)):
+        sys.exit("A map code is a header in data/fy2027-tree.json")
+    page = page.replace("/*TREE*/", json.dumps({c: tree[c] for c in tree if c in keep}, ensure_ascii=False, separators=(",", ":")))
+    page = page.replace("/*CHG*/", (HERE / "data/fy2027-changes.json").read_text(encoding="utf-8").strip())
+    if icd:
+        shutil.copy(HERE / "data/fy2027-valid.txt", out / "data/fy2027-valid.txt")
     page = page.replace("/*ICD*/", "true" if icd else "false")
     page = page.replace("/*DATA*/", json.dumps(chapters, ensure_ascii=False, separators=(",", ":")))
     page = page.replace("/*BUILT*/", built)

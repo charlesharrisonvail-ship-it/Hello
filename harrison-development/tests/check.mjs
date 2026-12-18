@@ -318,6 +318,15 @@ for (const w of [320, 1280]) {
   await page.fill('#q', 'PTSD'); await page.waitForTimeout(200);
   log(errs.length === 0 && /F43\.10/.test(await page.textContent('#hits')), `dx-city ${w}px: loads without errors and search finds PTSD`, errs.join(' | '));
   log(await page.evaluate(() => document.documentElement.scrollWidth) <= w, `dx-city ${w}px: no sideways scroll`);
+  // Claim check: billable, too short, deleted this year, off the map, typo
+  await page.click('#t-chk'); await page.fill('#cq', 'F41.1, F32, D69.1, E11.9, F99.99'); await page.click('#cgo'); await page.waitForTimeout(1200);
+  const rows = await page.$$eval('#cres li', l => l.map(x => x.className + ' ' + x.textContent));
+  log(rows.length === 5 && /s-ok.*F41\.1.*Generalized anxiety/.test(rows[0]) && /s-warn.*F32.*more characters/.test(rows[1]) && /s-bad.*D69\.1.*Deleted October 1, 2026/.test(rows[2]) && /s-ok.*E11\.9.*not on this map/.test(rows[3]) && /s-bad.*F99\.99.*Not a valid/.test(rows[4]),
+    `dx-city ${w}px: claim check sorts billable, too short, deleted, off-map and typo codes`, rows.join(' | '));
+  // Walk: from the short code to a billable one
+  await page.click('[data-cwalk="F32"]'); await page.waitForTimeout(500); await page.click('#walk [data-w="F32A"]'); await page.waitForTimeout(300);
+  log((await page.textContent('#card strong')) === 'F32.A' && /F32\.A is billable/.test(await page.textContent('#walk')) && errs.length === 0, `dx-city ${w}px: walk goes from F32 to billable F32.A`, errs.join(' | '));
+  log(await page.evaluate(() => document.documentElement.scrollWidth) <= w, `dx-city ${w}px: no sideways scroll after checking and walking`);
   if (w === 1280) {
     log(!/DSM/.test(html) && !/noindex/.test(html) && /rel="canonical" href="https:\/\/harrisondev\.org\/dx-city\/"/.test(html), 'dx-city: never names the DSM, is indexable and has its canonical');
     log(/All rights reserved/.test(html) && !/epique|epivail/i.test(html), 'dx-city: rights line, no Epique or EpiVail links');

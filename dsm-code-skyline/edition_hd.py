@@ -23,6 +23,7 @@ h1{font-size:clamp(34px,5.2vw,56px);line-height:1.04}h2{font-weight:400}
 .hdbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px 6px}
 .hdbar .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);min-width:0}.hdbar .brand img{width:64px;height:auto;flex:none}.hdbar .brand span{display:flex;flex-direction:column;line-height:1.25}.hdbar .brand b{font-weight:500;font-size:12px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}.hdbar .brand small{font-size:12px;color:var(--mute);white-space:nowrap}
 .hero{background:none!important}
+.tabs{background:#0F1317}.tabs [aria-selected=true]{background:#2A323A}.wo button[aria-current=true]{border-color:var(--neon);box-shadow:inset 0 0 0 1px var(--neon)}
 .hdbar a.back{color:var(--mute);font-size:14px;text-decoration:none}
 @media(hover:hover) and (pointer:fine){.hdbar a.back:hover{color:var(--ink)}}
 .hdfoot{border-top:1px solid var(--line);padding-block:28px 40px;color:var(--mute);font-size:14px}
