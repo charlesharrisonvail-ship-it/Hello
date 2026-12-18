@@ -1,0 +1,13 @@
+---
+name: eagle-landowner-campaign
+description: Pending HD/EpiVail email campaign to Eagle County landowners (5+ acres); owner list to come from REcolorado via Browser Harness in a local session, later
+---
+Asked 2026-12-18. Charles wants Eagle County landowners of 5+ acres emailed about Harrison Development services
+(intro film + Cargo Ridge film, link harrisondev.org, remind we are Realtors too with Epique Realty). Free sources only.
+Why stalled: the state parcel layer hides Eagle owner names; Eagle County GIS is blocked from the cloud; his
+REcolorado (Realist tax search) needs his own logged-in browser.
+His choice: option 2, later - he will start a local Claude Code session in the Claude desktop app on his PC so
+Browser Harness (tools/browser-harness/) can run the REcolorado search (Eagle, 5+ acres) and export in his Chrome.
+Then: drop government/exempt/duplicate owners, Jeff Karpel, LMS Construction; find emails from free sources only
+(Lofty, public company/LLC sites); prepare sends for his approval - never send. Template draft still needs his
+mailing address; any template draft subject starts "[TEMPLATE - DO NOT SEND]". Suggest small batches, not mass Gmail.
