@@ -207,3 +207,11 @@ Charles judged both 3D-map versions not realistic enough. The current reel is
 `output/vail-drone-reel.mp4`, cut from real winter drone footage of Vail; see
 [`drone-reel/README.md`](drone-reel/README.md). It covers Vail only, since no free
 Beaver Creek or Arrowhead footage was found.
+
+## Rebuilding the render kit in a fresh container (2026-12-18)
+
+Scratch is lost when the container changes. With `S` = scratch dir: `pip install pyproj duckdb scipy`;
+`npm install three@0.170.0` in `$S/node3`; music from incompetech ("Eternal Hope") to `$S/music/EternalHope.mp3`;
+OpenSkiMap `lifts.geojson`/`runs.geojson` from tiles.openskimap.org/geojson into `$S/ski`, then cut the regional
+extract (`ca_*`, `ut_*`). `conveyor.sh <tag>` renders and encodes one reel (`S=... conveyor.sh hv`); `try.py`
+tests ski legs (`lifts`, `runs`, or a list of chains) from inside a workspace; `sheet.py` makes contact sheets.
