@@ -11,3 +11,6 @@ Browser Harness (tools/browser-harness/) can run the REcolorado search (Eagle, 5
 Then: drop government/exempt/duplicate owners, Jeff Karpel, LMS Construction; find emails from free sources only
 (Lofty, public company/LLC sites); prepare sends for his approval - never send. Template draft still needs his
 mailing address; any template draft subject starts "[TEMPLATE - DO NOT SEND]". Suggest small batches, not mass Gmail.
+Update 2026-12-18: mailing address for the footer is PO Box 6275, Avon, CO 81620 (Harrison Development). The template
+is saved at harrison-development/outreach/eagle-landowner-email.html (send with his Gmail signature). He verified
+harrisondev.org in OpenAI the same day.
