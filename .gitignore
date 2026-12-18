@@ -9,3 +9,6 @@ epivail/local-seo/.env
 
 # REcolorado exports for the seller lead desk; MLS data never committed
 epivail/mls-exports/
+
+# Eagle landowner owner data (REcolorado/Realist exports, emails); never committed
+harrison-development/outreach/data/
