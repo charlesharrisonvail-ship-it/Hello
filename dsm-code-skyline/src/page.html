@@ -26,44 +26,59 @@ p{margin:0;max-width:66ch}.mute{color:var(--mute)}
 .w{max-width:1240px;margin:auto;padding-inline:max(4vw,16px)}
 button,input{font:inherit;color:inherit}button{cursor:pointer}
 :focus-visible{outline:3px solid var(--F);outline-offset:2px}
-.skip{position:absolute;left:12px;top:-60px;z-index:10;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px;font-weight:700}.skip:focus{top:12px}.nw{white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;z-index:10;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px;font-weight:700}.skip:focus{top:12px}.nw{white-space:nowrap}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 button{touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:transform 160ms cubic-bezier(.23,1,.32,1)}button:active{transform:scale(.97)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body>
 <a class="skip" href="#list">Skip to the full code list</a>
 <style>
-.hero{background:var(--field)}.top{padding-block:24px 12px;display:grid;gap:12px}
+.hero{background:var(--field)}.top{display:grid;gap:12px;align-content:start}
+.hgrid{display:grid;gap:20px;padding-block:24px 16px}@media(min-width:960px){.hgrid{grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:48px;align-items:start}}
+.tool,#card,#walk{background:var(--panel);border:1px solid var(--line);border-radius:12px}.tool{padding:14px;display:grid;gap:10px;align-content:start}.tool [role=tabpanel]{display:grid;gap:10px}.tool [hidden]{display:none}.sm{font-size:14px}
+.tabs{display:flex;gap:4px;padding:3px;background:var(--field);border-radius:9px}.tabs button{flex:1;min-height:40px;border:0;border-radius:7px;background:none;font-weight:700;color:var(--mute)}.tabs [aria-selected=true]{background:var(--panel);color:var(--ink);box-shadow:0 1px 3px rgb(0 0 0/.14)}
+.lk{border:0;background:none;padding:0;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+#cq{width:100%;min-height:84px;font-size:16px;line-height:1.4;padding:10px 12px;border:1px solid var(--mute);border-radius:8px;background:var(--panel);resize:vertical}
+:root{--ok:light-dark(#0b7d4f,#3fcf8e);--warn:light-dark(#9a5b00,#f2b33d);--bad:light-dark(#c42b2b,#ff7a7a)}
+#cres{display:grid;gap:8px}#cres:empty{display:none}#cres ul{list-style:none;padding:0;margin:0;display:grid;gap:6px;max-height:min(46vh,380px);overflow:auto}#cres li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;padding:8px 10px;border:1px solid var(--line);border-left:4px solid var(--c);border-radius:8px;font-size:15px;line-height:1.35}#cres li>b{white-space:nowrap;font-variant-numeric:tabular-nums}#cres li>b i{font-style:normal;color:var(--c);margin-right:4px}#cres li>div{overflow-wrap:anywhere}#cres .tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 6px;border-radius:5px;background:var(--field);margin-left:4px}#cres li .lk{font-size:14px;margin-top:2px}
+.s-ok{--c:var(--ok)}.s-warn{--c:var(--warn)}.s-bad{--c:var(--bad)}.s-unk{--c:var(--mute)}
 #stage{position:relative;height:min(74vh,720px);min-height:440px;overflow:hidden}
 #stage canvas{display:block;position:absolute;inset:0;touch-action:pan-y;cursor:grab;outline-offset:-4px}
 #labs{position:absolute;inset:0;pointer-events:none}
 #labs b{position:absolute;left:0;top:0;font-size:13px;line-height:1.15;font-weight:700;white-space:nowrap;padding:2px 6px;border-radius:4px;background:var(--field);transition:opacity .2s}
 #ctl{position:absolute;right:max(4vw,12px);top:8px;display:grid;gap:6px}
-.view{position:relative}#ctl button:hover{border-color:var(--mute)}#ctl button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-@media(max-width:599px){#card{position:static!important;width:auto!important;margin:8px max(4vw,16px) 0}#stage{height:min(112vw,60vh);min-height:340px}}
+.view{position:relative}#side{display:grid;gap:12px;align-content:start;padding:12px max(4vw,16px) 0}
+@media(min-width:1000px){.view{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:20px;align-items:start;max-width:1240px;margin-inline:auto;padding-inline:max(4vw,16px)}#ctl{right:8px}#side{padding:8px 0;height:min(74vh,720px);min-height:440px;overflow:auto;overscroll-behavior:contain}}
+#walk{padding:12px 14px;display:grid;gap:8px}#walk h2{font-size:18px;margin:0}#walk .q{font-weight:700}.crumb{display:flex;flex-wrap:wrap;gap:2px 6px;font-size:14px;color:var(--mute)}.crumb button{border:0;background:none;padding:2px 0;color:var(--mute);text-decoration:underline;text-underline-offset:3px;min-height:28px}
+.wo{list-style:none;padding:0;margin:0;display:grid;gap:4px}.wo button{width:100%;min-height:44px;text-align:left;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:7px 10px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;line-height:1.3}.wo small{color:var(--mute);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}.wo button[aria-current=true]{border-color:var(--F);box-shadow:inset 0 0 0 1px var(--F)}@media(hover:hover) and (pointer:fine){.wo button:hover{border-color:var(--F)}}
+.done{color:var(--ok);font-weight:700}#ctl button:hover{border-color:var(--mute)}#ctl button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:599px){#stage{height:min(112vw,60vh);min-height:340px}}
 #ctl button{width:44px;height:44px;border:1px solid var(--line);border-radius:8px;background:var(--panel);display:grid;place-items:center}
 #ctl svg{width:20px;height:20px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-#card{position:absolute;left:max(4vw,12px);bottom:12px;width:min(360px,calc(100% - 24px));background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
-@media(min-width:760px){#card{bottom:auto;top:8px}}#card strong{font-size:26px;line-height:1.1;font-weight:800}#card div{line-height:1.35}#card .mute{font-size:14px;margin-top:4px}
+#card{padding:12px 14px}#card strong{font-size:26px;line-height:1.1;font-weight:800}#card div{line-height:1.35}#card .mute{font-size:14px;margin-top:4px}
 #key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;padding-block:12px}#key span::before,.sw::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--c);margin-right:6px;vertical-align:-1px}
 .find{padding-block:4px 20px;display:grid;gap:10px}
 #card .act{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .btn{min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--panel);font-weight:700;font-size:15px;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
 .btn:hover{border-color:var(--mute)}.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-#res{list-style:none;margin:0;padding:0;display:grid;gap:4px;max-width:720px}#res button{width:100%;min-height:44px;text-align:left;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:6px 12px;display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:10px;line-height:1.3}#res button[aria-current=true]{border-color:var(--F)}@media(hover:hover) and (pointer:fine){#res button:hover{border-color:var(--F)}}#res b{font-variant-numeric:tabular-nums}#res span{color:var(--mute);font-size:15px}
+#res{list-style:none;margin:0;padding:0;display:grid;gap:4px}#res:empty{display:none}#res button{width:100%;min-height:44px;text-align:left;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:6px 12px;display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:10px;line-height:1.3}#res button[aria-current=true]{border-color:var(--F)}@media(hover:hover) and (pointer:fine){#res button:hover{border-color:var(--F)}}#res b{font-variant-numeric:tabular-nums}#res span{color:var(--mute);font-size:15px}
 .tools{display:flex;flex-wrap:wrap;gap:8px}
 #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-weight:700;opacity:0;pointer-events:none;transition:opacity 160ms ease-out,transform 160ms ease-out;z-index:9}#toast.on{opacity:1;transform:translate(-50%,0);transition:opacity 250ms cubic-bezier(.23,1,.32,1),transform 250ms cubic-bezier(.23,1,.32,1)}
 #mine{margin-top:24px;max-width:720px}#mine h2{font-size:22px}#ml{list-style:none;padding:0;margin:10px 0 14px}#ml li{display:grid;grid-template-columns:6.4em minmax(0,1fr) 44px;gap:10px;align-items:center;min-height:44px;border-top:1px solid var(--line);line-height:1.3}.x{width:44px;height:44px;border:0;background:none;font-size:22px;color:var(--mute);border-radius:8px}
 @media print{body.pm>:not(.hero),body.pm .hero>:not(:last-child),body.pm #key,body.pm .find,body.pm #mine .tools,body.pm .x{display:none!important}body.pm #ml li{grid-template-columns:6.4em minmax(0,1fr)}body.pm .hero{background:none}body.pm #mine{margin-top:0}body.pm #mine .cc{font:inherit;font-weight:700;color:#000}}
 .eyebrow{font-weight:700;color:var(--F);margin:0 0 8px;letter-spacing:.02em}
-#q{width:100%;max-width:520px;height:48px;font-size:16px;padding:0 14px;border:1px solid var(--mute);border-radius:8px;background:var(--panel)}
+#q{width:100%;height:48px;font-size:16px;padding:0 14px;border:1px solid var(--mute);border-radius:8px;background:var(--panel)}
 </style>
-<section class="hero"><div class="w top"><p class="eyebrow">Dx City · the DSM Skyline</p><h1>Two chapters hold more than half of the <span class="nw">DSM-5-TR’s</span> codes</h1>
-<p>Each block is one ICD-10-CM code. Each column is a diagnosis, so height shows how finely it is coded. Drag to turn, tap a block to read it.</p></div>
+<section class="hero"><div class="w hgrid"><div class="top"><p class="eyebrow">Dx City · the DSM Skyline</p><h1>Two chapters hold more than half of the <span class="nw">DSM-5-TR’s</span> codes</h1>
+<p>Each block is one ICD-10-CM code. Each column is a diagnosis, so height shows how finely it is coded. Check the codes on a claim, walk to the exact code, or tap a block to read it.</p></div>
+<div class="tool" id="tool"><div class="tabs" role="tablist" aria-label="Tools"><button type="button" role="tab" id="t-find" aria-selected="true" aria-controls="p-find">Find a code</button><button type="button" role="tab" id="t-chk" aria-selected="false" aria-controls="p-chk" tabindex="-1">Check a claim</button></div>
+<div role="tabpanel" id="p-find" aria-labelledby="t-find"><label for="q"><b>Search by code or words</b></label><input id="q" name="q" type="search" placeholder="F43.10, insomnia, PTSD…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><p id="hits" class="mute" aria-live="polite"></p><ul id="res"></ul><p class="mute sm">Not sure which code fits? <button class="lk" id="gowalk" type="button">Walk to the exact code</button>, one question at a time.</p></div>
+<div role="tabpanel" id="p-chk" aria-labelledby="t-chk" hidden><label for="cq"><b>Paste the codes from a claim or superbill</b></label><textarea id="cq" name="cq" rows="3" placeholder="F32, F41.1, Z59.00, F10.2, E11.9" autocomplete="off" autocapitalize="characters" spellcheck="false"></textarea><div class="tools"><button class="btn pri" id="cgo" type="button">Check codes</button></div><div id="cres" aria-live="polite"></div></div>
+<p class="mute sm">FY2027 ICD-10-CM, for dates of service October 1, 2026 to September 30, 2027. A coding aid, not a diagnosis; payers can add rules of their own. What you type stays on this device.</p></div></div>
 <div class="view"><div id="stage"><div id="labs" aria-hidden="true"></div>
 <div id="ctl"><button id="zin" aria-label="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><button id="zout" aria-label="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><button id="tilt" aria-label="Switch between side and overhead view"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg></button><button id="spinb" aria-label="Pause the turning" aria-pressed="false"><svg viewBox="0 0 24 24"><path id="spini" d="M9 5v14M15 5v14"/></svg></button><button id="reset" aria-label="Reset the view"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v5h5"/></svg></button></div>
-</div><div id="card" aria-live="polite"><div>Loading the 3D view…</div></div></div>
+</div><aside id="side"><div id="card" aria-live="polite"><div>Loading the 3D view…</div></div><section id="walk" aria-labelledby="wh"></section></aside></div>
 <div class="w"><div id="key"><span style="--c:var(--F)">F: mental and behavioral</span><span style="--c:var(--Z)">Z: circumstances and history</span><span style="--c:var(--T)">T: maltreatment and adverse effects</span><span style="--c:var(--G)">G: nervous system</span><span style="--c:var(--O)">R, N, E: symptoms and other</span></div>
-<div class="find"><label for="q"><b>Find a code or diagnosis</b></label><input id="q" name="q" type="search" placeholder="F43.10, insomnia, PTSD…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><p id="hits" class="mute" aria-live="polite"></p><ul id="res"></ul>
+<div class="find">
 <div class="tools"><button class="btn" id="csv" type="button">Download all codes (CSV)</button><button class="btn" id="prt" type="button">Print the list</button></div></div>
 <div id="mine" hidden><h2>My codes <span id="mn" class="mute"></span></h2><p class="mute">FY2027 ICD-10-CM, valid October 1, 2026 to September 30, 2027. Saved on this device only; nothing is sent anywhere.</p><ol id="ml"></ol><div class="tools"><button class="btn" id="mcopy" type="button">Copy my list</button><button class="btn" id="mprt" type="button">Print my cheat sheet</button></div></div></div></section>
 <style>
@@ -78,7 +93,7 @@ dl{margin:16px 0 0}dl div{padding:12px 0;border-top:1px solid var(--line)}dt{fon
 <style>
 #list{background:var(--field)}details{border-top:1px solid var(--line)}summary{min-height:48px;display:flex;align-items:center;gap:10px;cursor:pointer;font-weight:700}summary .sn{min-width:0;flex:1;overflow-wrap:anywhere}summary span{flex-shrink:0;margin-left:auto;color:var(--mute);font-weight:400;font-variant-numeric:tabular-nums}
 h3{font-size:16px;margin:14px 0 4px}table{border-collapse:collapse;width:100%;font-size:15px;table-layout:fixed}td,th{text-align:left;vertical-align:top;padding:7px 10px 7px 0;border-top:1px solid var(--line);line-height:1.35}th{font-size:13px;color:var(--mute);font-weight:500}td:first-child,th:first-child{width:6.4em;font-weight:700;font-variant-numeric:tabular-nums}.cc{border:0;background:none;padding:0;font-weight:700;font-variant-numeric:tabular-nums;text-decoration:underline dotted;text-underline-offset:3px}.cc:hover{color:var(--F)}
-@media print{.hero #stage,#ctl,#key,.find .tools,#res,#toast,.band:nth-of-type(2){display:none!important}body{background:#fff;color:#000}#list{background:none}summary span{color:#000}.cc{text-decoration:none}}
+@media print{.hero #stage,.tool,#side,#ctl,#key,.find .tools,#res,#toast,.band:nth-of-type(2){display:none!important}body{background:#fff;color:#000}#list{background:none}summary span{color:#000}.cc{text-decoration:none}}
 @media(max-width:600px){table{font-size:14px}td:first-child,th:first-child{width:6em}}
 .notes p+p{margin-top:12px}
 </style>
@@ -120,9 +135,9 @@ const framed=(()=>{try{return top!==self}catch(e){return true}})();if(framed){$(
 $('csv').onclick=()=>{const rows=ICD?[['ICD-10-CM code','ICD-10-CM block','ICD-10-CM category','ICD-10-CM FY2027 title']].concat(B.map(b=>[b.c,C[b.ci].n,b.f,b.t])):/*D{*/[['ICD-10-CM code','DSM-5-TR chapter','DSM-5-TR diagnosis','DSM-5-TR specifier or name','ICD-10-CM FY2027 title']].concat(B.map(b=>[b.c,C[b.ci].n,b.f,b.l,b.t]))/*}D*/;if(framed){copy(rows.map(r=>r.map(cq).join(',')).join('\n'),'Copied '+B.length+' codes. Paste into a spreadsheet.');return}const u=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.map(cq).join(',')).join('\r\n')],{type:'text/csv'}));const a=document.createElement('a');a.href=u;a.download=ICD?'dx-city-icd10cm-fy2027.csv':'dsm5tr-icd10cm-fy2027.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);toast('Downloading '+B.length+' codes')};
 let opened=null;addEventListener('beforeprint',()=>{opened=[...document.querySelectorAll('#all details')].map(d=>d.open);document.querySelectorAll('#all details').forEach(d=>d.open=true)});addEventListener('afterprint',()=>{if(opened)document.querySelectorAll('#all details').forEach((d,i)=>d.open=opened[i]);opened=null});
 $('prt').onclick=()=>print();
-let rectsDirty=1,sel=-1,chap=-1,q='',show=()=>{},aim=()=>{};
+let rectsDirty=1,sel=-1,chap=-1,q='',pre='',ck=null,show=()=>{},aim=()=>{};
 const card=()=>{rectsDirty=1;const b=B[sel];$('card').innerHTML=b?`<strong translate="no">${b.c}</strong><div><b>${esc(b.f)}</b></div>${b.l!==b.f?`<div>${esc(b.l)}</div>`:''}${b.t!==b.l?`<div class="mute">ICD-10-CM title: ${esc(b.t)}</div>`:''}<div class="mute">${C[b.ci].n}</div><div class="act"><button class="btn pri" data-copy="${b.c}">Copy ${b.c}</button><button class="btn" data-link>Copy link</button><button class="btn" data-star aria-pressed="${mine.includes(b.c)}">${mine.includes(b.c)?'Saved to My codes':'Save to My codes'}</button></div>`:chap>=0?`<div><b>${C[chap].n}</b></div><div class="mute">${cnt[chap]} codes across ${C[chap].f.length} ${WD.col}</div>`:'<div>Tap a block to read its code</div>'};
-const lit=b=>(chap<0||b.ci===chap)&&(!q||m(b));
+const lit=b=>(chap<0||b.ci===chap)&&(!q||m(b))&&(!pre||b.cn.startsWith(pre))&&(!ck||ck.has(b.c));
 const hit=b=>!q||m(b);let lastQ=null,HL=[];
 const syncList=()=>{if(q===lastQ)return;lastQ=q;let n=0;document.querySelectorAll('#all tr[data-b]').forEach(r=>{const on=hit(B[+r.dataset.b]);r.hidden=!on;n+=on});document.querySelectorAll('#all .fam').forEach(f=>f.hidden=!f.querySelector('tr[data-b]:not([hidden])'));document.querySelectorAll('#all details').forEach(d=>{const any=!!d.querySelector('tr[data-b]:not([hidden])');d.hidden=!any;d.open=!!q&&any});$('lhits').textContent=q?(n?`Showing ${n} of ${B.length} codes that match “${q}”.`:'No codes match the search.'):''};
 const pick=i=>{sel=i;chap=-1;upd();aim(B[i].ci);history.replaceState(null,'','#'+B[i].c)};
@@ -130,9 +145,66 @@ const results=()=>{$('res').innerHTML=q?HL.slice(0,8).map(i=>`<li><button data-p
 $('res').onclick=e=>{const b=e.target.closest('[data-pick]');if(b){pick(+b.dataset.pick);results();$('stage').parentNode.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}};
 $('q').addEventListener('keydown',e=>{if(e.key==='Enter'&&HL.length){e.preventDefault();pick(HL[0]);results()}});
 const fromHash=()=>{let c=location.hash.slice(1);try{c=decodeURIComponent(c)}catch(e){return false}c=c.trim().toUpperCase();if(!/^[A-Z]\d/.test(c))return false;const i=B.findIndex(b=>b.c===c||b.cn===c.toLowerCase());if(i>=0){q='';QT=[];$('q').value='';pick(i);return true}$('hits').textContent=`The link asked for ${c.slice(0,12)}, which is not on this map. Search for it below.`;return false};addEventListener('hashchange',fromHash);
-const upd=()=>{card();show();syncList();document.querySelectorAll('#bars button').forEach((b,i)=>b.setAttribute('aria-pressed',i===chap))};
-$('bars').onclick=e=>{const b=e.target.closest('button');if(!b)return;chap=chap===+b.dataset.i?-1:+b.dataset.i;sel=-1;q='';HL=[];$('q').value='';$('hits').textContent='';results();upd();if(chap>=0){aim(chap);$('stage').scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}};
-$('q').oninput=e=>{q=e.target.value.trim().toLowerCase();parse(q);chap=-1;const h=B.map((b,i)=>i).filter(i=>q&&lit(B[i]));HL=h;sel=h.length&&(h.length===1||B[h[0]].c.toLowerCase()===q)?h[0]:-1;results();$('hits').textContent=!q?'':h.length?`${h.length} ${h.length===1?'code':'codes'} lit in the model: ${h.slice(0,6).map(i=>B[i].c).join(', ')}${h.length>6?' and more':''}. Press Enter for the first.${note?' '+note:''}`:`Nothing matches “${e.target.value.trim()}”. Try one word, a code such as F43, or an abbreviation such as PTSD.`;upd();if(h.length)aim(B[h[0]].ci)};
+const upd=()=>{wSync();card();show();syncList();wDraw();document.querySelectorAll('#bars button').forEach((b,i)=>b.setAttribute('aria-pressed',i===chap))};
+$('bars').onclick=e=>{const b=e.target.closest('button');if(!b)return;chap=chap===+b.dataset.i?-1:+b.dataset.i;sel=-1;q='';pre='';ck=null;HL=[];$('q').value='';$('hits').textContent='';results();upd();if(chap>=0){aim(chap);$('stage').scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}};
+$('q').oninput=e=>{q=e.target.value.trim().toLowerCase();parse(q);chap=-1;pre='';ck=null;const h=B.map((b,i)=>i).filter(i=>q&&lit(B[i]));HL=h;sel=h.length&&(h.length===1||B[h[0]].c.toLowerCase()===q)?h[0]:-1;results();$('hits').textContent=!q?'':h.length?`${h.length} ${h.length===1?'code':'codes'} lit in the model: ${h.slice(0,6).map(i=>B[i].c).join(', ')}${h.length>6?' and more':''}. Press Enter for the first.${note?' '+note:''}`:`Nothing matches “${e.target.value.trim()}”. Try one word, a code such as F43, or an abbreviation such as PTSD.`;upd();if(h.length)aim(B[h[0]].ci)};
+/* tabs: Find a code / Check a claim */
+const tabs=[$('t-find'),$('t-chk')],tab=i=>{tabs.forEach((t,k)=>{t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1;$(t.getAttribute('aria-controls')).hidden=k!==i})};
+tabs.forEach((t,i)=>{t.onclick=()=>tab(i);t.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const k=(i+1)%2;tab(k);tabs[k].focus()}}});
+/* the ICD-10-CM tree behind the map: header codes and their children, straight from the CMS file */
+const TR=/*TREE*/,CH=/*CHG*/,dot=c=>c.length>3?c.slice(0,3)+'.'+c.slice(3):c,BI={};B.forEach((b,i)=>BI[b.c]=i);
+const KID={},PAR={};Object.keys(TR).forEach(c=>{if(c.length>3){let p=c.slice(0,-1);while(p.length>3&&!TR[p])p=p.slice(0,-1);PAR[c]=p;(KID[p]=KID[p]||[]).push(c)}});
+const leaves=c=>TR[c][0]==='1'?[c]:(KID[c]||[]).flatMap(leaves),anc=c=>{const a=[c];while(PAR[a[0]])a.unshift(PAR[a[0]]);return a};
+const CATS=C.map(c=>[...new Set(c.f.flatMap(f=>f[1].map(x=>x[0].replace('.','').slice(0,3))))].filter(k=>TR[k]));
+const lab=(p,t)=>{if(p&&t.toLowerCase().startsWith(p.toLowerCase())&&t.length>p.length+1){const r=t.slice(p.length).replace(/^[\s,:;–-]+/,'');if(r)return r[0].toUpperCase()+r.slice(1)}return t};
+const wide=matchMedia('(min-width:1000px)'),goTo=()=>(wide.matches?$('stage'):$('walk')).scrollIntoView({block:wide.matches?'center':'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+/* walk: a path of [chapter, category, ..., code], one question at a time */
+let wp=[];const isLeaf=c=>TR[c]&&TR[c][0]==='1';
+const wDraw=()=>{const ci=wp.length?wp[0]:-1,last=wp.length>1?wp[wp.length-1]:null,leaf=last&&isLeaf(last),node=leaf?(wp.length>2?wp[wp.length-2]:null):last;let ask,opts;
+if(ci<0){ask='What kind of condition is it?';opts=C.map((c,i)=>({k:'c'+i,t:c.s,s:cnt[i]+(cnt[i]===1?' code':' codes')}))}
+else if(!node){ask='Which category?';opts=CATS[ci].map(k=>({k,t:TR[k][1],s:dot(k)+(isLeaf(k)?' · billable':' ›')}))}
+else{ask=leaf?'Is this the closest fit?':'Which fits best?';opts=KID[node].map(k=>({k,t:lab(TR[node][1],TR[k][1]),s:dot(k)+(isLeaf(k)?' · billable':' ›')}))}
+const cr=wp.map((k,i)=>`<button type="button" data-wb="${i+1}">${i?dot(k):esc(C[k].s)}</button>`);
+$('walk').innerHTML=`<h2 id="wh">Walk to the exact code</h2>${wp.length?`<nav class="crumb" aria-label="Your answers so far"><button type="button" data-wb="0">Start</button>${cr.map(c=>'› '+c).join(' ')}</nav>`:'<p class="mute sm">Answer one question at a time. Each answer narrows the city to the codes that still fit.</p>'}
+${leaf?`<p class="done">✓ ${dot(last)} is billable. Copy it above, or pick a closer one.</p>`:''}<p class="q">${ask}</p><ul class="wo">${opts.map(o=>`<li><button type="button" data-w="${o.k}" aria-current="${o.k===last}"><span>${esc(o.t)}</span><small translate="no">${o.s}</small></button></li>`).join('')}</ul>
+${wp.length?'<div class="tools"><button class="btn" type="button" data-wb="-1">Back</button><button class="btn" type="button" data-wb="0">Start over</button></div>':''}`};
+const wLight=()=>{const last=wp.length>1?wp[wp.length-1]:null;if(!wp.length){pre='';chap=-1}else if(!last){pre='';chap=wp[0]}else{const n=isLeaf(last)&&wp.length>2?wp[wp.length-2]:last;pre=n.toLowerCase();chap=-1}};
+const wSync=()=>{if(sel<0)return;const c=B[sel].c.replace('.','');if(wp[wp.length-1]===c||!TR[c])return;wp=[B[sel].ci].concat(anc(c))};
+const wTop=()=>{if(wide.matches){const sd=$('side');sd.scrollTop=$('walk').offsetTop-sd.offsetTop-8}};
+const wOpen=(c,ci)=>{q='';QT=[];$('q').value='';$('hits').textContent='';HL=[];results();ck=null;sel=-1;wp=c?[ci].concat(anc(c)):[];wLight();upd();wTop();if(c)aim(ci);else if(wp.length)aim(wp[0])};
+$('walk').onclick=e=>{const b=e.target.closest('[data-w],[data-wb]');if(!b)return;requestAnimationFrame(wTop);q='';QT=[];$('q').value='';$('hits').textContent='';HL=[];results();ck=null;
+if(b.dataset.wb!=null){const n=+b.dataset.wb;wp=n<0?wp.slice(0,-1):wp.slice(0,n);sel=-1;wLight();upd();if(wp.length)aim(wp[0]);return}
+const k=b.dataset.w;if(k[0]==='c'&&!TR[k]){wp=[+k.slice(1)];sel=-1;wLight();upd();aim(wp[0]);return}
+const last=wp[wp.length-1];if(isLeaf(last))wp=wp.slice(0,-1);wp=wp.concat(k);
+if(isLeaf(k)&&BI[dot(k)]!=null){wLight();const i=BI[dot(k)];sel=i;history.replaceState(null,'','#'+B[i].c);upd();aim(B[i].ci)}else{sel=-1;wLight();upd();aim(wp[0])}};
+$('gowalk').onclick=()=>{wOpen(null);wDraw();goTo()};
+/* claim check: every pasted code against the FY2027 set */
+let FULL=null;const full=()=>FULL||(FULL=fetch('data/fy2027-valid.txt').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const b=new Set,h=new Set;t.split('\n').forEach(l=>{const[k,x,y]=l.split(';');if(!k)return;const add=(s,v)=>v&&v.split(',').forEach(z=>s.add(z==='-'?k:k+z));add(b,x);add(h,y)});return{b,h}}).catch(()=>{FULL=null;return null}));
+const inR=c=>ICD&&(c[0]==='F'||/^Z(5[5-9]|6[0-5])/.test(c)),BAD='Not a valid FY2027 ICD-10-CM code. Check it for a typo.';let CR=[];
+const judge=(c,f)=>{const t=TR[c];let st,msg,walk='';
+if(t&&t[0]==='1'&&BI[dot(c)]!=null){st='ok';msg=esc(t[1])}
+else if(t&&t[0]==='0'){const L=leaves(c).filter(x=>BI[dot(x)]!=null);st='warn';msg=`Not billable on its own: it needs more characters. ${ICD?'':'On this map, '}${L.length===1?(ICD?'One':'one')+' code completes it':L.length+' codes complete it'}, such as ${L.slice(0,3).map(dot).join(', ')}.`;if(L.length)walk=c}
+else if(CH.del.includes(c)){st='bad';msg='Deleted October 1, 2026, so not valid for dates of service from that day.'+(f&&f.h.has(c)?' It now needs more characters.':'')}
+else if(inR(c)){st='bad';msg=BAD}
+else if(!f){st='unk';msg='Not on this map, and the full FY2027 list could not load here to check it.'}
+else if(f.b.has(c)){st='ok';msg='Valid and billable in FY2027. It is not on this map, so its title is not shown.'}
+else if(f.h.has(c)){st='warn';msg='A valid category, but not billable on its own: it needs more characters.'}
+else{st='bad';msg=BAD}
+const tags=(CH.add.includes(c)?['New October 1, 2026']:[]).concat(CH.rev.includes(c)?['Title changed October 1, 2026']:[]);return{c,st,msg,walk,tags}};
+const ICO={ok:'✓',warn:'!',bad:'✕',unk:'?'},WORD={ok:'Billable',warn:'Needs more',bad:'Not valid',unk:'Not checked'};
+const check=async()=>{const raw=$('cq').value,toks=[...new Set((raw.toUpperCase().match(/\b[A-Z]\d[0-9A-Z](?:\.?[0-9A-Z]{1,4})?\b/g)||[]).map(t=>t.replace('.','')))].slice(0,60);
+if(!toks.length){$('cres').innerHTML='<p class="mute">No codes found. Paste codes such as F32.9, Z59.00 or F10.20, separated by commas, spaces or lines.</p>';return}
+$('cgo').disabled=true;const f=toks.some(c=>!TR[c]&&!inR(c)&&!CH.del.includes(c))||toks.some(c=>CH.del.includes(c))?await full():null;$('cgo').disabled=false;
+CR=toks.map(c=>judge(c,f));const n=k=>CR.filter(r=>r.st===k).length,parts=[[n('ok'),'billable'],[n('warn'),n('warn')===1?'needs more characters':'need more characters'],[n('bad'),'not valid'],[n('unk'),'not checked']].filter(a=>a[0]).map(a=>a.join(' '));
+ck=new Set(CR.flatMap(r=>r.st==='ok'&&BI[dot(r.c)]!=null?[dot(r.c)]:r.walk?leaves(r.walk).map(dot):[]));chap=-1;q='';QT=[];$('q').value='';pre='';sel=-1;
+$('cres').innerHTML=`<p><b>${CR.length} ${CR.length===1?'code':'codes'} checked:</b> ${parts.join(', ')}.</p><ul>${CR.map(r=>`<li class="s-${r.st}"><b translate="no"><i aria-hidden="true">${ICO[r.st]}</i>${dot(r.c)}</b><div><span class="vh">${WORD[r.st]}. </span>${r.msg}${r.tags.map(t=>`<span class="tag">${t}</span>`).join('')}${r.walk?`<br><button class="lk" type="button" data-cwalk="${r.walk}">Walk me to the right ${esc(dot(r.walk))} code</button>`:''}</div></li>`).join('')}</ul>
+<div class="tools">${ck.size?'<button class="btn" type="button" data-cact="show">Show them in the city</button>':''}${n('ok')&&CR.some(r=>r.st==='ok'&&BI[dot(r.c)]!=null)?'<button class="btn" type="button" data-cact="save">Save the billable ones to My codes</button>':''}<button class="btn" type="button" data-cact="copy">Copy the results</button></div>`;upd()};
+$('cgo').onclick=check;$('cq').addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){e.preventDefault();check()}});
+$('cres').onclick=e=>{const w=e.target.closest('[data-cwalk]');if(w){const c=w.dataset.cwalk,i=BI[dot(leaves(c).find(x=>BI[dot(x)]!=null))];wOpen(c,B[i].ci);goTo();return}
+const a=e.target.closest('[data-cact]');if(!a)return;const k=a.dataset.cact;
+if(k==='show'){const f=[...ck].map(c=>BI[c]).filter(i=>i!=null);if(f.length)aim(B[f[0]].ci);$('stage').scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+if(k==='save'){const add=CR.filter(r=>r.st==='ok'&&BI[dot(r.c)]!=null).map(r=>dot(r.c));mine=[...new Set(mine.concat(add))].sort();saveMine();card();toast(add.length+(add.length===1?' code':' codes')+' saved to My codes')}
+if(k==='copy')copy(CR.map(r=>dot(r.c)+'\t'+WORD[r.st]+'\t'+r.msg.replace(/&lt;/g,'<').replace(/&amp;/g,'&')+(r.tags.length?' ('+r.tags.join('; ')+')':'')).join('\n'),'Copied '+CR.length+' results')};
 try{
 const st=$('stage'),R=new THREE.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.shadowMap.autoUpdate=false;
 const cv=R.domElement;cv.tabIndex=0;cv.setAttribute('role','img');cv.setAttribute('aria-label','3D model of the codes. Arrow keys turn it, plus and minus zoom, Home resets. Every code is also in the list below.');st.prepend(cv);
@@ -150,7 +222,7 @@ pos[i]=cells.slice(0,n[i]);a0+=a});
 const geo=new THREE.BoxGeometry(.7,H-.035,.7),M=new THREE.InstancedMesh(geo,new THREE.MeshLambertMaterial(),B.length);M.castShadow=M.receiveShadow=true;S.add(M);
 const O=new THREE.Object3D(),col=new THREE.Color(),T={},rd=v=>{const s=document.createElement('i');s.style.color=`var(--${v})`;document.body.append(s);const m=getComputedStyle(s).color;s.remove();return new THREE.Color(m)};
 const theme=()=>{'FGZTO'.split('').forEach(k=>T[k]=rd(k));T.p=rd('plate');T.i=rd('ink');plate.color.copy(T.p);show()};
-show=()=>{const any=chap>=0||q;B.forEach((b,i)=>{const [r,t]=pos[b.ci][b.fi],on=lit(b),s=i===sel;O.position.set(r*Math.cos(t),b.k*H+H/2,-r*Math.sin(t));O.rotation.y=t;O.scale.set(s?1.35:1,1,s?1.35:1);O.updateMatrix();M.setMatrixAt(i,O.matrix);col.copy(T[b.kd]);if(b.k%2)col.multiplyScalar(.92);if(any&&!on)col.lerp(T.p,.86);if(s)col.copy(T.i);M.setColorAt(i,col)});M.instanceMatrix.needsUpdate=M.instanceColor.needsUpdate=true;R.shadowMap.needsUpdate=true;dirty=1};
+show=()=>{const any=chap>=0||q||pre||ck;B.forEach((b,i)=>{const [r,t]=pos[b.ci][b.fi],on=lit(b),s=i===sel;O.position.set(r*Math.cos(t),b.k*H+H/2,-r*Math.sin(t));O.rotation.y=t;O.scale.set(s?1.35:1,1,s?1.35:1);O.updateMatrix();M.setMatrixAt(i,O.matrix);col.copy(T[b.kd]);if(b.k%2)col.multiplyScalar(.92);if(any&&!on)col.lerp(T.p,.86);if(s)col.copy(T.i);M.setColorAt(i,col)});M.instanceMatrix.needsUpdate=M.instanceColor.needsUpdate=true;R.shadowMap.needsUpdate=true;dirty=1};
 let base=[],dirty=1,th,ph=.98,zm=1,tth,tph=.98,tz=1,W=1,Hh=1;
 /* camera azimuth that puts a chapter at the front */
 const front=i=>mid[i]+Math.PI/2,near=(a,b)=>b+Math.round((a-b)/(Math.PI*2))*Math.PI*2;
@@ -176,10 +248,10 @@ cv.onpointerup=cv.onpointercancel=end;
 cv.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();tz*=Math.exp(-e.deltaY*.01);cl()},{passive:false});
 cv.onkeydown=e=>{if(e.key==='+'||e.key==='='){tz*=1.3;spin=false;cl();return}if(e.key==='-'||e.key==='_'){tz/=1.3;spin=false;cl();return}if(e.key==='Home'){e.preventDefault();$('reset').click();return}const k={ArrowLeft:[-.2,0],ArrowRight:[.2,0],ArrowUp:[0,-.12],ArrowDown:[0,.12]}[e.key];if(k){e.preventDefault();spin=false;tth+=k[0];tph+=k[1];cl()}};
 $('zin').onclick=()=>{tz*=1.3;spin=false;cl()};$('zout').onclick=()=>{tz/=1.3;spin=false;cl()};$('tilt').onclick=()=>{tph=tph>.4?.14:.98;spin=false};
-$('reset').onclick=()=>{tth=near(tth,home);tph=.98;tz=1;sel=chap=-1;q='';HL=[];QT=[];$('q').value='';$('hits').textContent='';results();spin=false;history.replaceState(null,'',location.pathname+location.search);upd()};
+$('reset').onclick=()=>{tth=near(tth,home);tph=.98;tz=1;sel=chap=-1;q='';pre='';ck=null;wp=[];HL=[];QT=[];$('q').value='';$('hits').textContent='';results();spin=false;history.replaceState(null,'',location.pathname+location.search);upd()};
 const ro=new ResizeObserver(size);ro.observe(st);document.fonts&&document.fonts.ready.then(size);
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',theme);const mo=new MutationObserver(theme);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 size();theme();if(!fromHash()){sel=B.findIndex(b=>b.c==='F10.20');upd()}loop();
 window.__t={set:(a,b,z)=>{spin=false;th=tth=a;ph=tph=b;zm=tz=z;draw()},front,B};
-}catch(e){console.error(e);if(!fromHash())$('card').innerHTML='<div><b>The 3D view could not start here.</b></div><div class="mute">Every code is in the list below.</div>';syncList()}
+}catch(e){console.error(e);if(!fromHash())$('card').innerHTML='<div><b>The 3D view could not start here.</b></div><div class="mute">Every code is in the list below.</div>';syncList();wDraw()}
 }</script></body></html>
