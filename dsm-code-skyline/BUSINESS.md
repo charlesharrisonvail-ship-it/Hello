@@ -62,7 +62,7 @@ permissions form. Ask for an electronic product license and expect a fee.
 
 | # | Product | Rough price (my guess, untested) | What it takes | Cost to start |
 |---|---|---|---|---|
-| 1 | **Free Dx City on the web.** It brings people in from Google searches like "F43.10" or "mental health ICD-10 codes". | Free | Host the `dx-city/` folder (GitHub Pages works) and buy a domain | Domain about $12 a year. **Your call** |
+| 1 | **Free Dx City on the web**, at harrisondev.org/dx-city/. It brings people in from Google searches like "F43.10" or "mental health ICD-10 codes". | Free | Already built into the HD site; goes live with the next HD publish | None |
 | 2 | **Dx City Pro**: "My codes" list, a printable one-page cheat sheet for the practice, an email when October's new codes land | $19–$49 a year per person | A checkout (Stripe, Gumroad or Lemon Squeezy) and a license key | Card fees only (Stripe: 2.9% + 30¢ per sale). **Your call** |
 | 3 | **Team or embed license** for billing companies and training programs | $199–$499 a year | A contract and a white-label build | None up front |
 | 4 | **Wall poster**: the skyline printed 18×24 with every code | $25–$35 | Print-on-demand shop. The poster renders from the same model | None up front with print-on-demand |
@@ -99,13 +99,18 @@ whether anyone will pay before you put money into 3 to 5.
   doesn't come into it. Keep it that way. "My codes" stays on the user's own
   device.
 
-## Decisions waiting on you
+## Decided (Charles, 2026-12-18)
 
-1. Is the public name **Dx City: the Diagnosis Skyline** right, or do you want
-   another subtitle?
-2. Do you want a domain? I can list free name ideas. I won't buy one.
-3. Which brand does it live under? It isn't EpiVail or AiRE Estate. It might
-   suit its own small LLC, or a line under one of your existing companies.
-   That's a question for your accountant.
-4. Do you want to show it to NBMH's billers for feedback?
-5. Do you want the APA license explored for DSM wording?
+- **Name:** Dx City: the Diagnosis Skyline. Yes.
+- **Domain:** no new domain. Dx City lives on the Harrison Development site at
+  harrisondev.org/dx-city/, since it's a 3D model, and HD is its home brand.
+  Build it with `python3 build.py --edition icd --hd`, which writes
+  `harrison-development/dx-city/` in HD's look. It goes live only with an HD
+  publish (merge to main, then Charles says "publish").
+
+## Still open
+
+1. Do you want to show it to NBMH's billers for feedback?
+2. Do you want the APA license explored for DSM wording?
+3. Should the HD homepage link to it? Today only the sitemap and search
+   engines point to it, which keeps the homepage short.

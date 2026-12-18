@@ -57,11 +57,18 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cms", help="CMS icd10cm_order_YYYY.txt to check against")
     ap.add_argument("--url", help="public address of the page, ending in /")
+    ap.add_argument("--hd", action="store_true",
+                    help="with --edition icd: Harrison Development skin into ../harrison-development/dx-city/")
     ap.add_argument("--edition", choices=["dsm", "icd"], default="dsm",
                     help="dsm: the private DSM-5-TR crosswalk; icd: Dx City, public domain only")
     a = ap.parse_args()
     icd = a.edition == "icd"
-    out = HERE / "dx-city" if icd else HERE
+    if a.hd and not icd:
+        sys.exit("--hd needs --edition icd: the DSM edition is never published")
+    out = HERE.parent / "harrison-development" / "dx-city" if a.hd else HERE / "dx-city" if icd else HERE
+    if a.hd and not a.url:
+        from edition_hd import URL
+        a.url = URL
 
     chapters = load(a.edition)
     all_rows = list(rows(chapters))
@@ -99,6 +106,18 @@ def main():
                 sys.exit(f"edition_icd.py: '{key}' matches {len(hits)} lines of src/page.html")
             lines[hits[0]] = new.replace("/*N*/", f"{len(codes):,}")
         page = "\n".join(lines)
+        if a.hd:
+            import edition_hd as hd
+            i = page.index(hd.FONTS_LINK_START)
+            j = page.index("\n", page.index("\n", i) + 1)  # the two Google Fonts lines
+            page = page[:i] + page[j + 1:]
+            page = page.replace("</head>", hd.CSS + "</head>", 1)
+            page = page.replace('<section class="hero">', hd.HEADER + '<section class="hero">', 1)
+            page = page.replace('<script src="three.min.js">', hd.FOOTER + '<script src="three.min.js">', 1)
+            out.mkdir(parents=True, exist_ok=True)
+            shutil.copy(HERE / "dx-city" / "og.png", out / "og.png")  # render with src/og-dxcity.js first
+            if "googleapis" in page or "gstatic" in page:
+                sys.exit("HD page must not load third-party fonts")
         if "DSM" in page.split("<script>{")[0]:
             sys.exit("DSM still named in the public edition's text")
         out.mkdir(exist_ok=True)

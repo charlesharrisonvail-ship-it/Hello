@@ -31,7 +31,7 @@ Development marks.
     python3 tools/icd_data.py icd10cm_order_2027.txt                  # refresh public data
     python3 build.py --cms icd10cm_order_2027.txt                     # private edition
     python3 build.py --edition icd --cms icd10cm_order_2027.txt       # Dx City
-    python3 build.py --edition icd --url https://<address>/           # absolute links once it has a home
+    python3 build.py --edition icd --hd                               # HD look, into ../harrison-development/dx-city/ (harrisondev.org/dx-city/)
 
 The CMS file is in "Code Descriptions in Tabular Order" at
 cms.gov/medicare/coding-billing/icd-10-codes. The build stops if any code is
