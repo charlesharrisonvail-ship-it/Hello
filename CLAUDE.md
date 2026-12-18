@@ -49,6 +49,7 @@ and the site is plain HTML.
 - `tools/hd-architecture/` — Windows install script and notes for the HD architecture tools: Pascal Editor, the Revit MCP server and Revit add-in (mcp-servers-for-revit, MIT, v1.0.0; **Revit itself is Autodesk's paid software and is not installed**), and the concept-design engine's Python packages; Revit source is not vendored
 - `tools/img2threejs/` — free Windows setup notes for img2threejs (img2threejs/img2threejs, Apache-2.0; Claude Code skill that rebuilds an object from one photo as a procedural Three.js model); installed on Charles's PC, source is not vendored
 - `tools/vail-flyover/` — free Windows notes for a Google-Earth-style 3D flyover reel of the Vail Valley (Blender + BlenderGIS + QGIS, public-domain USGS terrain and USDA NAIP imagery) plus the EpiVail reel copy; Google Earth Studio is not used because Google bars its footage from business promotion
+- `tools/claude-code-best-practice/` — reading library from shanraisshan/claude-code-best-practice (commit `cee187a`, MIT, licence in the folder): Claude Code guides, Boris Cherny's tips, reports and the RPI workflow, Markdown only. Nothing in it is active; its settings (allow-all permissions), sound hooks, MCP servers and demo agents were left out
 - `is-this-for-you-script.md` — script for the Lead to Keys screening video
 
 ## Conventions
