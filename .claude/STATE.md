@@ -23,7 +23,7 @@ from `claude/stan-store-access-k4hjdu`, not `main`. ChatGPT makes cards from
 `marketing/chatgpt-brief.md`; check every image (no name, Claude Code "(not
 included)", $67/$97) before queuing.
 
-Utah Top 10 reel series done 2026-12-18 (`recall.py utah`); California Top 10 is next (`recall.py california`; #1 Mammoth). Alta is in
+Utah Top 10 reel series done 2026-12-18 (`recall.py utah`); California Top 10 in progress (`recall.py california`; #1 Mammoth and #2 Palisades Tahoe done, #3 Heavenly next). Alta is in
 `tools/vail-flyover/alta`). The Colorado ghost series is parked at #10 Saint Mary's Glacier.
 
 ## Open question for Charles

@@ -5,7 +5,7 @@ description: Order of the California top-10 ski resort reels (Charles, 2026-12-1
 
 California follows the Utah series (finished 2026-12-18) in the same all-winter `ski-resort-reel` format, in the
 order of PeakRankings' 2026-27 Mountain Score ranking (https://www.peakrankings.com/rankings, CA rows):
-1. Mammoth (done 2026-12-18, Panorama Gondola + St. Anton in `tools/vail-flyover/mammoth`) 2. Palisades Tahoe 3. Heavenly 4. Kirkwood 5. Sierra-at-Tahoe 6. Northstar 7. Bear Valley
+1. Mammoth (done 2026-12-18, Panorama Gondola + St. Anton in `tools/vail-flyover/mammoth`) 2. Palisades Tahoe (done 2026-12-18, Aerial Tram + Siberia + Mountain Run in `tools/vail-flyover/palisades-tahoe`) 3. Heavenly 4. Kirkwood 5. Sierra-at-Tahoe 6. Northstar 7. Bear Valley
 8. Sugar Bowl 9. June Mountain 10. China Peak.
 UTM zone by longitude: Mammoth, Heavenly, June Mountain and China Peak are 11N (`EPSG=26911`); Palisades Tahoe,
 Kirkwood, Sierra-at-Tahoe, Northstar, Bear Valley and Sugar Bowl are 10N (`EPSG=26910`). OpenSkiMap extract for the
