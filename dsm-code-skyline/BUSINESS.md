@@ -101,6 +101,8 @@ whether anyone will pay before you put money into 3 to 5.
 
 ## Decided (Charles, 2026-12-18)
 
+- **Homepage link:** yes, "Dx City" in the harrisondev.org menu.
+
 - **Name:** Dx City: the Diagnosis Skyline. Yes.
 - **Domain:** no new domain. Dx City lives on the Harrison Development site at
   harrisondev.org/dx-city/, since it's a 3D model, and HD is its home brand.
@@ -112,5 +114,3 @@ whether anyone will pay before you put money into 3 to 5.
 
 1. Do you want to show it to NBMH's billers for feedback?
 2. Do you want the APA license explored for DSM wording?
-3. Should the HD homepage link to it? Today only the sitemap and search
-   engines point to it, which keeps the homepage short.
