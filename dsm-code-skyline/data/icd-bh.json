@@ -1,7 +1,7 @@
 [
  {
   "n": "Mental disorders due to known physiological conditions (F01–F09)",
-  "s": "Physiological causes",
+  "s": "Dementia and medical causes",
   "k": "F",
   "f": [
    [
@@ -3048,7 +3048,7 @@
  },
  {
   "n": "Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",
-  "s": "Psychotic",
+  "s": "Schizophrenia and psychosis",
   "k": "F",
   "f": [
    [
@@ -3199,7 +3199,7 @@
  },
  {
   "n": "Mood [affective] disorders (F30–F39)",
-  "s": "Mood",
+  "s": "Depression and bipolar",
   "k": "F",
   "f": [
    [
@@ -3606,7 +3606,7 @@
  },
  {
   "n": "Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",
-  "s": "Anxiety and stress",
+  "s": "Anxiety, trauma and OCD",
   "k": "F",
   "f": [
    [
@@ -4064,7 +4064,7 @@
  },
  {
   "n": "Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59)",
-  "s": "Eating, sleep, sexual",
+  "s": "Eating, sleep and sexual",
   "k": "F",
   "f": [
    [
@@ -4485,7 +4485,7 @@
  },
  {
   "n": "Disorders of adult personality and behavior (F60–F69)",
-  "s": "Personality",
+  "s": "Personality disorders",
   "k": "F",
   "f": [
    [
@@ -4779,7 +4779,7 @@
  },
  {
   "n": "Intellectual disabilities (F70–F79)",
-  "s": "Intellectual",
+  "s": "Intellectual disability",
   "k": "G",
   "f": [
    [
@@ -4857,7 +4857,7 @@
  },
  {
   "n": "Pervasive and specific developmental disorders (F80–F89)",
-  "s": "Developmental",
+  "s": "Autism, speech and learning",
   "k": "G",
   "f": [
    [
@@ -5022,7 +5022,7 @@
  },
  {
   "n": "Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98)",
-  "s": "Childhood onset",
+  "s": "ADHD and childhood behavior",
   "k": "G",
   "f": [
    [
@@ -5236,7 +5236,7 @@
  },
  {
   "n": "Mental disorder, not otherwise specified (F99)",
-  "s": "Unspecified",
+  "s": "Unspecified mental disorder",
   "k": "F",
   "f": [
    [
@@ -5254,7 +5254,7 @@
  },
  {
   "n": "Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65)",
-  "s": "Social circumstances",
+  "s": "Life circumstances: housing, money, family",
   "k": "Z",
   "f": [
    [
