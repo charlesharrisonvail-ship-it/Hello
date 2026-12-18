@@ -1,4 +1,4 @@
-# Camera keys and reveal windows for the Northstar reel (2100 frames, 70 s at 30 fps)
+# Camera keys and reveal windows for the Bear Valley reel (2100 frames, 70 s at 30 fps)
 import json, math, numpy as np
 D=(-3000,-4000,9288,8288); N=1230
 M=(-16000,-18000,24000,22000); MN=2001
