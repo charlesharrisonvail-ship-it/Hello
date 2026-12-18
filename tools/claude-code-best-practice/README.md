@@ -3,8 +3,8 @@
 Source: shanraisshan/claude-code-best-practice, commit `cee187a` (2026-12-16),
 MIT, licence in `LICENSE`. Free. From Adrees AI Automation's reel.
 
-**Reading only. Nothing here is active.** It is Markdown copied for reference;
-Claude Code does not load anything in this folder.
+Markdown copied for reference; Claude Code does not load this folder. Only the
+RPI workflow was copied into the live config (see below).
 
 ## What is here
 
@@ -17,8 +17,8 @@ Claude Code does not load anything in this folder.
   usage limits, agent memory and more)
 - `videos/` - notes from talks (Boris on Lenny's podcast, Y Combinator, Karpathy)
 - `development-workflows/` - the RPI (research, plan, implement) workflow and a
-  cross-model workflow. Its `/rpi:*` commands and 8 agents sit under
-  `rpi/.claude/` here and are **not** installed
+  cross-model workflow. Its `/rpi:*` commands and 8 agents are
+  installed in `.claude/commands/rpi/` and `.claude/agents/` (2026-12-18)
 - `tutorial/` - day-0 install steps for Windows, Mac and Linux
 - `agent-teams/` - agent-teams notes
 
@@ -34,6 +34,10 @@ Claude Code does not load anything in this folder.
   teaching examples, not tools
 - **Images, videos, slide decks, changelog** - about 60MB; the text carries the advice
 
-To turn on the RPI workflow later, copy
-`development-workflows/rpi/.claude/commands/rpi/` into `.claude/commands/rpi/`
-and its agents into `.claude/agents/`.
+## Boris Cherny's own repos (checked 2026-12-18)
+
+Boris created Claude Code; this repo quotes him but was written by Shayan Rais.
+His 160 public repos (github.com/bcherny) are older TypeScript libraries
+(json-schema-to-typescript, undux, flow-to-typescript) and small tests. None
+is a Claude Code tool, so none was cloned. His Claude Code work is published by
+Anthropic (anthropics/claude-code), and his tips are already in `tips/` here.
