@@ -11,18 +11,18 @@ Nothing here comes from the DSM.
 import json, pathlib, sys
 
 BLOCKS = [
-    ("F01", "F09", "Mental disorders due to known physiological conditions", "Physiological causes", "F"),
+    ("F01", "F09", "Mental disorders due to known physiological conditions", "Dementia and medical causes", "F"),
     ("F10", "F19", "Mental and behavioral disorders due to psychoactive substance use", "Substance use", "T"),
-    ("F20", "F29", "Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders", "Psychotic", "F"),
-    ("F30", "F39", "Mood [affective] disorders", "Mood", "F"),
-    ("F40", "F48", "Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders", "Anxiety and stress", "F"),
-    ("F50", "F59", "Behavioral syndromes associated with physiological disturbances and physical factors", "Eating, sleep, sexual", "F"),
-    ("F60", "F69", "Disorders of adult personality and behavior", "Personality", "F"),
-    ("F70", "F79", "Intellectual disabilities", "Intellectual", "G"),
-    ("F80", "F89", "Pervasive and specific developmental disorders", "Developmental", "G"),
-    ("F90", "F98", "Behavioral and emotional disorders with onset usually occurring in childhood and adolescence", "Childhood onset", "G"),
-    ("F99", "F99", "Mental disorder, not otherwise specified", "Unspecified", "F"),
-    ("Z55", "Z65", "Persons with potential health hazards related to socioeconomic and psychosocial circumstances", "Social circumstances", "Z"),
+    ("F20", "F29", "Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders", "Schizophrenia and psychosis", "F"),
+    ("F30", "F39", "Mood [affective] disorders", "Depression and bipolar", "F"),
+    ("F40", "F48", "Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders", "Anxiety, trauma and OCD", "F"),
+    ("F50", "F59", "Behavioral syndromes associated with physiological disturbances and physical factors", "Eating, sleep and sexual", "F"),
+    ("F60", "F69", "Disorders of adult personality and behavior", "Personality disorders", "F"),
+    ("F70", "F79", "Intellectual disabilities", "Intellectual disability", "G"),
+    ("F80", "F89", "Pervasive and specific developmental disorders", "Autism, speech and learning", "G"),
+    ("F90", "F98", "Behavioral and emotional disorders with onset usually occurring in childhood and adolescence", "ADHD and childhood behavior", "G"),
+    ("F99", "F99", "Mental disorder, not otherwise specified", "Unspecified mental disorder", "F"),
+    ("Z55", "Z65", "Persons with potential health hazards related to socioeconomic and psychosocial circumstances", "Life circumstances: housing, money, family", "Z"),
 ]
 
 

@@ -44,7 +44,7 @@ button{touch-action:manipulation;-webkit-tap-highlight-color:transparent;transit
 #stage{position:relative;height:min(74vh,720px);min-height:440px;overflow:hidden}
 #stage canvas{display:block;position:absolute;inset:0;touch-action:pan-y;cursor:grab;outline-offset:-4px}
 #labs{position:absolute;inset:0;pointer-events:none}
-#labs b{position:absolute;left:0;top:0;font-size:13px;line-height:1.15;font-weight:700;white-space:nowrap;padding:2px 6px;border-radius:4px;background:var(--field);transition:opacity .2s}
+#labs b{position:absolute;left:0;top:0;font-size:13px;line-height:1.15;font-weight:700;white-space:nowrap;padding:3px 7px 3px 6px;border-radius:4px;background:var(--field);border-left:3px solid var(--c,var(--F));box-shadow:0 1px 3px rgb(0 0 0/.25);transition:opacity .2s}@media(min-width:1000px){#labs b{font-size:14px}}
 #ctl{position:absolute;right:max(4vw,12px);top:8px;display:grid;gap:6px}
 .view{position:relative}#side{display:grid;gap:12px;align-content:start;padding:12px max(4vw,16px) 0}
 @media(min-width:1000px){.view{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:20px;align-items:start;max-width:none;margin-inline:auto;padding-inline:max(3vw,16px)}#ctl{right:8px}#side{padding:8px 0;height:min(74vh,720px);min-height:440px;overflow:auto;overscroll-behavior:contain}}
@@ -86,7 +86,7 @@ button{touch-action:manipulation;-webkit-tap-highlight-color:transparent;transit
 <div id="mine" hidden><h2>My codes <span id="mn" class="mute"></span></h2><p class="mute">FY2027 ICD-10-CM, valid October 1, 2026 to September 30, 2027. Saved on this device only; nothing is sent anywhere.</p><ol id="ml"></ol><div class="tools"><button class="btn" id="mcopy" type="button">Copy my list</button><button class="btn" id="mprt" type="button">Print my cheat sheet</button></div></div></div></section>
 <style>
 .band{padding-block:clamp(32px,5vw,60px)}.two{display:grid;gap:40px;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
-#bars{margin-top:16px;display:grid}#bars button{display:grid;grid-template-columns:minmax(0,10.5em) minmax(0,1fr) 2.6em;gap:10px;align-items:center;min-height:44px;background:none;border:0;border-radius:6px;padding:0 4px;text-align:left;font-size:15px;line-height:1.2}#bars [aria-pressed=true]{background:var(--field)}@media(hover:hover) and (pointer:fine){#bars button:hover{background:var(--field)}}#bars i{display:flex;gap:2px;height:16px}#bars u{display:block;height:100%;background:var(--c)}#bars u:last-child{border-radius:0 4px 4px 0}#bars em{font-style:normal;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+#bars{margin-top:16px;display:grid}#bars button{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 2.6em;gap:10px;align-items:center;min-height:44px;background:none;border:0;border-radius:6px;padding:0 4px;text-align:left;font-size:15px;line-height:1.2}#bars [aria-pressed=true]{background:var(--field)}@media(hover:hover) and (pointer:fine){#bars button:hover{background:var(--field)}}#bars i{display:flex;gap:2px;height:16px}#bars u{display:block;height:100%;background:var(--c)}#bars u:last-child{border-radius:0 4px 4px 0}#bars em{font-style:normal;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
 dl{margin:16px 0 0}dl div{padding:12px 0;border-top:1px solid var(--line)}dt{font-weight:700}dd{margin:2px 0 0;color:var(--mute);font-size:15px}
 .num{display:flex;flex-wrap:wrap;gap:20px 36px;margin-bottom:32px}.num b{display:block;font-size:44px;line-height:1;font-weight:800;letter-spacing:-.02em}
 </style>
@@ -230,13 +230,18 @@ let base=[],dirty=1,th,ph=.98,zm=1,tth,tph=.98,tz=1,W=1,Hh=1;
 /* camera azimuth that puts a chapter at the front */
 const front=i=>mid[i]+Math.PI/2,near=(a,b)=>b+Math.round((a-b)/(Math.PI*2))*Math.PI*2;
 const home=front(top2[0])+Math.PI*.8;th=tth=home;
-const labs=C.map((c,i)=>{const b=document.createElement('b');b.textContent=c.s;$('labs').append(b);return b}),v=new THREE.Vector3();let lw=[];
+const labs=C.map((c,i)=>{const b=document.createElement('b');b.textContent=c.s;b.style.setProperty('--c',`var(--${c.k||'F'})`);$('labs').append(b);return b}),v=new THREE.Vector3();let lw=[];
 const size=()=>{W=st.clientWidth;Hh=st.clientHeight;R.setSize(W,Hh);cam.aspect=W/Hh;cam.updateProjectionMatrix();lw=labs.map(b=>[b.offsetWidth,b.offsetHeight]);rectsDirty=1;dirty=1};
 const draw=()=>{const fit=Math.max(edge*1.12/Math.tan(cam.fov*Math.PI/360)/cam.aspect,edge*1.0/Math.tan(cam.fov*Math.PI/360)),d=fit/zm+2;
 const ty=W<600?1.2:2.2;cam.position.set(d*Math.sin(ph)*Math.sin(th),ty+d*Math.cos(ph),d*Math.sin(ph)*Math.cos(th));cam.lookAt(0,ty,0);R.render(S,cam);
 if(rectsDirty){rectsDirty=0;const sr=st.getBoundingClientRect();base=[$('card'),$('ctl')].map(e=>e.getBoundingClientRect()).map(r=>[r.left-sr.left,r.top-sr.top,r.width,r.height])}const used=base.slice();
 const it=C.map((c,i)=>{const big=top2.includes(i),rr=big?rm-1.2:edge+.3;v.set(Math.cos(mid[i])*rr,big?Math.max(...c.f.map(f=>f[1].length))*H+.7:0,-Math.sin(mid[i])*rr);const z=v.distanceTo(cam.position),q=v.clone().project(cam);return{i,z,big,x:(q.x+1)/2*W,y:(1-q.y)/2*Hh}}).sort((a,b)=>(b.i===chap)-(a.i===chap)||b.big-a.big||a.z-b.z);
 const cut=it.map(o=>o.z).sort((a,b)=>a-b)[W<600?8:13];
+if(ICD){/* every group labelled on its own towers; a label slides up or down rather than vanish */
+const cen=C.map((c,i)=>{let x=0,z=0,y=0;c.f.forEach((f,fi)=>{const[r,t]=pos[i][fi];x+=r*Math.cos(t);z-=r*Math.sin(t);y+=f[1].length});return[x/c.f.length,y/c.f.length*H+.35,z/c.f.length]}),fr=b=>v.set(...cen[b]).project(cam);
+C.map((c,i)=>{const q=fr(i);return{i,x:(q.x+1)/2*W,y:(1-q.y)/2*Hh,big:top2.includes(i)}}).sort((a,b)=>(b.i===chap)-(a.i===chap)||b.big-a.big||a.y-b.y).forEach(o=>{const [w,h]=lw[o.i],x=Math.max(4,Math.min(W-w-4,o.x-w/2));let y=null;
+for(const d of [0,-1,1,-2,2,-3]){const t=o.y-h/2+d*(h+4);if(t>2&&t<Hh-h-2&&!used.some(u=>x<u[0]+u[2]+4&&x+w+4>u[0]&&t<u[1]+u[3]+3&&t+h+3>u[1])){y=t;break}}
+labs[o.i].style.opacity=y===null?0:1;if(y!==null){used.push([x,y,w,h]);labs[o.i].style.transform=`translate(${x}px,${y}px)`}});return}
 it.forEach(o=>{const [w,h]=lw[o.i],x=Math.max(4,Math.min(W-w-4,o.x-w/2)),y=o.y-h/2,ok=o.i===chap||(o.big||o.z<=cut||ph<.45)&&y>0&&y<Hh-h&&Math.abs(o.x-x-w/2)<w*(o.big?.9:W<600?.3:.6)&&!used.some(u=>x<u[0]+u[2]+4&&x+w+4>u[0]&&y<u[1]+u[3]+2&&y+h+2>u[1]);labs[o.i].style.opacity=ok?1:0;if(ok)used.push([x,y,w,h]);labs[o.i].style.transform=`translate(${x}px,${y}px)`})};
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;let spin=!still,vis=true;
 aim=i=>{spin=false;tth=near(tth,front(i))};
