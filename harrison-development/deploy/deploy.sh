@@ -10,7 +10,7 @@ cd "$(dirname "$0")/.."
 #    another session can never put an older page live again. Merge to main FIRST, then deploy.
 #    Every film must be yuv420p, or Windows/Mac/iPhone browsers show only the poster.
 git fetch -q origin main || { echo "REFUSED: could not reach origin/main to check this copy" >&2; exit 1; }
-PUB="index.html privacy.html robots.txt sitemap.xml llms.txt 75d77006bce773ecc8580a7eb1a9337f.txt css js assets deploy studies/cargo-ridge/index.html"
+PUB="index.html privacy.html robots.txt sitemap.xml llms.txt 75d77006bce773ecc8580a7eb1a9337f.txt css js assets deploy studies/cargo-ridge/index.html dx-city"
 if ! git diff --quiet origin/main -- $PUB || [ -n "$(git status --porcelain -- $PUB)" ]; then
   echo "REFUSED: harrison-development/ here differs from main. Merge it to main first (pull request), then deploy from a copy that matches main." >&2
   git diff --stat origin/main -- $PUB | tail -3 >&2; exit 1
@@ -30,6 +30,7 @@ DIST=$(mktemp -d)
 cp index.html privacy.html robots.txt sitemap.xml llms.txt 75d77006bce773ecc8580a7eb1a9337f.txt "$DIST"/
 cp -r css js assets "$DIST"/
 mkdir -p "$DIST/studies/cargo-ridge" && cp studies/cargo-ridge/index.html "$DIST/studies/cargo-ridge/"
+cp -r dx-city "$DIST"/   # Dx City, built by dsm-code-skyline/build.py --edition icd --hd
 rm -f "$DIST/assets/brand/og-source.html"
 # 2. Strip internal comments from the public config
 python3 -I - "$DIST/js/config.js" <<'PY'

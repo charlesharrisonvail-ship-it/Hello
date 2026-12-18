@@ -1,0 +1,990 @@
+﻿ICD-10-CM code,ICD-10-CM block,ICD-10-CM category,ICD-10-CM FY2027 title
+F01.50,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, unspecified severity","Vascular dementia, unspecified severity, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F01.511,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, unspecified severity","Vascular dementia, unspecified severity, with agitation"
+F01.518,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, unspecified severity","Vascular dementia, unspecified severity, with other behavioral disturbance"
+F01.52,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, unspecified severity","Vascular dementia, unspecified severity, with psychotic disturbance"
+F01.53,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, unspecified severity","Vascular dementia, unspecified severity, with mood disturbance"
+F01.54,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, unspecified severity","Vascular dementia, unspecified severity, with anxiety"
+F01.A0,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, mild","Vascular dementia, mild, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F01.A11,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, mild","Vascular dementia, mild, with agitation"
+F01.A18,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, mild","Vascular dementia, mild, with other behavioral disturbance"
+F01.A2,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, mild","Vascular dementia, mild, with psychotic disturbance"
+F01.A3,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, mild","Vascular dementia, mild, with mood disturbance"
+F01.A4,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, mild","Vascular dementia, mild, with anxiety"
+F01.B0,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, moderate","Vascular dementia, moderate, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F01.B11,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, moderate","Vascular dementia, moderate, with agitation"
+F01.B18,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, moderate","Vascular dementia, moderate, with other behavioral disturbance"
+F01.B2,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, moderate","Vascular dementia, moderate, with psychotic disturbance"
+F01.B3,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, moderate","Vascular dementia, moderate, with mood disturbance"
+F01.B4,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, moderate","Vascular dementia, moderate, with anxiety"
+F01.C0,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, severe","Vascular dementia, severe, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F01.C11,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, severe","Vascular dementia, severe, with agitation"
+F01.C18,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, severe","Vascular dementia, severe, with other behavioral disturbance"
+F01.C2,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, severe","Vascular dementia, severe, with psychotic disturbance"
+F01.C3,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, severe","Vascular dementia, severe, with mood disturbance"
+F01.C4,Mental disorders due to known physiological conditions (F01–F09),"Vascular dementia, severe","Vascular dementia, severe, with anxiety"
+F02.80,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, unspecified severity","Dementia in other diseases classified elsewhere, unspecified severity, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F02.811,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, unspecified severity","Dementia in other diseases classified elsewhere, unspecified severity, with agitation"
+F02.818,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, unspecified severity","Dementia in other diseases classified elsewhere, unspecified severity, with other behavioral disturbance"
+F02.82,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, unspecified severity","Dementia in other diseases classified elsewhere, unspecified severity, with psychotic disturbance"
+F02.83,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, unspecified severity","Dementia in other diseases classified elsewhere, unspecified severity, with mood disturbance"
+F02.84,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, unspecified severity","Dementia in other diseases classified elsewhere, unspecified severity, with anxiety"
+F02.A0,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, mild","Dementia in other diseases classified elsewhere, mild, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F02.A11,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, mild","Dementia in other diseases classified elsewhere, mild, with agitation"
+F02.A18,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, mild","Dementia in other diseases classified elsewhere, mild, with other behavioral disturbance"
+F02.A2,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, mild","Dementia in other diseases classified elsewhere, mild, with psychotic disturbance"
+F02.A3,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, mild","Dementia in other diseases classified elsewhere, mild, with mood disturbance"
+F02.A4,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, mild","Dementia in other diseases classified elsewhere, mild, with anxiety"
+F02.B0,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, moderate","Dementia in other diseases classified elsewhere, moderate, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F02.B11,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, moderate","Dementia in other diseases classified elsewhere, moderate, with agitation"
+F02.B18,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, moderate","Dementia in other diseases classified elsewhere, moderate, with other behavioral disturbance"
+F02.B2,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, moderate","Dementia in other diseases classified elsewhere, moderate, with psychotic disturbance"
+F02.B3,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, moderate","Dementia in other diseases classified elsewhere, moderate, with mood disturbance"
+F02.B4,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, moderate","Dementia in other diseases classified elsewhere, moderate, with anxiety"
+F02.C0,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, severe","Dementia in other diseases classified elsewhere, severe, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F02.C11,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, severe","Dementia in other diseases classified elsewhere, severe, with agitation"
+F02.C18,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, severe","Dementia in other diseases classified elsewhere, severe, with other behavioral disturbance"
+F02.C2,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, severe","Dementia in other diseases classified elsewhere, severe, with psychotic disturbance"
+F02.C3,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, severe","Dementia in other diseases classified elsewhere, severe, with mood disturbance"
+F02.C4,Mental disorders due to known physiological conditions (F01–F09),"Dementia in other diseases classified elsewhere, severe","Dementia in other diseases classified elsewhere, severe, with anxiety"
+F03.90,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, unspecified severity","Unspecified dementia, unspecified severity, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F03.911,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, unspecified severity","Unspecified dementia, unspecified severity, with agitation"
+F03.918,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, unspecified severity","Unspecified dementia, unspecified severity, with other behavioral disturbance"
+F03.92,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, unspecified severity","Unspecified dementia, unspecified severity, with psychotic disturbance"
+F03.93,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, unspecified severity","Unspecified dementia, unspecified severity, with mood disturbance"
+F03.94,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, unspecified severity","Unspecified dementia, unspecified severity, with anxiety"
+F03.A0,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, mild","Unspecified dementia, mild, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F03.A11,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, mild","Unspecified dementia, mild, with agitation"
+F03.A18,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, mild","Unspecified dementia, mild, with other behavioral disturbance"
+F03.A2,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, mild","Unspecified dementia, mild, with psychotic disturbance"
+F03.A3,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, mild","Unspecified dementia, mild, with mood disturbance"
+F03.A4,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, mild","Unspecified dementia, mild, with anxiety"
+F03.B0,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, moderate","Unspecified dementia, moderate, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F03.B11,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, moderate","Unspecified dementia, moderate, with agitation"
+F03.B18,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, moderate","Unspecified dementia, moderate, with other behavioral disturbance"
+F03.B2,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, moderate","Unspecified dementia, moderate, with psychotic disturbance"
+F03.B3,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, moderate","Unspecified dementia, moderate, with mood disturbance"
+F03.B4,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, moderate","Unspecified dementia, moderate, with anxiety"
+F03.C0,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, severe","Unspecified dementia, severe, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F03.C11,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, severe","Unspecified dementia, severe, with agitation"
+F03.C18,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, severe","Unspecified dementia, severe, with other behavioral disturbance"
+F03.C2,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, severe","Unspecified dementia, severe, with psychotic disturbance"
+F03.C3,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, severe","Unspecified dementia, severe, with mood disturbance"
+F03.C4,Mental disorders due to known physiological conditions (F01–F09),"Unspecified dementia, severe","Unspecified dementia, severe, with anxiety"
+F04,Mental disorders due to known physiological conditions (F01–F09),Amnestic disorder due to known physiological condition,Amnestic disorder due to known physiological condition
+F05,Mental disorders due to known physiological conditions (F01–F09),Delirium due to known physiological condition,Delirium due to known physiological condition
+F06.0,Mental disorders due to known physiological conditions (F01–F09),Other mental disorders due to known physiological condition,Psychotic disorder with hallucinations due to known physiological condition
+F06.1,Mental disorders due to known physiological conditions (F01–F09),Other mental disorders due to known physiological condition,Catatonic disorder due to known physiological condition
+F06.2,Mental disorders due to known physiological conditions (F01–F09),Other mental disorders due to known physiological condition,Psychotic disorder with delusions due to known physiological condition
+F06.4,Mental disorders due to known physiological conditions (F01–F09),Other mental disorders due to known physiological condition,Anxiety disorder due to known physiological condition
+F06.8,Mental disorders due to known physiological conditions (F01–F09),Other mental disorders due to known physiological condition,Other specified mental disorders due to known physiological condition
+F06.30,Mental disorders due to known physiological conditions (F01–F09),Mood disorder due to known physiological condition,"Mood disorder due to known physiological condition, unspecified"
+F06.31,Mental disorders due to known physiological conditions (F01–F09),Mood disorder due to known physiological condition,Mood disorder due to known physiological condition with depressive features
+F06.32,Mental disorders due to known physiological conditions (F01–F09),Mood disorder due to known physiological condition,Mood disorder due to known physiological condition with major depressive-like episode
+F06.33,Mental disorders due to known physiological conditions (F01–F09),Mood disorder due to known physiological condition,Mood disorder due to known physiological condition with manic features
+F06.34,Mental disorders due to known physiological conditions (F01–F09),Mood disorder due to known physiological condition,Mood disorder due to known physiological condition with mixed features
+F06.70,Mental disorders due to known physiological conditions (F01–F09),Mild neurocognitive disorder due to known physiological condition,Mild neurocognitive disorder due to known physiological condition without behavioral disturbance
+F06.71,Mental disorders due to known physiological conditions (F01–F09),Mild neurocognitive disorder due to known physiological condition,Mild neurocognitive disorder due to known physiological condition with behavioral disturbance
+F07.0,Mental disorders due to known physiological conditions (F01–F09),Personality and behavioral disorders due to known physiological condition,Personality change due to known physiological condition
+F07.9,Mental disorders due to known physiological conditions (F01–F09),Personality and behavioral disorders due to known physiological condition,Unspecified personality and behavioral disorder due to known physiological condition
+F07.81,Mental disorders due to known physiological conditions (F01–F09),Other personality and behavioral disorders due to known physiological condition,Postconcussional syndrome
+F07.89,Mental disorders due to known physiological conditions (F01–F09),Other personality and behavioral disorders due to known physiological condition,Other personality and behavioral disorders due to known physiological condition
+F09,Mental disorders due to known physiological conditions (F01–F09),Unspecified mental disorder due to known physiological condition,Unspecified mental disorder due to known physiological condition
+F10.10,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,"Alcohol abuse, uncomplicated"
+F10.11,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,"Alcohol abuse, in remission"
+F10.120,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,"Alcohol abuse with intoxication, uncomplicated"
+F10.121,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,Alcohol abuse with intoxication delirium
+F10.129,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,"Alcohol abuse with intoxication, unspecified"
+F10.130,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,"Alcohol abuse with withdrawal, uncomplicated"
+F10.131,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,Alcohol abuse with withdrawal delirium
+F10.132,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,Alcohol abuse with withdrawal with perceptual disturbance
+F10.139,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,"Alcohol abuse with withdrawal, unspecified"
+F10.14,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,Alcohol abuse with alcohol-induced mood disorder
+F10.150,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,Alcohol abuse with alcohol-induced psychotic disorder with delusions
+F10.151,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,Alcohol abuse with alcohol-induced psychotic disorder with hallucinations
+F10.159,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,"Alcohol abuse with alcohol-induced psychotic disorder, unspecified"
+F10.180,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,Alcohol abuse with alcohol-induced anxiety disorder
+F10.181,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,Alcohol abuse with alcohol-induced sexual dysfunction
+F10.182,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,Alcohol abuse with alcohol-induced sleep disorder
+F10.188,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,Alcohol abuse with other alcohol-induced disorder
+F10.19,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol abuse,Alcohol abuse with unspecified alcohol-induced disorder
+F10.20,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,"Alcohol dependence, uncomplicated"
+F10.21,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,"Alcohol dependence, in remission"
+F10.220,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,"Alcohol dependence with intoxication, uncomplicated"
+F10.221,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,Alcohol dependence with intoxication delirium
+F10.229,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,"Alcohol dependence with intoxication, unspecified"
+F10.230,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,"Alcohol dependence with withdrawal, uncomplicated"
+F10.231,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,Alcohol dependence with withdrawal delirium
+F10.232,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,Alcohol dependence with withdrawal with perceptual disturbance
+F10.239,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,"Alcohol dependence with withdrawal, unspecified"
+F10.24,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,Alcohol dependence with alcohol-induced mood disorder
+F10.250,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,Alcohol dependence with alcohol-induced psychotic disorder with delusions
+F10.251,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,Alcohol dependence with alcohol-induced psychotic disorder with hallucinations
+F10.259,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,"Alcohol dependence with alcohol-induced psychotic disorder, unspecified"
+F10.26,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,Alcohol dependence with alcohol-induced persisting amnestic disorder
+F10.27,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,Alcohol dependence with alcohol-induced persisting dementia
+F10.280,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,Alcohol dependence with alcohol-induced anxiety disorder
+F10.281,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,Alcohol dependence with alcohol-induced sexual dysfunction
+F10.282,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,Alcohol dependence with alcohol-induced sleep disorder
+F10.288,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,Alcohol dependence with other alcohol-induced disorder
+F10.29,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Alcohol dependence,Alcohol dependence with unspecified alcohol-induced disorder
+F10.90,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified, uncomplicated"
+F10.91,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified, in remission"
+F10.920,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with intoxication, uncomplicated"
+F10.921,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with intoxication delirium"
+F10.929,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with intoxication, unspecified"
+F10.930,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with withdrawal, uncomplicated"
+F10.931,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with withdrawal delirium"
+F10.932,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with withdrawal with perceptual disturbance"
+F10.939,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with withdrawal, unspecified"
+F10.94,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with alcohol-induced mood disorder"
+F10.950,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with alcohol-induced psychotic disorder with delusions"
+F10.951,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with alcohol-induced psychotic disorder with hallucinations"
+F10.959,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with alcohol-induced psychotic disorder, unspecified"
+F10.96,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with alcohol-induced persisting amnestic disorder"
+F10.97,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with alcohol-induced persisting dementia"
+F10.980,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with alcohol-induced anxiety disorder"
+F10.981,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with alcohol-induced sexual dysfunction"
+F10.982,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with alcohol-induced sleep disorder"
+F10.988,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with other alcohol-induced disorder"
+F10.99,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Alcohol use, unspecified","Alcohol use, unspecified with unspecified alcohol-induced disorder"
+F11.10,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid abuse,"Opioid abuse, uncomplicated"
+F11.11,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid abuse,"Opioid abuse, in remission"
+F11.120,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid abuse,"Opioid abuse with intoxication, uncomplicated"
+F11.121,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid abuse,Opioid abuse with intoxication delirium
+F11.122,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid abuse,Opioid abuse with intoxication with perceptual disturbance
+F11.129,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid abuse,"Opioid abuse with intoxication, unspecified"
+F11.13,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid abuse,Opioid abuse with withdrawal
+F11.14,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid abuse,Opioid abuse with opioid-induced mood disorder
+F11.150,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid abuse,Opioid abuse with opioid-induced psychotic disorder with delusions
+F11.151,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid abuse,Opioid abuse with opioid-induced psychotic disorder with hallucinations
+F11.159,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid abuse,"Opioid abuse with opioid-induced psychotic disorder, unspecified"
+F11.181,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid abuse,Opioid abuse with opioid-induced sexual dysfunction
+F11.182,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid abuse,Opioid abuse with opioid-induced sleep disorder
+F11.188,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid abuse,Opioid abuse with other opioid-induced disorder
+F11.19,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid abuse,Opioid abuse with unspecified opioid-induced disorder
+F11.20,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid dependence,"Opioid dependence, uncomplicated"
+F11.21,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid dependence,"Opioid dependence, in remission"
+F11.220,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid dependence,"Opioid dependence with intoxication, uncomplicated"
+F11.221,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid dependence,Opioid dependence with intoxication delirium
+F11.222,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid dependence,Opioid dependence with intoxication with perceptual disturbance
+F11.229,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid dependence,"Opioid dependence with intoxication, unspecified"
+F11.23,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid dependence,Opioid dependence with withdrawal
+F11.24,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid dependence,Opioid dependence with opioid-induced mood disorder
+F11.250,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid dependence,Opioid dependence with opioid-induced psychotic disorder with delusions
+F11.251,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid dependence,Opioid dependence with opioid-induced psychotic disorder with hallucinations
+F11.259,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid dependence,"Opioid dependence with opioid-induced psychotic disorder, unspecified"
+F11.281,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid dependence,Opioid dependence with opioid-induced sexual dysfunction
+F11.282,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid dependence,Opioid dependence with opioid-induced sleep disorder
+F11.288,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid dependence,Opioid dependence with other opioid-induced disorder
+F11.29,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Opioid dependence,Opioid dependence with unspecified opioid-induced disorder
+F11.90,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Opioid use, unspecified","Opioid use, unspecified, uncomplicated"
+F11.91,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Opioid use, unspecified","Opioid use, unspecified, in remission"
+F11.920,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Opioid use, unspecified","Opioid use, unspecified with intoxication, uncomplicated"
+F11.921,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Opioid use, unspecified","Opioid use, unspecified with intoxication delirium"
+F11.922,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Opioid use, unspecified","Opioid use, unspecified with intoxication with perceptual disturbance"
+F11.929,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Opioid use, unspecified","Opioid use, unspecified with intoxication, unspecified"
+F11.93,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Opioid use, unspecified","Opioid use, unspecified with withdrawal"
+F11.94,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Opioid use, unspecified","Opioid use, unspecified with opioid-induced mood disorder"
+F11.950,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Opioid use, unspecified","Opioid use, unspecified with opioid-induced psychotic disorder with delusions"
+F11.951,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Opioid use, unspecified","Opioid use, unspecified with opioid-induced psychotic disorder with hallucinations"
+F11.959,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Opioid use, unspecified","Opioid use, unspecified with opioid-induced psychotic disorder, unspecified"
+F11.981,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Opioid use, unspecified","Opioid use, unspecified with opioid-induced sexual dysfunction"
+F11.982,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Opioid use, unspecified","Opioid use, unspecified with opioid-induced sleep disorder"
+F11.988,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Opioid use, unspecified","Opioid use, unspecified with other opioid-induced disorder"
+F11.99,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Opioid use, unspecified","Opioid use, unspecified with unspecified opioid-induced disorder"
+F12.10,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis abuse,"Cannabis abuse, uncomplicated"
+F12.11,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis abuse,"Cannabis abuse, in remission"
+F12.120,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis abuse,"Cannabis abuse with intoxication, uncomplicated"
+F12.121,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis abuse,Cannabis abuse with intoxication delirium
+F12.122,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis abuse,Cannabis abuse with intoxication with perceptual disturbance
+F12.129,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis abuse,"Cannabis abuse with intoxication, unspecified"
+F12.13,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis abuse,Cannabis abuse with withdrawal
+F12.150,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis abuse,Cannabis abuse with psychotic disorder with delusions
+F12.151,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis abuse,Cannabis abuse with psychotic disorder with hallucinations
+F12.159,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis abuse,"Cannabis abuse with psychotic disorder, unspecified"
+F12.180,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis abuse,Cannabis abuse with cannabis-induced anxiety disorder
+F12.188,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis abuse,Cannabis abuse with other cannabis-induced disorder
+F12.19,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis abuse,Cannabis abuse with unspecified cannabis-induced disorder
+F12.20,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis dependence,"Cannabis dependence, uncomplicated"
+F12.21,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis dependence,"Cannabis dependence, in remission"
+F12.220,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis dependence,"Cannabis dependence with intoxication, uncomplicated"
+F12.221,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis dependence,Cannabis dependence with intoxication delirium
+F12.222,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis dependence,Cannabis dependence with intoxication with perceptual disturbance
+F12.229,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis dependence,"Cannabis dependence with intoxication, unspecified"
+F12.23,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis dependence,Cannabis dependence with withdrawal
+F12.250,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis dependence,Cannabis dependence with psychotic disorder with delusions
+F12.251,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis dependence,Cannabis dependence with psychotic disorder with hallucinations
+F12.259,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis dependence,"Cannabis dependence with psychotic disorder, unspecified"
+F12.280,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis dependence,Cannabis dependence with cannabis-induced anxiety disorder
+F12.288,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis dependence,Cannabis dependence with other cannabis-induced disorder
+F12.29,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cannabis dependence,Cannabis dependence with unspecified cannabis-induced disorder
+F12.90,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cannabis use, unspecified","Cannabis use, unspecified, uncomplicated"
+F12.91,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cannabis use, unspecified","Cannabis use, unspecified, in remission"
+F12.920,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cannabis use, unspecified","Cannabis use, unspecified with intoxication, uncomplicated"
+F12.921,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cannabis use, unspecified","Cannabis use, unspecified with intoxication delirium"
+F12.922,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cannabis use, unspecified","Cannabis use, unspecified with intoxication with perceptual disturbance"
+F12.929,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cannabis use, unspecified","Cannabis use, unspecified with intoxication, unspecified"
+F12.93,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cannabis use, unspecified","Cannabis use, unspecified with withdrawal"
+F12.950,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cannabis use, unspecified","Cannabis use, unspecified with psychotic disorder with delusions"
+F12.951,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cannabis use, unspecified","Cannabis use, unspecified with psychotic disorder with hallucinations"
+F12.959,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cannabis use, unspecified","Cannabis use, unspecified with psychotic disorder, unspecified"
+F12.980,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cannabis use, unspecified","Cannabis use, unspecified with anxiety disorder"
+F12.988,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cannabis use, unspecified","Cannabis use, unspecified with other cannabis-induced disorder"
+F12.99,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cannabis use, unspecified","Cannabis use, unspecified with unspecified cannabis-induced disorder"
+F13.10,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse, uncomplicated"
+F13.11,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse, in remission"
+F13.120,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse with intoxication, uncomplicated"
+F13.121,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse with intoxication delirium"
+F13.129,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse with intoxication, unspecified"
+F13.130,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse with withdrawal, uncomplicated"
+F13.131,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse with withdrawal delirium"
+F13.132,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse with withdrawal with perceptual disturbance"
+F13.139,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse with withdrawal, unspecified"
+F13.14,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced mood disorder"
+F13.150,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced psychotic disorder with delusions"
+F13.151,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced psychotic disorder with hallucinations"
+F13.159,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced psychotic disorder, unspecified"
+F13.180,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced anxiety disorder"
+F13.181,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced sexual dysfunction"
+F13.182,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced sleep disorder"
+F13.188,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse with other sedative, hypnotic or anxiolytic-induced disorder"
+F13.19,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related abuse","Sedative, hypnotic or anxiolytic abuse with unspecified sedative, hypnotic or anxiolytic-induced disorder"
+F13.20,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence, uncomplicated"
+F13.21,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence, in remission"
+F13.220,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with intoxication, uncomplicated"
+F13.221,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with intoxication delirium"
+F13.229,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with intoxication, unspecified"
+F13.230,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with withdrawal, uncomplicated"
+F13.231,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with withdrawal delirium"
+F13.232,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with withdrawal with perceptual disturbance"
+F13.239,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with withdrawal, unspecified"
+F13.24,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced mood disorder"
+F13.250,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced psychotic disorder with delusions"
+F13.251,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced psychotic disorder with hallucinations"
+F13.259,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced psychotic disorder, unspecified"
+F13.26,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced persisting amnestic disorder"
+F13.27,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced persisting dementia"
+F13.280,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced anxiety disorder"
+F13.281,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced sexual dysfunction"
+F13.282,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced sleep disorder"
+F13.288,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with other sedative, hypnotic or anxiolytic-induced disorder"
+F13.29,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related dependence","Sedative, hypnotic or anxiolytic dependence with unspecified sedative, hypnotic or anxiolytic-induced disorder"
+F13.90,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic, or anxiolytic use, unspecified, uncomplicated"
+F13.91,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified, in remission"
+F13.920,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with intoxication, uncomplicated"
+F13.921,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with intoxication delirium"
+F13.929,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with intoxication, unspecified"
+F13.930,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with withdrawal, uncomplicated"
+F13.931,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with withdrawal delirium"
+F13.932,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with withdrawal with perceptual disturbances"
+F13.939,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with withdrawal, unspecified"
+F13.94,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced mood disorder"
+F13.950,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced psychotic disorder with delusions"
+F13.951,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced psychotic disorder with hallucinations"
+F13.959,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced psychotic disorder, unspecified"
+F13.96,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced persisting amnestic disorder"
+F13.97,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced persisting dementia"
+F13.980,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced anxiety disorder"
+F13.981,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced sexual dysfunction"
+F13.982,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced sleep disorder"
+F13.988,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with other sedative, hypnotic or anxiolytic-induced disorder"
+F13.99,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Sedative, hypnotic or anxiolytic-related use, unspecified","Sedative, hypnotic or anxiolytic use, unspecified with unspecified sedative, hypnotic or anxiolytic-induced disorder"
+F14.10,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine abuse,"Cocaine abuse, uncomplicated"
+F14.11,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine abuse,"Cocaine abuse, in remission"
+F14.120,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine abuse,"Cocaine abuse with intoxication, uncomplicated"
+F14.121,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine abuse,Cocaine abuse with intoxication with delirium
+F14.122,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine abuse,Cocaine abuse with intoxication with perceptual disturbance
+F14.129,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine abuse,"Cocaine abuse with intoxication, unspecified"
+F14.13,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine abuse,"Cocaine abuse, unspecified with withdrawal"
+F14.14,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine abuse,Cocaine abuse with cocaine-induced mood disorder
+F14.150,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine abuse,Cocaine abuse with cocaine-induced psychotic disorder with delusions
+F14.151,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine abuse,Cocaine abuse with cocaine-induced psychotic disorder with hallucinations
+F14.159,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine abuse,"Cocaine abuse with cocaine-induced psychotic disorder, unspecified"
+F14.180,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine abuse,Cocaine abuse with cocaine-induced anxiety disorder
+F14.181,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine abuse,Cocaine abuse with cocaine-induced sexual dysfunction
+F14.182,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine abuse,Cocaine abuse with cocaine-induced sleep disorder
+F14.188,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine abuse,Cocaine abuse with other cocaine-induced disorder
+F14.19,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine abuse,Cocaine abuse with unspecified cocaine-induced disorder
+F14.20,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine dependence,"Cocaine dependence, uncomplicated"
+F14.21,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine dependence,"Cocaine dependence, in remission"
+F14.220,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine dependence,"Cocaine dependence with intoxication, uncomplicated"
+F14.221,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine dependence,Cocaine dependence with intoxication delirium
+F14.222,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine dependence,Cocaine dependence with intoxication with perceptual disturbance
+F14.229,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine dependence,"Cocaine dependence with intoxication, unspecified"
+F14.23,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine dependence,Cocaine dependence with withdrawal
+F14.24,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine dependence,Cocaine dependence with cocaine-induced mood disorder
+F14.250,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine dependence,Cocaine dependence with cocaine-induced psychotic disorder with delusions
+F14.251,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine dependence,Cocaine dependence with cocaine-induced psychotic disorder with hallucinations
+F14.259,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine dependence,"Cocaine dependence with cocaine-induced psychotic disorder, unspecified"
+F14.280,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine dependence,Cocaine dependence with cocaine-induced anxiety disorder
+F14.281,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine dependence,Cocaine dependence with cocaine-induced sexual dysfunction
+F14.282,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine dependence,Cocaine dependence with cocaine-induced sleep disorder
+F14.288,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine dependence,Cocaine dependence with other cocaine-induced disorder
+F14.29,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Cocaine dependence,Cocaine dependence with unspecified cocaine-induced disorder
+F14.90,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cocaine use, unspecified","Cocaine use, unspecified, uncomplicated"
+F14.91,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cocaine use, unspecified","Cocaine use, unspecified, in remission"
+F14.920,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cocaine use, unspecified","Cocaine use, unspecified with intoxication, uncomplicated"
+F14.921,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cocaine use, unspecified","Cocaine use, unspecified with intoxication delirium"
+F14.922,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cocaine use, unspecified","Cocaine use, unspecified with intoxication with perceptual disturbance"
+F14.929,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cocaine use, unspecified","Cocaine use, unspecified with intoxication, unspecified"
+F14.93,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cocaine use, unspecified","Cocaine use, unspecified with withdrawal"
+F14.94,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cocaine use, unspecified","Cocaine use, unspecified with cocaine-induced mood disorder"
+F14.950,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cocaine use, unspecified","Cocaine use, unspecified with cocaine-induced psychotic disorder with delusions"
+F14.951,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cocaine use, unspecified","Cocaine use, unspecified with cocaine-induced psychotic disorder with hallucinations"
+F14.959,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cocaine use, unspecified","Cocaine use, unspecified with cocaine-induced psychotic disorder, unspecified"
+F14.980,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cocaine use, unspecified","Cocaine use, unspecified with cocaine-induced anxiety disorder"
+F14.981,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cocaine use, unspecified","Cocaine use, unspecified with cocaine-induced sexual dysfunction"
+F14.982,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cocaine use, unspecified","Cocaine use, unspecified with cocaine-induced sleep disorder"
+F14.988,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cocaine use, unspecified","Cocaine use, unspecified with other cocaine-induced disorder"
+F14.99,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Cocaine use, unspecified","Cocaine use, unspecified with unspecified cocaine-induced disorder"
+F15.10,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant abuse,"Other stimulant abuse, uncomplicated"
+F15.11,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant abuse,"Other stimulant abuse, in remission"
+F15.120,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant abuse,"Other stimulant abuse with intoxication, uncomplicated"
+F15.121,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant abuse,Other stimulant abuse with intoxication delirium
+F15.122,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant abuse,Other stimulant abuse with intoxication with perceptual disturbance
+F15.129,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant abuse,"Other stimulant abuse with intoxication, unspecified"
+F15.13,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant abuse,Other stimulant abuse with withdrawal
+F15.14,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant abuse,Other stimulant abuse with stimulant-induced mood disorder
+F15.150,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant abuse,Other stimulant abuse with stimulant-induced psychotic disorder with delusions
+F15.151,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant abuse,Other stimulant abuse with stimulant-induced psychotic disorder with hallucinations
+F15.159,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant abuse,"Other stimulant abuse with stimulant-induced psychotic disorder, unspecified"
+F15.180,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant abuse,Other stimulant abuse with stimulant-induced anxiety disorder
+F15.181,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant abuse,Other stimulant abuse with stimulant-induced sexual dysfunction
+F15.182,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant abuse,Other stimulant abuse with stimulant-induced sleep disorder
+F15.188,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant abuse,Other stimulant abuse with other stimulant-induced disorder
+F15.19,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant abuse,Other stimulant abuse with unspecified stimulant-induced disorder
+F15.20,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant dependence,"Other stimulant dependence, uncomplicated"
+F15.21,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant dependence,"Other stimulant dependence, in remission"
+F15.220,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant dependence,"Other stimulant dependence with intoxication, uncomplicated"
+F15.221,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant dependence,Other stimulant dependence with intoxication delirium
+F15.222,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant dependence,Other stimulant dependence with intoxication with perceptual disturbance
+F15.229,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant dependence,"Other stimulant dependence with intoxication, unspecified"
+F15.23,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant dependence,Other stimulant dependence with withdrawal
+F15.24,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant dependence,Other stimulant dependence with stimulant-induced mood disorder
+F15.250,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant dependence,Other stimulant dependence with stimulant-induced psychotic disorder with delusions
+F15.251,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant dependence,Other stimulant dependence with stimulant-induced psychotic disorder with hallucinations
+F15.259,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant dependence,"Other stimulant dependence with stimulant-induced psychotic disorder, unspecified"
+F15.280,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant dependence,Other stimulant dependence with stimulant-induced anxiety disorder
+F15.281,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant dependence,Other stimulant dependence with stimulant-induced sexual dysfunction
+F15.282,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant dependence,Other stimulant dependence with stimulant-induced sleep disorder
+F15.288,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant dependence,Other stimulant dependence with other stimulant-induced disorder
+F15.29,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other stimulant dependence,Other stimulant dependence with unspecified stimulant-induced disorder
+F15.90,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other stimulant use, unspecified","Other stimulant use, unspecified, uncomplicated"
+F15.91,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other stimulant use, unspecified","Other stimulant use, unspecified, in remission"
+F15.920,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other stimulant use, unspecified","Other stimulant use, unspecified with intoxication, uncomplicated"
+F15.921,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other stimulant use, unspecified","Other stimulant use, unspecified with intoxication delirium"
+F15.922,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other stimulant use, unspecified","Other stimulant use, unspecified with intoxication with perceptual disturbance"
+F15.929,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other stimulant use, unspecified","Other stimulant use, unspecified with intoxication, unspecified"
+F15.93,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other stimulant use, unspecified","Other stimulant use, unspecified with withdrawal"
+F15.94,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other stimulant use, unspecified","Other stimulant use, unspecified with stimulant-induced mood disorder"
+F15.950,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other stimulant use, unspecified","Other stimulant use, unspecified with stimulant-induced psychotic disorder with delusions"
+F15.951,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other stimulant use, unspecified","Other stimulant use, unspecified with stimulant-induced psychotic disorder with hallucinations"
+F15.959,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other stimulant use, unspecified","Other stimulant use, unspecified with stimulant-induced psychotic disorder, unspecified"
+F15.980,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other stimulant use, unspecified","Other stimulant use, unspecified with stimulant-induced anxiety disorder"
+F15.981,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other stimulant use, unspecified","Other stimulant use, unspecified with stimulant-induced sexual dysfunction"
+F15.982,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other stimulant use, unspecified","Other stimulant use, unspecified with stimulant-induced sleep disorder"
+F15.988,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other stimulant use, unspecified","Other stimulant use, unspecified with other stimulant-induced disorder"
+F15.99,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other stimulant use, unspecified","Other stimulant use, unspecified with unspecified stimulant-induced disorder"
+F16.10,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen abuse,"Hallucinogen abuse, uncomplicated"
+F16.11,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen abuse,"Hallucinogen abuse, in remission"
+F16.120,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen abuse,"Hallucinogen abuse with intoxication, uncomplicated"
+F16.121,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen abuse,Hallucinogen abuse with intoxication with delirium
+F16.122,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen abuse,Hallucinogen abuse with intoxication with perceptual disturbance
+F16.129,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen abuse,"Hallucinogen abuse with intoxication, unspecified"
+F16.14,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen abuse,Hallucinogen abuse with hallucinogen-induced mood disorder
+F16.150,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen abuse,Hallucinogen abuse with hallucinogen-induced psychotic disorder with delusions
+F16.151,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen abuse,Hallucinogen abuse with hallucinogen-induced psychotic disorder with hallucinations
+F16.159,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen abuse,"Hallucinogen abuse with hallucinogen-induced psychotic disorder, unspecified"
+F16.180,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen abuse,Hallucinogen abuse with hallucinogen-induced anxiety disorder
+F16.183,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen abuse,Hallucinogen abuse with hallucinogen persisting perception disorder (flashbacks)
+F16.188,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen abuse,Hallucinogen abuse with other hallucinogen-induced disorder
+F16.19,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen abuse,Hallucinogen abuse with unspecified hallucinogen-induced disorder
+F16.20,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen dependence,"Hallucinogen dependence, uncomplicated"
+F16.21,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen dependence,"Hallucinogen dependence, in remission"
+F16.220,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen dependence,"Hallucinogen dependence with intoxication, uncomplicated"
+F16.221,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen dependence,Hallucinogen dependence with intoxication with delirium
+F16.229,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen dependence,"Hallucinogen dependence with intoxication, unspecified"
+F16.24,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen dependence,Hallucinogen dependence with hallucinogen-induced mood disorder
+F16.250,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen dependence,Hallucinogen dependence with hallucinogen-induced psychotic disorder with delusions
+F16.251,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen dependence,Hallucinogen dependence with hallucinogen-induced psychotic disorder with hallucinations
+F16.259,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen dependence,"Hallucinogen dependence with hallucinogen-induced psychotic disorder, unspecified"
+F16.280,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen dependence,Hallucinogen dependence with hallucinogen-induced anxiety disorder
+F16.283,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen dependence,Hallucinogen dependence with hallucinogen persisting perception disorder (flashbacks)
+F16.288,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen dependence,Hallucinogen dependence with other hallucinogen-induced disorder
+F16.29,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Hallucinogen dependence,Hallucinogen dependence with unspecified hallucinogen-induced disorder
+F16.90,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Hallucinogen use, unspecified","Hallucinogen use, unspecified, uncomplicated"
+F16.91,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Hallucinogen use, unspecified","Hallucinogen use, unspecified, in remission"
+F16.920,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Hallucinogen use, unspecified","Hallucinogen use, unspecified with intoxication, uncomplicated"
+F16.921,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Hallucinogen use, unspecified","Hallucinogen use, unspecified with intoxication with delirium"
+F16.929,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Hallucinogen use, unspecified","Hallucinogen use, unspecified with intoxication, unspecified"
+F16.94,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Hallucinogen use, unspecified","Hallucinogen use, unspecified with hallucinogen-induced mood disorder"
+F16.950,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Hallucinogen use, unspecified","Hallucinogen use, unspecified with hallucinogen-induced psychotic disorder with delusions"
+F16.951,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Hallucinogen use, unspecified","Hallucinogen use, unspecified with hallucinogen-induced psychotic disorder with hallucinations"
+F16.959,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Hallucinogen use, unspecified","Hallucinogen use, unspecified with hallucinogen-induced psychotic disorder, unspecified"
+F16.980,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Hallucinogen use, unspecified","Hallucinogen use, unspecified with hallucinogen-induced anxiety disorder"
+F16.983,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Hallucinogen use, unspecified","Hallucinogen use, unspecified with hallucinogen persisting perception disorder (flashbacks)"
+F16.988,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Hallucinogen use, unspecified","Hallucinogen use, unspecified with other hallucinogen-induced disorder"
+F16.99,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Hallucinogen use, unspecified","Hallucinogen use, unspecified with unspecified hallucinogen-induced disorder"
+F17.200,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, unspecified, uncomplicated"
+F17.201,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, unspecified, in remission"
+F17.203,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence unspecified, with withdrawal"
+F17.208,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, unspecified, with other nicotine-induced disorders"
+F17.209,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, unspecified, with unspecified nicotine-induced disorders"
+F17.210,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, cigarettes, uncomplicated"
+F17.211,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, cigarettes, in remission"
+F17.213,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, cigarettes, with withdrawal"
+F17.218,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, cigarettes, with other nicotine-induced disorders"
+F17.219,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, cigarettes, with unspecified nicotine-induced disorders"
+F17.220,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, chewing tobacco, uncomplicated"
+F17.221,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, chewing tobacco, in remission"
+F17.223,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, chewing tobacco, with withdrawal"
+F17.228,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, chewing tobacco, with other nicotine-induced disorders"
+F17.229,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, chewing tobacco, with unspecified nicotine-induced disorders"
+F17.290,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, other tobacco product, uncomplicated"
+F17.291,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, other tobacco product, in remission"
+F17.293,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, other tobacco product, with withdrawal"
+F17.298,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, other tobacco product, with other nicotine-induced disorders"
+F17.299,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Nicotine dependence,"Nicotine dependence, other tobacco product, with unspecified nicotine-induced disorders"
+F18.10,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant abuse,"Inhalant abuse, uncomplicated"
+F18.11,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant abuse,"Inhalant abuse, in remission"
+F18.120,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant abuse,"Inhalant abuse with intoxication, uncomplicated"
+F18.121,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant abuse,Inhalant abuse with intoxication delirium
+F18.129,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant abuse,"Inhalant abuse with intoxication, unspecified"
+F18.14,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant abuse,Inhalant abuse with inhalant-induced mood disorder
+F18.150,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant abuse,Inhalant abuse with inhalant-induced psychotic disorder with delusions
+F18.151,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant abuse,Inhalant abuse with inhalant-induced psychotic disorder with hallucinations
+F18.159,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant abuse,"Inhalant abuse with inhalant-induced psychotic disorder, unspecified"
+F18.17,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant abuse,Inhalant abuse with inhalant-induced dementia
+F18.180,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant abuse,Inhalant abuse with inhalant-induced anxiety disorder
+F18.188,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant abuse,Inhalant abuse with other inhalant-induced disorder
+F18.19,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant abuse,Inhalant abuse with unspecified inhalant-induced disorder
+F18.20,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant dependence,"Inhalant dependence, uncomplicated"
+F18.21,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant dependence,"Inhalant dependence, in remission"
+F18.220,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant dependence,"Inhalant dependence with intoxication, uncomplicated"
+F18.221,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant dependence,Inhalant dependence with intoxication delirium
+F18.229,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant dependence,"Inhalant dependence with intoxication, unspecified"
+F18.24,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant dependence,Inhalant dependence with inhalant-induced mood disorder
+F18.250,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant dependence,Inhalant dependence with inhalant-induced psychotic disorder with delusions
+F18.251,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant dependence,Inhalant dependence with inhalant-induced psychotic disorder with hallucinations
+F18.259,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant dependence,"Inhalant dependence with inhalant-induced psychotic disorder, unspecified"
+F18.27,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant dependence,Inhalant dependence with inhalant-induced dementia
+F18.280,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant dependence,Inhalant dependence with inhalant-induced anxiety disorder
+F18.288,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant dependence,Inhalant dependence with other inhalant-induced disorder
+F18.29,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Inhalant dependence,Inhalant dependence with unspecified inhalant-induced disorder
+F18.90,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Inhalant use, unspecified","Inhalant use, unspecified, uncomplicated"
+F18.91,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Inhalant use, unspecified","Inhalant use, unspecified, in remission"
+F18.920,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Inhalant use, unspecified","Inhalant use, unspecified with intoxication, uncomplicated"
+F18.921,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Inhalant use, unspecified","Inhalant use, unspecified with intoxication with delirium"
+F18.929,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Inhalant use, unspecified","Inhalant use, unspecified with intoxication, unspecified"
+F18.94,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Inhalant use, unspecified","Inhalant use, unspecified with inhalant-induced mood disorder"
+F18.950,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Inhalant use, unspecified","Inhalant use, unspecified with inhalant-induced psychotic disorder with delusions"
+F18.951,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Inhalant use, unspecified","Inhalant use, unspecified with inhalant-induced psychotic disorder with hallucinations"
+F18.959,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Inhalant use, unspecified","Inhalant use, unspecified with inhalant-induced psychotic disorder, unspecified"
+F18.97,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Inhalant use, unspecified","Inhalant use, unspecified with inhalant-induced persisting dementia"
+F18.980,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Inhalant use, unspecified","Inhalant use, unspecified with inhalant-induced anxiety disorder"
+F18.988,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Inhalant use, unspecified","Inhalant use, unspecified with other inhalant-induced disorder"
+F18.99,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Inhalant use, unspecified","Inhalant use, unspecified with unspecified inhalant-induced disorder"
+F19.10,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,"Other psychoactive substance abuse, uncomplicated"
+F19.11,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,"Other psychoactive substance abuse, in remission"
+F19.120,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,"Other psychoactive substance abuse with intoxication, uncomplicated"
+F19.121,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,Other psychoactive substance abuse with intoxication delirium
+F19.122,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,Other psychoactive substance abuse with intoxication with perceptual disturbances
+F19.129,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,"Other psychoactive substance abuse with intoxication, unspecified"
+F19.130,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,"Other psychoactive substance abuse with withdrawal, uncomplicated"
+F19.131,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,Other psychoactive substance abuse with withdrawal delirium
+F19.132,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,Other psychoactive substance abuse with withdrawal with perceptual disturbance
+F19.139,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,"Other psychoactive substance abuse with withdrawal, unspecified"
+F19.14,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,Other psychoactive substance abuse with psychoactive substance-induced mood disorder
+F19.150,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,Other psychoactive substance abuse with psychoactive substance-induced psychotic disorder with delusions
+F19.151,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,Other psychoactive substance abuse with psychoactive substance-induced psychotic disorder with hallucinations
+F19.159,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,"Other psychoactive substance abuse with psychoactive substance-induced psychotic disorder, unspecified"
+F19.16,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,Other psychoactive substance abuse with psychoactive substance-induced persisting amnestic disorder
+F19.17,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,Other psychoactive substance abuse with psychoactive substance-induced persisting dementia
+F19.180,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,Other psychoactive substance abuse with psychoactive substance-induced anxiety disorder
+F19.181,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,Other psychoactive substance abuse with psychoactive substance-induced sexual dysfunction
+F19.182,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,Other psychoactive substance abuse with psychoactive substance-induced sleep disorder
+F19.188,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,Other psychoactive substance abuse with other psychoactive substance-induced disorder
+F19.19,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance abuse,Other psychoactive substance abuse with unspecified psychoactive substance-induced disorder
+F19.20,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,"Other psychoactive substance dependence, uncomplicated"
+F19.21,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,"Other psychoactive substance dependence, in remission"
+F19.220,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,"Other psychoactive substance dependence with intoxication, uncomplicated"
+F19.221,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,Other psychoactive substance dependence with intoxication delirium
+F19.222,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,Other psychoactive substance dependence with intoxication with perceptual disturbance
+F19.229,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,"Other psychoactive substance dependence with intoxication, unspecified"
+F19.230,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,"Other psychoactive substance dependence with withdrawal, uncomplicated"
+F19.231,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,Other psychoactive substance dependence with withdrawal delirium
+F19.232,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,Other psychoactive substance dependence with withdrawal with perceptual disturbance
+F19.239,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,"Other psychoactive substance dependence with withdrawal, unspecified"
+F19.24,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,Other psychoactive substance dependence with psychoactive substance-induced mood disorder
+F19.250,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,Other psychoactive substance dependence with psychoactive substance-induced psychotic disorder with delusions
+F19.251,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,Other psychoactive substance dependence with psychoactive substance-induced psychotic disorder with hallucinations
+F19.259,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,"Other psychoactive substance dependence with psychoactive substance-induced psychotic disorder, unspecified"
+F19.26,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,Other psychoactive substance dependence with psychoactive substance-induced persisting amnestic disorder
+F19.27,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,Other psychoactive substance dependence with psychoactive substance-induced persisting dementia
+F19.280,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,Other psychoactive substance dependence with psychoactive substance-induced anxiety disorder
+F19.281,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,Other psychoactive substance dependence with psychoactive substance-induced sexual dysfunction
+F19.282,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,Other psychoactive substance dependence with psychoactive substance-induced sleep disorder
+F19.288,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,Other psychoactive substance dependence with other psychoactive substance-induced disorder
+F19.29,Mental and behavioral disorders due to psychoactive substance use (F10–F19),Other psychoactive substance dependence,Other psychoactive substance dependence with unspecified psychoactive substance-induced disorder
+F19.90,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified, uncomplicated"
+F19.91,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified, in remission"
+F19.920,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with intoxication, uncomplicated"
+F19.921,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with intoxication with delirium"
+F19.922,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with intoxication with perceptual disturbance"
+F19.929,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with intoxication, unspecified"
+F19.930,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with withdrawal, uncomplicated"
+F19.931,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with withdrawal delirium"
+F19.932,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with withdrawal with perceptual disturbance"
+F19.939,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with withdrawal, unspecified"
+F19.94,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with psychoactive substance-induced mood disorder"
+F19.950,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with psychoactive substance-induced psychotic disorder with delusions"
+F19.951,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with psychoactive substance-induced psychotic disorder with hallucinations"
+F19.959,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with psychoactive substance-induced psychotic disorder, unspecified"
+F19.96,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with psychoactive substance-induced persisting amnestic disorder"
+F19.97,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with psychoactive substance-induced persisting dementia"
+F19.980,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with psychoactive substance-induced anxiety disorder"
+F19.981,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with psychoactive substance-induced sexual dysfunction"
+F19.982,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with psychoactive substance-induced sleep disorder"
+F19.988,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with other psychoactive substance-induced disorder"
+F19.99,Mental and behavioral disorders due to psychoactive substance use (F10–F19),"Other psychoactive substance use, unspecified","Other psychoactive substance use, unspecified with unspecified psychoactive substance-induced disorder"
+F20.0,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Schizophrenia,Paranoid schizophrenia
+F20.1,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Schizophrenia,Disorganized schizophrenia
+F20.2,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Schizophrenia,Catatonic schizophrenia
+F20.3,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Schizophrenia,Undifferentiated schizophrenia
+F20.5,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Schizophrenia,Residual schizophrenia
+F20.9,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Schizophrenia,"Schizophrenia, unspecified"
+F20.81,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Other schizophrenia,Schizophreniform disorder
+F20.89,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Other schizophrenia,Other schizophrenia
+F21,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Schizotypal disorder,Schizotypal disorder
+F22,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Delusional disorders,Delusional disorders
+F23,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Brief psychotic disorder,Brief psychotic disorder
+F24,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Shared psychotic disorder,Shared psychotic disorder
+F25.0,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Schizoaffective disorders,"Schizoaffective disorder, bipolar type"
+F25.1,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Schizoaffective disorders,"Schizoaffective disorder, depressive type"
+F25.8,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Schizoaffective disorders,Other schizoaffective disorders
+F25.9,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Schizoaffective disorders,"Schizoaffective disorder, unspecified"
+F28,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Other psychotic disorder not due to a substance or known physiological condition,Other psychotic disorder not due to a substance or known physiological condition
+F29,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20–F29)",Unspecified psychosis not due to a substance or known physiological condition,Unspecified psychosis not due to a substance or known physiological condition
+F30.10,Mood [affective] disorders (F30–F39),Manic episode without psychotic symptoms,"Manic episode without psychotic symptoms, unspecified"
+F30.11,Mood [affective] disorders (F30–F39),Manic episode without psychotic symptoms,"Manic episode without psychotic symptoms, mild"
+F30.12,Mood [affective] disorders (F30–F39),Manic episode without psychotic symptoms,"Manic episode without psychotic symptoms, moderate"
+F30.13,Mood [affective] disorders (F30–F39),Manic episode without psychotic symptoms,"Manic episode, severe, without psychotic symptoms"
+F30.2,Mood [affective] disorders (F30–F39),Manic episode,"Manic episode, severe with psychotic symptoms"
+F30.3,Mood [affective] disorders (F30–F39),Manic episode,Manic episode in partial remission
+F30.4,Mood [affective] disorders (F30–F39),Manic episode,Manic episode in full remission
+F30.8,Mood [affective] disorders (F30–F39),Manic episode,Other manic episodes
+F30.9,Mood [affective] disorders (F30–F39),Manic episode,"Manic episode, unspecified"
+F31.0,Mood [affective] disorders (F30–F39),Bipolar disorder,"Bipolar disorder, current episode hypomanic"
+F31.2,Mood [affective] disorders (F30–F39),Bipolar disorder,"Bipolar disorder, current episode manic severe with psychotic features"
+F31.4,Mood [affective] disorders (F30–F39),Bipolar disorder,"Bipolar disorder, current episode depressed, severe, without psychotic features"
+F31.5,Mood [affective] disorders (F30–F39),Bipolar disorder,"Bipolar disorder, current episode depressed, severe, with psychotic features"
+F31.9,Mood [affective] disorders (F30–F39),Bipolar disorder,"Bipolar disorder, unspecified"
+F31.10,Mood [affective] disorders (F30–F39),"Bipolar disorder, current episode manic without psychotic features","Bipolar disorder, current episode manic without psychotic features, unspecified"
+F31.11,Mood [affective] disorders (F30–F39),"Bipolar disorder, current episode manic without psychotic features","Bipolar disorder, current episode manic without psychotic features, mild"
+F31.12,Mood [affective] disorders (F30–F39),"Bipolar disorder, current episode manic without psychotic features","Bipolar disorder, current episode manic without psychotic features, moderate"
+F31.13,Mood [affective] disorders (F30–F39),"Bipolar disorder, current episode manic without psychotic features","Bipolar disorder, current episode manic without psychotic features, severe"
+F31.30,Mood [affective] disorders (F30–F39),"Bipolar disorder, current episode depressed, mild or moderate severity","Bipolar disorder, current episode depressed, mild or moderate severity, unspecified"
+F31.31,Mood [affective] disorders (F30–F39),"Bipolar disorder, current episode depressed, mild or moderate severity","Bipolar disorder, current episode depressed, mild"
+F31.32,Mood [affective] disorders (F30–F39),"Bipolar disorder, current episode depressed, mild or moderate severity","Bipolar disorder, current episode depressed, moderate"
+F31.60,Mood [affective] disorders (F30–F39),"Bipolar disorder, current episode mixed","Bipolar disorder, current episode mixed, unspecified"
+F31.61,Mood [affective] disorders (F30–F39),"Bipolar disorder, current episode mixed","Bipolar disorder, current episode mixed, mild"
+F31.62,Mood [affective] disorders (F30–F39),"Bipolar disorder, current episode mixed","Bipolar disorder, current episode mixed, moderate"
+F31.63,Mood [affective] disorders (F30–F39),"Bipolar disorder, current episode mixed","Bipolar disorder, current episode mixed, severe, without psychotic features"
+F31.64,Mood [affective] disorders (F30–F39),"Bipolar disorder, current episode mixed","Bipolar disorder, current episode mixed, severe, with psychotic features"
+F31.70,Mood [affective] disorders (F30–F39),"Bipolar disorder, currently in remission","Bipolar disorder, currently in remission, most recent episode unspecified"
+F31.71,Mood [affective] disorders (F30–F39),"Bipolar disorder, currently in remission","Bipolar disorder, in partial remission, most recent episode hypomanic"
+F31.72,Mood [affective] disorders (F30–F39),"Bipolar disorder, currently in remission","Bipolar disorder, in full remission, most recent episode hypomanic"
+F31.73,Mood [affective] disorders (F30–F39),"Bipolar disorder, currently in remission","Bipolar disorder, in partial remission, most recent episode manic"
+F31.74,Mood [affective] disorders (F30–F39),"Bipolar disorder, currently in remission","Bipolar disorder, in full remission, most recent episode manic"
+F31.75,Mood [affective] disorders (F30–F39),"Bipolar disorder, currently in remission","Bipolar disorder, in partial remission, most recent episode depressed"
+F31.76,Mood [affective] disorders (F30–F39),"Bipolar disorder, currently in remission","Bipolar disorder, in full remission, most recent episode depressed"
+F31.77,Mood [affective] disorders (F30–F39),"Bipolar disorder, currently in remission","Bipolar disorder, in partial remission, most recent episode mixed"
+F31.78,Mood [affective] disorders (F30–F39),"Bipolar disorder, currently in remission","Bipolar disorder, in full remission, most recent episode mixed"
+F31.81,Mood [affective] disorders (F30–F39),Other bipolar disorders,Bipolar II disorder
+F31.89,Mood [affective] disorders (F30–F39),Other bipolar disorders,Other bipolar disorder
+F32.0,Mood [affective] disorders (F30–F39),Depressive episode,"Major depressive disorder, single episode, mild"
+F32.1,Mood [affective] disorders (F30–F39),Depressive episode,"Major depressive disorder, single episode, moderate"
+F32.2,Mood [affective] disorders (F30–F39),Depressive episode,"Major depressive disorder, single episode, severe without psychotic features"
+F32.3,Mood [affective] disorders (F30–F39),Depressive episode,"Major depressive disorder, single episode, severe with psychotic features"
+F32.4,Mood [affective] disorders (F30–F39),Depressive episode,"Major depressive disorder, single episode, in partial remission"
+F32.5,Mood [affective] disorders (F30–F39),Depressive episode,"Major depressive disorder, single episode, in full remission"
+F32.9,Mood [affective] disorders (F30–F39),Depressive episode,"Major depressive disorder, single episode, unspecified"
+F32.A,Mood [affective] disorders (F30–F39),Depressive episode,"Depression, unspecified"
+F32.81,Mood [affective] disorders (F30–F39),Other depressive episodes,Premenstrual dysphoric disorder
+F32.89,Mood [affective] disorders (F30–F39),Other depressive episodes,Other specified depressive episodes
+F33.0,Mood [affective] disorders (F30–F39),"Major depressive disorder, recurrent","Major depressive disorder, recurrent, mild"
+F33.1,Mood [affective] disorders (F30–F39),"Major depressive disorder, recurrent","Major depressive disorder, recurrent, moderate"
+F33.2,Mood [affective] disorders (F30–F39),"Major depressive disorder, recurrent","Major depressive disorder, recurrent severe without psychotic features"
+F33.3,Mood [affective] disorders (F30–F39),"Major depressive disorder, recurrent","Major depressive disorder, recurrent, severe with psychotic symptoms"
+F33.8,Mood [affective] disorders (F30–F39),"Major depressive disorder, recurrent",Other recurrent depressive disorders
+F33.9,Mood [affective] disorders (F30–F39),"Major depressive disorder, recurrent","Major depressive disorder, recurrent, unspecified"
+F33.40,Mood [affective] disorders (F30–F39),"Major depressive disorder, recurrent, in remission","Major depressive disorder, recurrent, in remission, unspecified"
+F33.41,Mood [affective] disorders (F30–F39),"Major depressive disorder, recurrent, in remission","Major depressive disorder, recurrent, in partial remission"
+F33.42,Mood [affective] disorders (F30–F39),"Major depressive disorder, recurrent, in remission","Major depressive disorder, recurrent, in full remission"
+F34.0,Mood [affective] disorders (F30–F39),Persistent mood [affective] disorders,Cyclothymic disorder
+F34.1,Mood [affective] disorders (F30–F39),Persistent mood [affective] disorders,Dysthymic disorder
+F34.9,Mood [affective] disorders (F30–F39),Persistent mood [affective] disorders,"Persistent mood [affective] disorder, unspecified"
+F34.81,Mood [affective] disorders (F30–F39),Other persistent mood [affective] disorders,Disruptive mood dysregulation disorder
+F34.89,Mood [affective] disorders (F30–F39),Other persistent mood [affective] disorders,Other specified persistent mood disorders
+F39,Mood [affective] disorders (F30–F39),Unspecified mood [affective] disorder,Unspecified mood [affective] disorder
+F40.00,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Agoraphobia,"Agoraphobia, unspecified"
+F40.01,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Agoraphobia,Agoraphobia with panic disorder
+F40.02,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Agoraphobia,Agoraphobia without panic disorder
+F40.10,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Social phobias,"Social phobia, unspecified"
+F40.11,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Social phobias,"Social phobia, generalized"
+F40.210,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Specific (isolated) phobias,Arachnophobia
+F40.218,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Specific (isolated) phobias,Other animal type phobia
+F40.220,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Specific (isolated) phobias,Fear of thunderstorms
+F40.228,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Specific (isolated) phobias,Other natural environment type phobia
+F40.230,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Specific (isolated) phobias,Fear of blood
+F40.231,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Specific (isolated) phobias,Fear of injections and transfusions
+F40.232,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Specific (isolated) phobias,Fear of other medical care
+F40.233,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Specific (isolated) phobias,Fear of injury
+F40.240,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Specific (isolated) phobias,Claustrophobia
+F40.241,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Specific (isolated) phobias,Acrophobia
+F40.242,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Specific (isolated) phobias,Fear of bridges
+F40.243,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Specific (isolated) phobias,Fear of flying
+F40.248,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Specific (isolated) phobias,Other situational type phobia
+F40.290,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Specific (isolated) phobias,Androphobia
+F40.291,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Specific (isolated) phobias,Gynephobia
+F40.298,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Specific (isolated) phobias,Other specified phobia
+F40.8,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Phobic anxiety disorders,Other phobic anxiety disorders
+F40.9,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Phobic anxiety disorders,"Phobic anxiety disorder, unspecified"
+F41.0,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Other anxiety disorders,Panic disorder [episodic paroxysmal anxiety]
+F41.1,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Other anxiety disorders,Generalized anxiety disorder
+F41.3,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Other anxiety disorders,Other mixed anxiety disorders
+F41.8,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Other anxiety disorders,Other specified anxiety disorders
+F41.9,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Other anxiety disorders,"Anxiety disorder, unspecified"
+F42.2,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Obsessive-compulsive disorder,Mixed obsessional thoughts and acts
+F42.3,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Obsessive-compulsive disorder,Hoarding disorder
+F42.4,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Obsessive-compulsive disorder,Excoriation (skin-picking) disorder
+F42.8,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Obsessive-compulsive disorder,Other obsessive-compulsive disorder
+F42.9,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Obsessive-compulsive disorder,"Obsessive-compulsive disorder, unspecified"
+F43.0,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)","Reaction to severe stress, and adjustment disorders",Acute stress reaction
+F43.9,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)","Reaction to severe stress, and adjustment disorders","Reaction to severe stress, unspecified"
+F43.10,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Post-traumatic stress disorder (PTSD),"Post-traumatic stress disorder, unspecified"
+F43.11,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Post-traumatic stress disorder (PTSD),"Post-traumatic stress disorder, acute"
+F43.12,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Post-traumatic stress disorder (PTSD),"Post-traumatic stress disorder, chronic"
+F43.20,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Adjustment disorders,"Adjustment disorder, unspecified"
+F43.21,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Adjustment disorders,Adjustment disorder with depressed mood
+F43.22,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Adjustment disorders,Adjustment disorder with anxiety
+F43.23,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Adjustment disorders,Adjustment disorder with mixed anxiety and depressed mood
+F43.24,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Adjustment disorders,Adjustment disorder with disturbance of conduct
+F43.25,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Adjustment disorders,Adjustment disorder with mixed disturbance of emotions and conduct
+F43.29,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Adjustment disorders,Adjustment disorder with other symptoms
+F43.81,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Other reactions to severe stress,Prolonged grief disorder
+F43.89,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Other reactions to severe stress,Other reactions to severe stress
+F44.0,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Dissociative and conversion disorders,Dissociative amnesia
+F44.1,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Dissociative and conversion disorders,Dissociative fugue
+F44.2,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Dissociative and conversion disorders,Dissociative stupor
+F44.4,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Dissociative and conversion disorders,Conversion disorder with motor symptom or deficit
+F44.5,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Dissociative and conversion disorders,Conversion disorder with seizures or convulsions
+F44.6,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Dissociative and conversion disorders,Conversion disorder with sensory symptom or deficit
+F44.7,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Dissociative and conversion disorders,Conversion disorder with mixed symptom presentation
+F44.9,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Dissociative and conversion disorders,"Dissociative and conversion disorder, unspecified"
+F44.81,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Other dissociative and conversion disorders,Dissociative identity disorder
+F44.89,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Other dissociative and conversion disorders,Other dissociative and conversion disorders
+F45.0,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Somatoform disorders,Somatization disorder
+F45.1,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Somatoform disorders,Undifferentiated somatoform disorder
+F45.8,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Somatoform disorders,Other somatoform disorders
+F45.9,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Somatoform disorders,"Somatoform disorder, unspecified"
+F45.20,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Hypochondriacal disorders,"Hypochondriacal disorder, unspecified"
+F45.21,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Hypochondriacal disorders,Hypochondriasis
+F45.22,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Hypochondriacal disorders,Body dysmorphic disorder
+F45.29,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Hypochondriacal disorders,Other hypochondriacal disorders
+F45.41,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Pain disorders related to psychological factors,Pain disorder exclusively related to psychological factors
+F45.42,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Pain disorders related to psychological factors,Pain disorder with related psychological factors
+F48.1,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Other nonpsychotic mental disorders,Depersonalization-derealization syndrome
+F48.2,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Other nonpsychotic mental disorders,Pseudobulbar affect
+F48.8,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Other nonpsychotic mental disorders,Other specified nonpsychotic mental disorders
+F48.9,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40–F48)",Other nonpsychotic mental disorders,"Nonpsychotic mental disorder, unspecified"
+F50.00,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Anorexia nervosa,"Anorexia nervosa, unspecified"
+F50.010,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Anorexia nervosa,"Anorexia nervosa, restricting type, mild"
+F50.011,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Anorexia nervosa,"Anorexia nervosa, restricting type, moderate"
+F50.012,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Anorexia nervosa,"Anorexia nervosa, restricting type, severe"
+F50.013,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Anorexia nervosa,"Anorexia nervosa, restricting type, extreme"
+F50.014,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Anorexia nervosa,"Anorexia nervosa, restricting type, in remission"
+F50.019,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Anorexia nervosa,"Anorexia nervosa, restricting type, unspecified"
+F50.020,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Anorexia nervosa,"Anorexia nervosa, binge eating/purging type, mild"
+F50.021,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Anorexia nervosa,"Anorexia nervosa, binge eating/purging type, moderate"
+F50.022,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Anorexia nervosa,"Anorexia nervosa, binge eating/purging type, severe"
+F50.023,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Anorexia nervosa,"Anorexia nervosa, binge eating/purging type, extreme"
+F50.024,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Anorexia nervosa,"Anorexia nervosa, binge eating/purging type, in remission"
+F50.029,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Anorexia nervosa,"Anorexia nervosa, binge eating/purging type, unspecified"
+F50.20,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Bulimia nervosa,"Bulimia nervosa, unspecified"
+F50.21,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Bulimia nervosa,"Bulimia nervosa, mild"
+F50.22,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Bulimia nervosa,"Bulimia nervosa, moderate"
+F50.23,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Bulimia nervosa,"Bulimia nervosa, severe"
+F50.24,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Bulimia nervosa,"Bulimia nervosa, extreme"
+F50.25,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Bulimia nervosa,"Bulimia nervosa, in remission"
+F50.810,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Other eating disorders,"Binge eating disorder, mild"
+F50.811,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Other eating disorders,"Binge eating disorder, moderate"
+F50.812,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Other eating disorders,"Binge eating disorder, severe"
+F50.813,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Other eating disorders,"Binge eating disorder, extreme"
+F50.814,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Other eating disorders,"Binge eating disorder, in remission"
+F50.819,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Other eating disorders,"Binge eating disorder, unspecified"
+F50.82,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Other eating disorders,Avoidant/restrictive food intake disorder
+F50.83,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Other eating disorders,Pica in adults
+F50.84,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Other eating disorders,Rumination disorder in adults
+F50.89,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Other eating disorders,Other specified eating disorder
+F50.9,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Eating disorders,"Eating disorder, unspecified"
+F51.01,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Insomnia not due to a substance or known physiological condition,Primary insomnia
+F51.02,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Insomnia not due to a substance or known physiological condition,Adjustment insomnia
+F51.03,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Insomnia not due to a substance or known physiological condition,Paradoxical insomnia
+F51.04,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Insomnia not due to a substance or known physiological condition,Psychophysiologic insomnia
+F51.05,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Insomnia not due to a substance or known physiological condition,Insomnia due to other mental disorder
+F51.09,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Insomnia not due to a substance or known physiological condition,Other insomnia not due to a substance or known physiological condition
+F51.11,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Hypersomnia not due to a substance or known physiological condition,Primary hypersomnia
+F51.12,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Hypersomnia not due to a substance or known physiological condition,Insufficient sleep syndrome
+F51.13,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Hypersomnia not due to a substance or known physiological condition,Hypersomnia due to other mental disorder
+F51.19,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Hypersomnia not due to a substance or known physiological condition,Other hypersomnia not due to a substance or known physiological condition
+F51.3,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Sleep disorders not due to a substance or known physiological condition,Sleepwalking [somnambulism]
+F51.4,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Sleep disorders not due to a substance or known physiological condition,Sleep terrors [night terrors]
+F51.5,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Sleep disorders not due to a substance or known physiological condition,Nightmare disorder
+F51.8,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Sleep disorders not due to a substance or known physiological condition,Other sleep disorders not due to a substance or known physiological condition
+F51.9,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Sleep disorders not due to a substance or known physiological condition,"Sleep disorder not due to a substance or known physiological condition, unspecified"
+F52.0,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Sexual dysfunction not due to a substance or known physiological condition,Hypoactive sexual desire disorder
+F52.1,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Sexual dysfunction not due to a substance or known physiological condition,Sexual aversion disorder
+F52.4,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Sexual dysfunction not due to a substance or known physiological condition,Premature ejaculation
+F52.5,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Sexual dysfunction not due to a substance or known physiological condition,Vaginismus not due to a substance or known physiological condition
+F52.6,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Sexual dysfunction not due to a substance or known physiological condition,Dyspareunia not due to a substance or known physiological condition
+F52.8,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Sexual dysfunction not due to a substance or known physiological condition,Other sexual dysfunction not due to a substance or known physiological condition
+F52.9,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Sexual dysfunction not due to a substance or known physiological condition,Unspecified sexual dysfunction not due to a substance or known physiological condition
+F52.21,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Sexual arousal disorders,Male erectile disorder
+F52.22,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Sexual arousal disorders,Female sexual arousal disorder
+F52.31,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Orgasmic disorder,Female orgasmic disorder
+F52.32,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Orgasmic disorder,Male orgasmic disorder
+F53.0,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),"Mental and behavioral disorders associated with the puerperium, not elsewhere classified",Postpartum depression
+F53.1,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),"Mental and behavioral disorders associated with the puerperium, not elsewhere classified",Puerperal psychosis
+F54,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Psychological and behavioral factors associated with disorders or diseases classified elsewhere,Psychological and behavioral factors associated with disorders or diseases classified elsewhere
+F55.0,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Abuse of non-psychoactive substances,Abuse of antacids
+F55.1,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Abuse of non-psychoactive substances,Abuse of herbal or folk remedies
+F55.2,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Abuse of non-psychoactive substances,Abuse of laxatives
+F55.3,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Abuse of non-psychoactive substances,Abuse of steroids or hormones
+F55.4,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Abuse of non-psychoactive substances,Abuse of vitamins
+F55.8,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Abuse of non-psychoactive substances,Abuse of other non-psychoactive substances
+F59,Behavioral syndromes associated with physiological disturbances and physical factors (F50–F59),Unspecified behavioral syndromes associated with physiological disturbances and physical factors,Unspecified behavioral syndromes associated with physiological disturbances and physical factors
+F60.0,Disorders of adult personality and behavior (F60–F69),Specific personality disorders,Paranoid personality disorder
+F60.1,Disorders of adult personality and behavior (F60–F69),Specific personality disorders,Schizoid personality disorder
+F60.2,Disorders of adult personality and behavior (F60–F69),Specific personality disorders,Antisocial personality disorder
+F60.3,Disorders of adult personality and behavior (F60–F69),Specific personality disorders,Borderline personality disorder
+F60.4,Disorders of adult personality and behavior (F60–F69),Specific personality disorders,Histrionic personality disorder
+F60.5,Disorders of adult personality and behavior (F60–F69),Specific personality disorders,Obsessive-compulsive personality disorder
+F60.6,Disorders of adult personality and behavior (F60–F69),Specific personality disorders,Avoidant personality disorder
+F60.7,Disorders of adult personality and behavior (F60–F69),Specific personality disorders,Dependent personality disorder
+F60.9,Disorders of adult personality and behavior (F60–F69),Specific personality disorders,"Personality disorder, unspecified"
+F60.81,Disorders of adult personality and behavior (F60–F69),Other specific personality disorders,Narcissistic personality disorder
+F60.89,Disorders of adult personality and behavior (F60–F69),Other specific personality disorders,Other specific personality disorders
+F63.0,Disorders of adult personality and behavior (F60–F69),Impulse disorders,Pathological gambling
+F63.1,Disorders of adult personality and behavior (F60–F69),Impulse disorders,Pyromania
+F63.2,Disorders of adult personality and behavior (F60–F69),Impulse disorders,Kleptomania
+F63.3,Disorders of adult personality and behavior (F60–F69),Impulse disorders,Trichotillomania
+F63.9,Disorders of adult personality and behavior (F60–F69),Impulse disorders,"Impulse disorder, unspecified"
+F63.81,Disorders of adult personality and behavior (F60–F69),Other impulse disorders,Intermittent explosive disorder
+F63.89,Disorders of adult personality and behavior (F60–F69),Other impulse disorders,Other impulse disorders
+F64.0,Disorders of adult personality and behavior (F60–F69),Gender identity disorders,Transsexualism
+F64.1,Disorders of adult personality and behavior (F60–F69),Gender identity disorders,Dual role transvestism
+F64.2,Disorders of adult personality and behavior (F60–F69),Gender identity disorders,Gender identity disorder of childhood
+F64.8,Disorders of adult personality and behavior (F60–F69),Gender identity disorders,Other gender identity disorders
+F64.9,Disorders of adult personality and behavior (F60–F69),Gender identity disorders,"Gender identity disorder, unspecified"
+F64.A,Disorders of adult personality and behavior (F60–F69),Gender identity disorders,"Gender identity disorder, in remission"
+F65.0,Disorders of adult personality and behavior (F60–F69),Paraphilias,Fetishism
+F65.1,Disorders of adult personality and behavior (F60–F69),Paraphilias,Transvestic fetishism
+F65.2,Disorders of adult personality and behavior (F60–F69),Paraphilias,Exhibitionism
+F65.3,Disorders of adult personality and behavior (F60–F69),Paraphilias,Voyeurism
+F65.4,Disorders of adult personality and behavior (F60–F69),Paraphilias,Pedophilia
+F65.9,Disorders of adult personality and behavior (F60–F69),Paraphilias,"Paraphilia, unspecified"
+F65.50,Disorders of adult personality and behavior (F60–F69),Sadomasochism,"Sadomasochism, unspecified"
+F65.51,Disorders of adult personality and behavior (F60–F69),Sadomasochism,Sexual masochism
+F65.52,Disorders of adult personality and behavior (F60–F69),Sadomasochism,Sexual sadism
+F65.81,Disorders of adult personality and behavior (F60–F69),Other paraphilias,Frotteurism
+F65.89,Disorders of adult personality and behavior (F60–F69),Other paraphilias,Other paraphilias
+F66,Disorders of adult personality and behavior (F60–F69),Other sexual disorders,Other sexual disorders
+F68.10,Disorders of adult personality and behavior (F60–F69),Factitious disorder imposed on self,"Factitious disorder imposed on self, unspecified"
+F68.11,Disorders of adult personality and behavior (F60–F69),Factitious disorder imposed on self,"Factitious disorder imposed on self, with predominantly psychological signs and symptoms"
+F68.12,Disorders of adult personality and behavior (F60–F69),Factitious disorder imposed on self,"Factitious disorder imposed on self, with predominantly physical signs and symptoms"
+F68.13,Disorders of adult personality and behavior (F60–F69),Factitious disorder imposed on self,"Factitious disorder imposed on self, with combined psychological and physical signs and symptoms"
+F68.A,Disorders of adult personality and behavior (F60–F69),Other disorders of adult personality and behavior,Factitious disorder imposed on another
+F68.8,Disorders of adult personality and behavior (F60–F69),Other disorders of adult personality and behavior,Other specified disorders of adult personality and behavior
+F69,Disorders of adult personality and behavior (F60–F69),Unspecified disorder of adult personality and behavior,Unspecified disorder of adult personality and behavior
+F70,Intellectual disabilities (F70–F79),Mild intellectual disabilities,Mild intellectual disabilities
+F71,Intellectual disabilities (F70–F79),Moderate intellectual disabilities,Moderate intellectual disabilities
+F72,Intellectual disabilities (F70–F79),Severe intellectual disabilities,Severe intellectual disabilities
+F73,Intellectual disabilities (F70–F79),Profound intellectual disabilities,Profound intellectual disabilities
+F78.A1,Intellectual disabilities (F70–F79),Other genetic related intellectual disabilities,SYNGAP1-related intellectual disability
+F78.A9,Intellectual disabilities (F70–F79),Other genetic related intellectual disabilities,Other genetic related intellectual disability
+F79,Intellectual disabilities (F70–F79),Unspecified intellectual disabilities,Unspecified intellectual disabilities
+F80.0,Pervasive and specific developmental disorders (F80–F89),Specific developmental disorders of speech and language,Phonological disorder
+F80.1,Pervasive and specific developmental disorders (F80–F89),Specific developmental disorders of speech and language,Expressive language disorder
+F80.2,Pervasive and specific developmental disorders (F80–F89),Specific developmental disorders of speech and language,Mixed receptive-expressive language disorder
+F80.4,Pervasive and specific developmental disorders (F80–F89),Specific developmental disorders of speech and language,Speech and language development delay due to hearing loss
+F80.9,Pervasive and specific developmental disorders (F80–F89),Specific developmental disorders of speech and language,"Developmental disorder of speech and language, unspecified"
+F80.81,Pervasive and specific developmental disorders (F80–F89),Other developmental disorders of speech and language,Childhood onset fluency disorder
+F80.82,Pervasive and specific developmental disorders (F80–F89),Other developmental disorders of speech and language,Social pragmatic communication disorder
+F80.89,Pervasive and specific developmental disorders (F80–F89),Other developmental disorders of speech and language,Other developmental disorders of speech and language
+F81.0,Pervasive and specific developmental disorders (F80–F89),Specific developmental disorders of scholastic skills,Specific reading disorder
+F81.2,Pervasive and specific developmental disorders (F80–F89),Specific developmental disorders of scholastic skills,Mathematics disorder
+F81.9,Pervasive and specific developmental disorders (F80–F89),Specific developmental disorders of scholastic skills,"Developmental disorder of scholastic skills, unspecified"
+F81.81,Pervasive and specific developmental disorders (F80–F89),Other developmental disorders of scholastic skills,Disorder of written expression
+F81.89,Pervasive and specific developmental disorders (F80–F89),Other developmental disorders of scholastic skills,Other developmental disorders of scholastic skills
+F82,Pervasive and specific developmental disorders (F80–F89),Specific developmental disorder of motor function,Specific developmental disorder of motor function
+F84.0,Pervasive and specific developmental disorders (F80–F89),Pervasive developmental disorders,Autistic disorder
+F84.2,Pervasive and specific developmental disorders (F80–F89),Pervasive developmental disorders,Rett's syndrome
+F84.3,Pervasive and specific developmental disorders (F80–F89),Pervasive developmental disorders,Other childhood disintegrative disorder
+F84.5,Pervasive and specific developmental disorders (F80–F89),Pervasive developmental disorders,Asperger's syndrome
+F84.8,Pervasive and specific developmental disorders (F80–F89),Pervasive developmental disorders,Other pervasive developmental disorders
+F84.9,Pervasive and specific developmental disorders (F80–F89),Pervasive developmental disorders,"Pervasive developmental disorder, unspecified"
+F88,Pervasive and specific developmental disorders (F80–F89),Other disorders of psychological development,Other disorders of psychological development
+F89,Pervasive and specific developmental disorders (F80–F89),Unspecified disorder of psychological development,Unspecified disorder of psychological development
+F90.0,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Attention-deficit hyperactivity disorders,"Attention-deficit hyperactivity disorder, predominantly inattentive type"
+F90.1,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Attention-deficit hyperactivity disorders,"Attention-deficit hyperactivity disorder, predominantly hyperactive type"
+F90.2,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Attention-deficit hyperactivity disorders,"Attention-deficit hyperactivity disorder, combined type"
+F90.8,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Attention-deficit hyperactivity disorders,"Attention-deficit hyperactivity disorder, other type"
+F90.9,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Attention-deficit hyperactivity disorders,"Attention-deficit hyperactivity disorder, unspecified type"
+F91.0,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Conduct disorders,Conduct disorder confined to family context
+F91.1,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Conduct disorders,"Conduct disorder, childhood-onset type"
+F91.2,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Conduct disorders,"Conduct disorder, adolescent-onset type"
+F91.3,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Conduct disorders,Oppositional defiant disorder
+F91.8,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Conduct disorders,Other conduct disorders
+F91.9,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Conduct disorders,"Conduct disorder, unspecified"
+F93.0,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Emotional disorders with onset specific to childhood,Separation anxiety disorder of childhood
+F93.8,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Emotional disorders with onset specific to childhood,Other childhood emotional disorders
+F93.9,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Emotional disorders with onset specific to childhood,"Childhood emotional disorder, unspecified"
+F94.0,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Disorders of social functioning with onset specific to childhood and adolescence,Selective mutism
+F94.1,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Disorders of social functioning with onset specific to childhood and adolescence,Reactive attachment disorder of childhood
+F94.2,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Disorders of social functioning with onset specific to childhood and adolescence,Disinhibited attachment disorder of childhood
+F94.8,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Disorders of social functioning with onset specific to childhood and adolescence,Other childhood disorders of social functioning
+F94.9,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Disorders of social functioning with onset specific to childhood and adolescence,"Childhood disorder of social functioning, unspecified"
+F95.0,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Tic disorder,Transient tic disorder
+F95.1,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Tic disorder,Chronic motor or vocal tic disorder
+F95.2,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Tic disorder,Tourette's disorder
+F95.8,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Tic disorder,Other tic disorders
+F95.9,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Tic disorder,"Tic disorder, unspecified"
+F98.0,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Other behavioral and emotional disorders with onset usually occurring in childhood and adolescence,Enuresis not due to a substance or known physiological condition
+F98.1,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Other behavioral and emotional disorders with onset usually occurring in childhood and adolescence,Encopresis not due to a substance or known physiological condition
+F98.3,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Other behavioral and emotional disorders with onset usually occurring in childhood and adolescence,Pica of infancy and childhood
+F98.4,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Other behavioral and emotional disorders with onset usually occurring in childhood and adolescence,Stereotyped movement disorders
+F98.5,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Other behavioral and emotional disorders with onset usually occurring in childhood and adolescence,Adult onset fluency disorder
+F98.8,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Other behavioral and emotional disorders with onset usually occurring in childhood and adolescence,Other specified behavioral and emotional disorders with onset usually occurring in childhood and adolescence
+F98.9,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Other behavioral and emotional disorders with onset usually occurring in childhood and adolescence,Unspecified behavioral and emotional disorders with onset usually occurring in childhood and adolescence
+F98.21,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Other feeding disorders of infancy and childhood,Rumination disorder of infancy and childhood
+F98.29,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90–F98),Other feeding disorders of infancy and childhood,Other feeding disorders of infancy and early childhood
+F99,"Mental disorder, not otherwise specified (F99)","Mental disorder, not otherwise specified","Mental disorder, not otherwise specified"
+Z55.0,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to education and literacy,Illiteracy and low-level literacy
+Z55.1,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to education and literacy,Schooling unavailable and unattainable
+Z55.2,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to education and literacy,Failed school examinations
+Z55.3,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to education and literacy,Underachievement in school
+Z55.4,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to education and literacy,Educational maladjustment and discord with teachers and classmates
+Z55.5,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to education and literacy,Less than a high school diploma
+Z55.6,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to education and literacy,Problems related to health literacy
+Z55.8,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to education and literacy,Other problems related to education and literacy
+Z55.9,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to education and literacy,"Problems related to education and literacy, unspecified"
+Z56.0,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to employment and unemployment,"Unemployment, unspecified"
+Z56.1,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to employment and unemployment,Change of job
+Z56.2,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to employment and unemployment,Threat of job loss
+Z56.3,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to employment and unemployment,Stressful work schedule
+Z56.4,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to employment and unemployment,Discord with boss and workmates
+Z56.5,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to employment and unemployment,Uncongenial work environment
+Z56.6,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to employment and unemployment,Other physical and mental strain related to work
+Z56.9,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to employment and unemployment,Unspecified problems related to employment
+Z56.81,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other problems related to employment,Sexual harassment on the job
+Z56.82,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other problems related to employment,Military deployment status
+Z56.89,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other problems related to employment,Other problems related to employment
+Z57.0,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Occupational exposure to risk factors,Occupational exposure to noise
+Z57.1,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Occupational exposure to risk factors,Occupational exposure to radiation
+Z57.2,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Occupational exposure to risk factors,Occupational exposure to dust
+Z57.4,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Occupational exposure to risk factors,Occupational exposure to toxic agents in agriculture
+Z57.5,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Occupational exposure to risk factors,Occupational exposure to toxic agents in other industries
+Z57.6,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Occupational exposure to risk factors,Occupational exposure to extreme temperature
+Z57.7,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Occupational exposure to risk factors,Occupational exposure to vibration
+Z57.8,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Occupational exposure to risk factors,Occupational exposure to other risk factors
+Z57.9,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Occupational exposure to risk factors,Occupational exposure to unspecified risk factor
+Z57.31,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Occupational exposure to other air contaminants,Occupational exposure to environmental tobacco smoke
+Z57.39,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Occupational exposure to other air contaminants,Occupational exposure to other air contaminants
+Z58.6,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to physical environment,Inadequate drinking-water supply
+Z58.81,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other problems related to physical environment,Basic services unavailable in physical environment
+Z58.89,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other problems related to physical environment,Other problems related to physical environment
+Z59.00,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Homelessness,Homelessness unspecified
+Z59.01,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Homelessness,Sheltered homelessness
+Z59.02,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Homelessness,Unsheltered homelessness
+Z59.10,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Inadequate housing,"Inadequate housing, unspecified"
+Z59.11,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Inadequate housing,Inadequate housing environmental temperature
+Z59.12,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Inadequate housing,Inadequate housing utilities
+Z59.19,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Inadequate housing,Other inadequate housing
+Z59.2,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to housing and economic circumstances,"Discord with neighbors, lodgers and landlord"
+Z59.3,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to housing and economic circumstances,Problems related to living in residential institution
+Z59.5,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to housing and economic circumstances,Extreme poverty
+Z59.6,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to housing and economic circumstances,Low income
+Z59.9,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to housing and economic circumstances,"Problem related to housing and economic circumstances, unspecified"
+Z59.41,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Lack of adequate food,Food insecurity
+Z59.48,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Lack of adequate food,Other specified lack of adequate food
+Z59.71,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Insufficient social insurance and welfare support,Insufficient health insurance coverage
+Z59.72,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Insufficient social insurance and welfare support,Insufficient welfare support
+Z59.811,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other problems related to housing and economic circumstances,"Housing instability, housed, with risk of homelessness"
+Z59.812,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other problems related to housing and economic circumstances,"Housing instability, housed, homelessness in past 12 months"
+Z59.819,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other problems related to housing and economic circumstances,"Housing instability, housed unspecified"
+Z59.82,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other problems related to housing and economic circumstances,Transportation insecurity
+Z59.861,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other problems related to housing and economic circumstances,"Financial insecurity, difficulty paying for utilities"
+Z59.868,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other problems related to housing and economic circumstances,Other specified financial insecurity
+Z59.869,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other problems related to housing and economic circumstances,"Financial insecurity, unspecified"
+Z59.87,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other problems related to housing and economic circumstances,"Material hardship due to limited financial resources, not elsewhere classified"
+Z59.89,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other problems related to housing and economic circumstances,Other problems related to housing and economic circumstances
+Z60.0,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to social environment,Problems of adjustment to life-cycle transitions
+Z60.2,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to social environment,Problems related to living alone
+Z60.3,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to social environment,Acculturation difficulty
+Z60.4,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to social environment,Social exclusion and rejection
+Z60.5,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to social environment,Target of (perceived) adverse discrimination and persecution
+Z60.8,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to social environment,Other problems related to social environment
+Z60.9,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to social environment,"Problem related to social environment, unspecified"
+Z62.0,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to upbringing,Inadequate parental supervision and control
+Z62.1,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to upbringing,Parental overprotection
+Z62.3,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to upbringing,Hostility towards and scapegoating of child
+Z62.6,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to upbringing,Inappropriate (excessive) parental pressure
+Z62.9,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to upbringing,"Problem related to upbringing, unspecified"
+Z62.21,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Upbringing away from parents,Child in welfare custody
+Z62.22,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Upbringing away from parents,Institutional upbringing
+Z62.23,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Upbringing away from parents,Child in custody of non-parental relative
+Z62.24,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Upbringing away from parents,Child in custody of non-relative guardian
+Z62.29,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Upbringing away from parents,Other upbringing away from parents
+Z62.810,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Personal history of physical and sexual abuse in childhood
+Z62.811,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Personal history of psychological abuse in childhood
+Z62.812,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Personal history of neglect in childhood
+Z62.813,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Personal history of forced labor or sexual exploitation in childhood
+Z62.814,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Personal history of child financial abuse
+Z62.815,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Personal history of intimate partner abuse in childhood
+Z62.819,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Personal history of unspecified abuse in childhood
+Z62.820,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Parent-biological child conflict
+Z62.821,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Parent-adopted child conflict
+Z62.822,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Parent-foster child conflict
+Z62.823,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Parent-step child conflict
+Z62.831,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Non-parental relative-child conflict
+Z62.832,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Non-relative guardian-child conflict
+Z62.833,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Group home staff-child conflict
+Z62.890,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Parent-child estrangement NEC
+Z62.891,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Sibling rivalry
+Z62.892,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Runaway [from current living environment]
+Z62.898,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other specified problems related to upbringing,Other specified problems related to upbringing
+Z63.0,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),"Other problems related to primary support group, including family circumstances",Problems in relationship with spouse or partner
+Z63.1,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),"Other problems related to primary support group, including family circumstances",Problems in relationship with in-laws
+Z63.4,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),"Other problems related to primary support group, including family circumstances",Disappearance and death of family member
+Z63.5,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),"Other problems related to primary support group, including family circumstances",Disruption of family by separation and divorce
+Z63.6,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),"Other problems related to primary support group, including family circumstances",Dependent relative needing care at home
+Z63.8,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),"Other problems related to primary support group, including family circumstances",Other specified problems related to primary support group
+Z63.9,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),"Other problems related to primary support group, including family circumstances","Problem related to primary support group, unspecified"
+Z63.31,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Absence of family member,Absence of family member due to military deployment
+Z63.32,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Absence of family member,Other absence of family member
+Z63.71,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other stressful life events affecting family and household,Stress on family due to return of family member from military deployment
+Z63.72,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other stressful life events affecting family and household,Alcoholism and drug addiction in family
+Z63.79,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Other stressful life events affecting family and household,Other stressful life events affecting family and household
+Z64.0,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to certain psychosocial circumstances,Problems related to unwanted pregnancy
+Z64.1,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to certain psychosocial circumstances,Problems related to multiparity
+Z64.4,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to certain psychosocial circumstances,Discord with counselors
+Z65.0,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to other psychosocial circumstances,Conviction in civil and criminal proceedings without imprisonment
+Z65.1,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to other psychosocial circumstances,Imprisonment and other incarceration
+Z65.2,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to other psychosocial circumstances,Problems related to release from prison
+Z65.3,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to other psychosocial circumstances,Problems related to other legal circumstances
+Z65.4,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to other psychosocial circumstances,Victim of crime and terrorism
+Z65.5,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to other psychosocial circumstances,"Exposure to disaster, war and other hostilities"
+Z65.8,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to other psychosocial circumstances,Other specified problems related to psychosocial circumstances
+Z65.9,Persons with potential health hazards related to socioeconomic and psychosocial circumstances (Z55–Z65),Problems related to other psychosocial circumstances,Problem related to unspecified psychosocial circumstances

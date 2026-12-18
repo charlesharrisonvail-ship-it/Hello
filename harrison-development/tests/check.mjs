@@ -307,6 +307,24 @@ async function fillValid(page) {
   log(await page.locator('#rxView').isHidden() && await page.evaluate(() => { const r = document.getElementById('contact').getBoundingClientRect(); return r.top < innerHeight && r.bottom > 0; }), 'Contact or Book a Call inside the explorer closes it and goes to the consultation form');
   await ctx.close();
 }
+// Dx City (built by dsm-code-skyline/build.py --edition icd --hd): HD look, indexable, never names the DSM
+for (const w of [320, 1280]) {
+  const page = await browser.newPage({ viewport: { width: w, height: 900 } });
+  const errs = [];
+  page.on('pageerror', e => errs.push(e.message));
+  page.on('request', r => { if (!r.url().startsWith(BASE) && !r.url().startsWith('data:')) external.add(r.url()); });
+  await page.goto(BASE + '/dx-city/'); await page.waitForTimeout(1500);
+  const html = await page.content();
+  await page.fill('#q', 'PTSD'); await page.waitForTimeout(200);
+  log(errs.length === 0 && /F43\.10/.test(await page.textContent('#hits')), `dx-city ${w}px: loads without errors and search finds PTSD`, errs.join(' | '));
+  log(await page.evaluate(() => document.documentElement.scrollWidth) <= w, `dx-city ${w}px: no sideways scroll`);
+  if (w === 1280) {
+    log(!/DSM/.test(html) && !/noindex/.test(html) && /rel="canonical" href="https:\/\/harrisondev\.org\/dx-city\/"/.test(html), 'dx-city: never names the DSM, is indexable and has its canonical');
+    log(/All rights reserved/.test(html) && !/epique|epivail/i.test(html), 'dx-city: rights line, no Epique or EpiVail links');
+  }
+  await page.close();
+}
+
 log(external.size === 0, 'no third-party network requests (no trackers, no CDN)', [...external].join(' '));
 
 await browser.close();

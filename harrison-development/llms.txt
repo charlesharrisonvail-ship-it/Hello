@@ -33,6 +33,7 @@ Developers, builders and landowners bringing new homes, subdivisions and commerc
 
 - [Home](https://harrisondev.org/): services, concept studies, markets, approach and questions
 - [Cargo Ridge concept study](https://harrisondev.org/studies/cargo-ridge/): an independent concept for nine shipping-container estate homes
+- [Dx City: the Diagnosis Skyline](https://harrisondev.org/dx-city/): every FY2027 mental health ICD-10-CM code (F01–F99, Z55–Z65) as an interactive 3D city, with search, copy, a saved code list and CSV download
 - [Privacy](https://harrisondev.org/privacy.html)
 
 ## Related

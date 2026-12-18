@@ -1,0 +1,773 @@
+﻿ICD-10-CM code,DSM-5-TR chapter,DSM-5-TR diagnosis,DSM-5-TR specifier or name,ICD-10-CM FY2027 title
+F70,Neurodevelopmental disorders,Intellectual developmental disorder,Mild,Mild intellectual disabilities
+F71,Neurodevelopmental disorders,Intellectual developmental disorder,Moderate,Moderate intellectual disabilities
+F72,Neurodevelopmental disorders,Intellectual developmental disorder,Severe,Severe intellectual disabilities
+F73,Neurodevelopmental disorders,Intellectual developmental disorder,Profound,Profound intellectual disabilities
+F79,Neurodevelopmental disorders,Intellectual developmental disorder,Unspecified,Unspecified intellectual disabilities
+F88,Neurodevelopmental disorders,Global developmental delay and other specified neurodevelopmental disorder,Global developmental delay / other specified neurodevelopmental disorder,Other disorders of psychological development
+F80.2,Neurodevelopmental disorders,Language disorder,Language disorder,Mixed receptive-expressive language disorder
+F80.0,Neurodevelopmental disorders,Speech sound disorder,Speech sound disorder,Phonological disorder
+F80.81,Neurodevelopmental disorders,Childhood-onset fluency disorder,Childhood-onset fluency disorder (stuttering),Childhood onset fluency disorder
+F98.5,Neurodevelopmental disorders,Childhood-onset fluency disorder,Adult-onset fluency disorder,Adult onset fluency disorder
+F80.82,Neurodevelopmental disorders,Social (pragmatic) communication disorder,Social (pragmatic) communication disorder,Social pragmatic communication disorder
+F80.9,Neurodevelopmental disorders,Unspecified communication disorder,Unspecified communication disorder,"Developmental disorder of speech and language, unspecified"
+F84.0,Neurodevelopmental disorders,Autism spectrum disorder,Autism spectrum disorder,Autistic disorder
+F90.2,Neurodevelopmental disorders,ADHD,Combined presentation,"Attention-deficit hyperactivity disorder, combined type"
+F90.0,Neurodevelopmental disorders,ADHD,Predominantly inattentive,"Attention-deficit hyperactivity disorder, predominantly inattentive type"
+F90.1,Neurodevelopmental disorders,ADHD,Predominantly hyperactive/impulsive,"Attention-deficit hyperactivity disorder, predominantly hyperactive type"
+F90.8,Neurodevelopmental disorders,ADHD,Other specified,"Attention-deficit hyperactivity disorder, other type"
+F90.9,Neurodevelopmental disorders,ADHD,Unspecified,"Attention-deficit hyperactivity disorder, unspecified type"
+F81.0,Neurodevelopmental disorders,Specific learning disorder,With impairment in reading,Specific reading disorder
+F81.81,Neurodevelopmental disorders,Specific learning disorder,With impairment in written expression,Disorder of written expression
+F81.2,Neurodevelopmental disorders,Specific learning disorder,With impairment in mathematics,Mathematics disorder
+F82,Neurodevelopmental disorders,Developmental coordination disorder,Developmental coordination disorder,Specific developmental disorder of motor function
+F98.4,Neurodevelopmental disorders,Stereotypic movement disorder,Stereotypic movement disorder,Stereotyped movement disorders
+F95.2,Neurodevelopmental disorders,Tic disorders,Tourette's disorder,Tourette's disorder
+F95.1,Neurodevelopmental disorders,Tic disorders,Persistent (chronic) motor or vocal tic disorder,Chronic motor or vocal tic disorder
+F95.0,Neurodevelopmental disorders,Tic disorders,Provisional tic disorder,Transient tic disorder
+F95.8,Neurodevelopmental disorders,Tic disorders,Other specified,Other tic disorders
+F95.9,Neurodevelopmental disorders,Tic disorders,Unspecified,"Tic disorder, unspecified"
+F89,Neurodevelopmental disorders,Unspecified neurodevelopmental disorder,Unspecified neurodevelopmental disorder,Unspecified disorder of psychological development
+F21,Schizophrenia spectrum and other psychotic disorders,Schizotypal personality disorder,Schizotypal personality disorder,Schizotypal disorder
+F22,Schizophrenia spectrum and other psychotic disorders,Delusional disorder,Delusional disorder,Delusional disorders
+F23,Schizophrenia spectrum and other psychotic disorders,Brief psychotic disorder,Brief psychotic disorder,Brief psychotic disorder
+F20.81,Schizophrenia spectrum and other psychotic disorders,Schizophreniform disorder,Schizophreniform disorder,Schizophreniform disorder
+F20.9,Schizophrenia spectrum and other psychotic disorders,Schizophrenia,Schizophrenia,"Schizophrenia, unspecified"
+F25.0,Schizophrenia spectrum and other psychotic disorders,Schizoaffective disorder,Bipolar type,"Schizoaffective disorder, bipolar type"
+F25.1,Schizophrenia spectrum and other psychotic disorders,Schizoaffective disorder,Depressive type,"Schizoaffective disorder, depressive type"
+F06.2,Schizophrenia spectrum and other psychotic disorders,Psychotic disorder due to another medical condition,With delusions,Psychotic disorder with delusions due to known physiological condition
+F06.0,Schizophrenia spectrum and other psychotic disorders,Psychotic disorder due to another medical condition,With hallucinations,Psychotic disorder with hallucinations due to known physiological condition
+F06.1,Schizophrenia spectrum and other psychotic disorders,Catatonia,Associated with another mental disorder / due to another medical condition / unspecified,Catatonic disorder due to known physiological condition
+F28,Schizophrenia spectrum and other psychotic disorders,Other and unspecified psychotic disorder,Other specified,Other psychotic disorder not due to a substance or known physiological condition
+F29,Schizophrenia spectrum and other psychotic disorders,Other and unspecified psychotic disorder,Unspecified,Unspecified psychosis not due to a substance or known physiological condition
+F31.11,Bipolar and related disorders,Bipolar I disorder,"Manic, mild","Bipolar disorder, current episode manic without psychotic features, mild"
+F31.12,Bipolar and related disorders,Bipolar I disorder,"Manic, moderate","Bipolar disorder, current episode manic without psychotic features, moderate"
+F31.13,Bipolar and related disorders,Bipolar I disorder,"Manic, severe","Bipolar disorder, current episode manic without psychotic features, severe"
+F31.2,Bipolar and related disorders,Bipolar I disorder,"Manic, with psychotic features","Bipolar disorder, current episode manic severe with psychotic features"
+F31.73,Bipolar and related disorders,Bipolar I disorder,"Manic, in partial remission","Bipolar disorder, in partial remission, most recent episode manic"
+F31.74,Bipolar and related disorders,Bipolar I disorder,"Manic, in full remission","Bipolar disorder, in full remission, most recent episode manic"
+F31.0,Bipolar and related disorders,Bipolar I disorder,Hypomanic,"Bipolar disorder, current episode hypomanic"
+F31.71,Bipolar and related disorders,Bipolar I disorder,"Hypomanic, in partial remission","Bipolar disorder, in partial remission, most recent episode hypomanic"
+F31.72,Bipolar and related disorders,Bipolar I disorder,"Hypomanic, in full remission","Bipolar disorder, in full remission, most recent episode hypomanic"
+F31.31,Bipolar and related disorders,Bipolar I disorder,"Depressed, mild","Bipolar disorder, current episode depressed, mild"
+F31.32,Bipolar and related disorders,Bipolar I disorder,"Depressed, moderate","Bipolar disorder, current episode depressed, moderate"
+F31.4,Bipolar and related disorders,Bipolar I disorder,"Depressed, severe","Bipolar disorder, current episode depressed, severe, without psychotic features"
+F31.5,Bipolar and related disorders,Bipolar I disorder,"Depressed, with psychotic features","Bipolar disorder, current episode depressed, severe, with psychotic features"
+F31.75,Bipolar and related disorders,Bipolar I disorder,"Depressed, in partial remission","Bipolar disorder, in partial remission, most recent episode depressed"
+F31.76,Bipolar and related disorders,Bipolar I disorder,"Depressed, in full remission","Bipolar disorder, in full remission, most recent episode depressed"
+F31.9,Bipolar and related disorders,Bipolar I disorder,Episode unspecified / unspecified bipolar and related disorder,"Bipolar disorder, unspecified"
+F31.81,Bipolar and related disorders,Bipolar II disorder,Bipolar II disorder,Bipolar II disorder
+F34.0,Bipolar and related disorders,Cyclothymic disorder,Cyclothymic disorder,Cyclothymic disorder
+F06.33,Bipolar and related disorders,Bipolar disorder due to another medical condition,With manic or hypomanic-like episode,Mood disorder due to known physiological condition with manic features
+F06.34,Bipolar and related disorders,Bipolar disorder due to another medical condition,With mixed features,Mood disorder due to known physiological condition with mixed features
+F31.89,Bipolar and related disorders,Other specified bipolar and related disorder,Other specified bipolar and related disorder,Other bipolar disorder
+F39,Bipolar and related disorders,Unspecified mood disorder,Unspecified mood disorder,Unspecified mood [affective] disorder
+F34.81,Depressive disorders,Disruptive mood dysregulation disorder,Disruptive mood dysregulation disorder,Disruptive mood dysregulation disorder
+F32.0,Depressive disorders,"Major depressive disorder, single episode",Mild,"Major depressive disorder, single episode, mild"
+F32.1,Depressive disorders,"Major depressive disorder, single episode",Moderate,"Major depressive disorder, single episode, moderate"
+F32.2,Depressive disorders,"Major depressive disorder, single episode",Severe,"Major depressive disorder, single episode, severe without psychotic features"
+F32.3,Depressive disorders,"Major depressive disorder, single episode",With psychotic features,"Major depressive disorder, single episode, severe with psychotic features"
+F32.4,Depressive disorders,"Major depressive disorder, single episode",In partial remission,"Major depressive disorder, single episode, in partial remission"
+F32.5,Depressive disorders,"Major depressive disorder, single episode",In full remission,"Major depressive disorder, single episode, in full remission"
+F32.9,Depressive disorders,"Major depressive disorder, single episode",Unspecified,"Major depressive disorder, single episode, unspecified"
+F33.0,Depressive disorders,"Major depressive disorder, recurrent",Mild,"Major depressive disorder, recurrent, mild"
+F33.1,Depressive disorders,"Major depressive disorder, recurrent",Moderate,"Major depressive disorder, recurrent, moderate"
+F33.2,Depressive disorders,"Major depressive disorder, recurrent",Severe,"Major depressive disorder, recurrent severe without psychotic features"
+F33.3,Depressive disorders,"Major depressive disorder, recurrent",With psychotic features,"Major depressive disorder, recurrent, severe with psychotic symptoms"
+F33.41,Depressive disorders,"Major depressive disorder, recurrent",In partial remission,"Major depressive disorder, recurrent, in partial remission"
+F33.42,Depressive disorders,"Major depressive disorder, recurrent",In full remission,"Major depressive disorder, recurrent, in full remission"
+F33.9,Depressive disorders,"Major depressive disorder, recurrent",Unspecified,"Major depressive disorder, recurrent, unspecified"
+F34.1,Depressive disorders,Persistent depressive disorder,Persistent depressive disorder,Dysthymic disorder
+F32.81,Depressive disorders,Premenstrual dysphoric disorder,Premenstrual dysphoric disorder,Premenstrual dysphoric disorder
+F06.31,Depressive disorders,Depressive disorder due to another medical condition,With depressive features,Mood disorder due to known physiological condition with depressive features
+F06.32,Depressive disorders,Depressive disorder due to another medical condition,With major depressive-like episode,Mood disorder due to known physiological condition with major depressive-like episode
+F32.89,Depressive disorders,Other and unspecified depressive disorder,Other specified,Other specified depressive episodes
+F32.A,Depressive disorders,Other and unspecified depressive disorder,Unspecified,"Depression, unspecified"
+F93.0,Anxiety disorders,Separation anxiety disorder,Separation anxiety disorder,Separation anxiety disorder of childhood
+F94.0,Anxiety disorders,Selective mutism,Selective mutism,Selective mutism
+F40.218,Anxiety disorders,Specific phobia,Animal,Other animal type phobia
+F40.228,Anxiety disorders,Specific phobia,Natural environment,Other natural environment type phobia
+F40.230,Anxiety disorders,Specific phobia,Fear of blood,Fear of blood
+F40.231,Anxiety disorders,Specific phobia,Fear of injections and transfusions,Fear of injections and transfusions
+F40.232,Anxiety disorders,Specific phobia,Fear of other medical care,Fear of other medical care
+F40.233,Anxiety disorders,Specific phobia,Fear of injury,Fear of injury
+F40.248,Anxiety disorders,Specific phobia,Situational,Other situational type phobia
+F40.298,Anxiety disorders,Specific phobia,Other,Other specified phobia
+F40.10,Anxiety disorders,Social anxiety disorder,Social anxiety disorder,"Social phobia, unspecified"
+F41.0,Anxiety disorders,Panic disorder,Panic disorder,Panic disorder [episodic paroxysmal anxiety]
+F40.00,Anxiety disorders,Agoraphobia,Agoraphobia,"Agoraphobia, unspecified"
+F41.1,Anxiety disorders,Generalized anxiety disorder,Generalized anxiety disorder,Generalized anxiety disorder
+F06.4,Anxiety disorders,Anxiety disorder due to another medical condition,Anxiety disorder due to another medical condition,Anxiety disorder due to known physiological condition
+F41.8,Anxiety disorders,Other and unspecified anxiety disorder,Other specified,Other specified anxiety disorders
+F41.9,Anxiety disorders,Other and unspecified anxiety disorder,Unspecified,"Anxiety disorder, unspecified"
+F42.2,Obsessive-compulsive and related disorders,Obsessive-compulsive disorder,Obsessive-compulsive disorder,Mixed obsessional thoughts and acts
+F45.22,Obsessive-compulsive and related disorders,Body dysmorphic disorder,Body dysmorphic disorder,Body dysmorphic disorder
+F42.3,Obsessive-compulsive and related disorders,Hoarding disorder,Hoarding disorder,Hoarding disorder
+F63.3,Obsessive-compulsive and related disorders,Trichotillomania,Trichotillomania (hair-pulling disorder),Trichotillomania
+F42.4,Obsessive-compulsive and related disorders,Excoriation disorder,Excoriation (skin-picking) disorder,Excoriation (skin-picking) disorder
+F06.8,Obsessive-compulsive and related disorders,OCD due to another medical condition,OCD due to another medical condition / other specified mental disorder due to another medical condition,Other specified mental disorders due to known physiological condition
+F42.8,Obsessive-compulsive and related disorders,Other and unspecified OCD,Other specified,Other obsessive-compulsive disorder
+F42.9,Obsessive-compulsive and related disorders,Other and unspecified OCD,Unspecified,"Obsessive-compulsive disorder, unspecified"
+F94.1,Trauma- and stressor-related disorders,Reactive attachment disorder,Reactive attachment disorder,Reactive attachment disorder of childhood
+F94.2,Trauma- and stressor-related disorders,Disinhibited social engagement disorder,Disinhibited social engagement disorder,Disinhibited attachment disorder of childhood
+F43.10,Trauma- and stressor-related disorders,Posttraumatic stress disorder,Posttraumatic stress disorder,"Post-traumatic stress disorder, unspecified"
+F43.0,Trauma- and stressor-related disorders,Acute stress disorder,Acute stress disorder,Acute stress reaction
+F43.21,Trauma- and stressor-related disorders,Adjustment disorders,With depressed mood,Adjustment disorder with depressed mood
+F43.22,Trauma- and stressor-related disorders,Adjustment disorders,With anxiety,Adjustment disorder with anxiety
+F43.23,Trauma- and stressor-related disorders,Adjustment disorders,With mixed anxiety and depressed mood,Adjustment disorder with mixed anxiety and depressed mood
+F43.24,Trauma- and stressor-related disorders,Adjustment disorders,With disturbance of conduct,Adjustment disorder with disturbance of conduct
+F43.25,Trauma- and stressor-related disorders,Adjustment disorders,With mixed disturbance of emotions and conduct,Adjustment disorder with mixed disturbance of emotions and conduct
+F43.20,Trauma- and stressor-related disorders,Adjustment disorders,Unspecified,"Adjustment disorder, unspecified"
+F43.81,Trauma- and stressor-related disorders,Prolonged grief disorder,Prolonged grief disorder,Prolonged grief disorder
+F43.89,Trauma- and stressor-related disorders,Other and unspecified trauma disorder,Other specified,Other reactions to severe stress
+F43.9,Trauma- and stressor-related disorders,Other and unspecified trauma disorder,Unspecified,"Reaction to severe stress, unspecified"
+F44.81,Dissociative disorders,Dissociative identity disorder,Dissociative identity disorder,Dissociative identity disorder
+F44.0,Dissociative disorders,Dissociative amnesia,Dissociative amnesia,Dissociative amnesia
+F44.1,Dissociative disorders,Dissociative amnesia,With dissociative fugue,Dissociative fugue
+F48.1,Dissociative disorders,Depersonalization/derealization disorder,Depersonalization/derealization disorder,Depersonalization-derealization syndrome
+F44.89,Dissociative disorders,Other and unspecified dissociative disorder,Other specified,Other dissociative and conversion disorders
+F44.9,Dissociative disorders,Other and unspecified dissociative disorder,Unspecified,"Dissociative and conversion disorder, unspecified"
+F45.1,Somatic symptom and related disorders,Somatic symptom disorder,Somatic symptom disorder,Undifferentiated somatoform disorder
+F45.21,Somatic symptom and related disorders,Illness anxiety disorder,Illness anxiety disorder,Hypochondriasis
+F44.4,Somatic symptom and related disorders,Functional neurological symptom disorder,"With weakness, abnormal movement, swallowing or speech symptom",Conversion disorder with motor symptom or deficit
+F44.5,Somatic symptom and related disorders,Functional neurological symptom disorder,With attacks or seizures,Conversion disorder with seizures or convulsions
+F44.6,Somatic symptom and related disorders,Functional neurological symptom disorder,With anesthesia or special sensory symptom,Conversion disorder with sensory symptom or deficit
+F44.7,Somatic symptom and related disorders,Functional neurological symptom disorder,With mixed symptoms,Conversion disorder with mixed symptom presentation
+F54,Somatic symptom and related disorders,Psychological factors affecting other medical conditions,Psychological factors affecting other medical conditions,Psychological and behavioral factors associated with disorders or diseases classified elsewhere
+F68.10,Somatic symptom and related disorders,Factitious disorder,Imposed on self,"Factitious disorder imposed on self, unspecified"
+F68.A,Somatic symptom and related disorders,Factitious disorder,Imposed on another,Factitious disorder imposed on another
+F45.8,Somatic symptom and related disorders,Other and unspecified somatic symptom disorder,Other specified,Other somatoform disorders
+F45.9,Somatic symptom and related disorders,Other and unspecified somatic symptom disorder,Unspecified,"Somatoform disorder, unspecified"
+F98.3,Feeding and eating disorders,Pica,In children and adolescents,Pica of infancy and childhood
+F50.83,Feeding and eating disorders,Pica,In adults,Pica in adults
+F98.21,Feeding and eating disorders,Rumination disorder,"In infants, children and adolescents",Rumination disorder of infancy and childhood
+F50.84,Feeding and eating disorders,Rumination disorder,In adults,Rumination disorder in adults
+F50.82,Feeding and eating disorders,Avoidant/restrictive food intake disorder,Avoidant/restrictive food intake disorder,Avoidant/restrictive food intake disorder
+F50.010,Feeding and eating disorders,"Anorexia nervosa, restricting type",Mild,"Anorexia nervosa, restricting type, mild"
+F50.011,Feeding and eating disorders,"Anorexia nervosa, restricting type",Moderate,"Anorexia nervosa, restricting type, moderate"
+F50.012,Feeding and eating disorders,"Anorexia nervosa, restricting type",Severe,"Anorexia nervosa, restricting type, severe"
+F50.013,Feeding and eating disorders,"Anorexia nervosa, restricting type",Extreme,"Anorexia nervosa, restricting type, extreme"
+F50.014,Feeding and eating disorders,"Anorexia nervosa, restricting type",In partial or full remission,"Anorexia nervosa, restricting type, in remission"
+F50.019,Feeding and eating disorders,"Anorexia nervosa, restricting type",Unspecified,"Anorexia nervosa, restricting type, unspecified"
+F50.020,Feeding and eating disorders,"Anorexia nervosa, binge-eating/purging type",Mild,"Anorexia nervosa, binge eating/purging type, mild"
+F50.021,Feeding and eating disorders,"Anorexia nervosa, binge-eating/purging type",Moderate,"Anorexia nervosa, binge eating/purging type, moderate"
+F50.022,Feeding and eating disorders,"Anorexia nervosa, binge-eating/purging type",Severe,"Anorexia nervosa, binge eating/purging type, severe"
+F50.023,Feeding and eating disorders,"Anorexia nervosa, binge-eating/purging type",Extreme,"Anorexia nervosa, binge eating/purging type, extreme"
+F50.024,Feeding and eating disorders,"Anorexia nervosa, binge-eating/purging type",In partial or full remission,"Anorexia nervosa, binge eating/purging type, in remission"
+F50.029,Feeding and eating disorders,"Anorexia nervosa, binge-eating/purging type",Unspecified,"Anorexia nervosa, binge eating/purging type, unspecified"
+F50.21,Feeding and eating disorders,Bulimia nervosa,Mild,"Bulimia nervosa, mild"
+F50.22,Feeding and eating disorders,Bulimia nervosa,Moderate,"Bulimia nervosa, moderate"
+F50.23,Feeding and eating disorders,Bulimia nervosa,Severe,"Bulimia nervosa, severe"
+F50.24,Feeding and eating disorders,Bulimia nervosa,Extreme,"Bulimia nervosa, extreme"
+F50.25,Feeding and eating disorders,Bulimia nervosa,In partial or full remission,"Bulimia nervosa, in remission"
+F50.20,Feeding and eating disorders,Bulimia nervosa,Unspecified,"Bulimia nervosa, unspecified"
+F50.810,Feeding and eating disorders,Binge-eating disorder,Mild,"Binge eating disorder, mild"
+F50.811,Feeding and eating disorders,Binge-eating disorder,Moderate,"Binge eating disorder, moderate"
+F50.812,Feeding and eating disorders,Binge-eating disorder,Severe,"Binge eating disorder, severe"
+F50.813,Feeding and eating disorders,Binge-eating disorder,Extreme,"Binge eating disorder, extreme"
+F50.814,Feeding and eating disorders,Binge-eating disorder,In partial or full remission,"Binge eating disorder, in remission"
+F50.819,Feeding and eating disorders,Binge-eating disorder,Unspecified,"Binge eating disorder, unspecified"
+F50.89,Feeding and eating disorders,Other and unspecified eating disorder,Other specified,Other specified eating disorder
+F50.9,Feeding and eating disorders,Other and unspecified eating disorder,Unspecified,"Eating disorder, unspecified"
+F98.0,Elimination disorders,Enuresis,Enuresis,Enuresis not due to a substance or known physiological condition
+F98.1,Elimination disorders,Encopresis,Encopresis,Encopresis not due to a substance or known physiological condition
+N39.498,Elimination disorders,Other specified elimination disorder,With urinary symptoms,Other specified urinary incontinence
+R15.9,Elimination disorders,Other specified elimination disorder,With fecal symptoms (also unspecified),Full incontinence of feces
+R32,Elimination disorders,Unspecified elimination disorder,With urinary symptoms,Unspecified urinary incontinence
+F51.01,Sleep-wake disorders,Insomnia disorder,Insomnia disorder,Primary insomnia
+G47.09,Sleep-wake disorders,Insomnia disorder,Other specified,Other insomnia
+G47.00,Sleep-wake disorders,Insomnia disorder,Unspecified,"Insomnia, unspecified"
+F51.11,Sleep-wake disorders,Hypersomnolence disorder,Hypersomnolence disorder,Primary hypersomnia
+G47.19,Sleep-wake disorders,Hypersomnolence disorder,Other specified,Other hypersomnia
+G47.10,Sleep-wake disorders,Hypersomnolence disorder,Unspecified,"Hypersomnia, unspecified"
+G47.411,Sleep-wake disorders,Narcolepsy,"Type 1, with cataplexy or hypocretin deficiency",Narcolepsy with cataplexy
+G47.419,Sleep-wake disorders,Narcolepsy,"Type 2, without either",Narcolepsy without cataplexy
+G47.421,Sleep-wake disorders,Narcolepsy,"Type 1, due to a medical condition",Narcolepsy in conditions classified elsewhere with cataplexy
+G47.429,Sleep-wake disorders,Narcolepsy,"Type 2, due to a medical condition",Narcolepsy in conditions classified elsewhere without cataplexy
+G47.33,Sleep-wake disorders,Obstructive sleep apnea hypopnea,Obstructive sleep apnea hypopnea,Obstructive sleep apnea (adult) (pediatric)
+G47.31,Sleep-wake disorders,Central sleep apnea,Idiopathic,Primary central sleep apnea
+R06.3,Sleep-wake disorders,Central sleep apnea,Cheyne-Stokes breathing,Periodic breathing
+G47.37,Sleep-wake disorders,Central sleep apnea,Comorbid with opioid use,Central sleep apnea in conditions classified elsewhere
+G47.34,Sleep-wake disorders,Sleep-related hypoventilation,Idiopathic,Idiopathic sleep related nonobstructive alveolar hypoventilation
+G47.35,Sleep-wake disorders,Sleep-related hypoventilation,Congenital central alveolar,Congenital central alveolar hypoventilation syndrome
+G47.36,Sleep-wake disorders,Sleep-related hypoventilation,Comorbid,Sleep related hypoventilation in conditions classified elsewhere
+G47.21,Sleep-wake disorders,Circadian rhythm sleep-wake disorders,Delayed sleep phase,"Circadian rhythm sleep disorder, delayed sleep phase type"
+G47.22,Sleep-wake disorders,Circadian rhythm sleep-wake disorders,Advanced sleep phase,"Circadian rhythm sleep disorder, advanced sleep phase type"
+G47.23,Sleep-wake disorders,Circadian rhythm sleep-wake disorders,Irregular sleep-wake,"Circadian rhythm sleep disorder, irregular sleep wake type"
+G47.24,Sleep-wake disorders,Circadian rhythm sleep-wake disorders,Non-24-hour sleep-wake,"Circadian rhythm sleep disorder, free running type"
+G47.26,Sleep-wake disorders,Circadian rhythm sleep-wake disorders,Shift work,"Circadian rhythm sleep disorder, shift work type"
+G47.20,Sleep-wake disorders,Circadian rhythm sleep-wake disorders,Unspecified,"Circadian rhythm sleep disorder, unspecified type"
+F51.3,Sleep-wake disorders,Non-REM sleep arousal disorders,Sleepwalking type,Sleepwalking [somnambulism]
+F51.4,Sleep-wake disorders,Non-REM sleep arousal disorders,Sleep terror type,Sleep terrors [night terrors]
+F51.5,Sleep-wake disorders,Nightmare disorder,Nightmare disorder,Nightmare disorder
+G47.52,Sleep-wake disorders,REM sleep behavior disorder,REM sleep behavior disorder,REM sleep behavior disorder
+G25.81,Sleep-wake disorders,Restless legs syndrome,Restless legs syndrome,Restless legs syndrome
+G47.8,Sleep-wake disorders,Other and unspecified sleep-wake disorder,Other specified,Other sleep disorders
+G47.9,Sleep-wake disorders,Other and unspecified sleep-wake disorder,Unspecified,"Sleep disorder, unspecified"
+F52.32,Sexual dysfunctions,Delayed ejaculation,Delayed ejaculation,Male orgasmic disorder
+F52.21,Sexual dysfunctions,Erectile disorder,Erectile disorder,Male erectile disorder
+F52.31,Sexual dysfunctions,Female orgasmic disorder,Female orgasmic disorder,Female orgasmic disorder
+F52.22,Sexual dysfunctions,Female sexual interest/arousal disorder,Female sexual interest/arousal disorder,Female sexual arousal disorder
+F52.6,Sexual dysfunctions,Genito-pelvic pain/penetration disorder,Genito-pelvic pain/penetration disorder,Dyspareunia not due to a substance or known physiological condition
+F52.0,Sexual dysfunctions,Male hypoactive sexual desire disorder,Male hypoactive sexual desire disorder,Hypoactive sexual desire disorder
+F52.4,Sexual dysfunctions,Premature (early) ejaculation,Premature (early) ejaculation,Premature ejaculation
+F52.8,Sexual dysfunctions,Other and unspecified sexual dysfunction,Other specified,Other sexual dysfunction not due to a substance or known physiological condition
+F52.9,Sexual dysfunctions,Other and unspecified sexual dysfunction,Unspecified,Unspecified sexual dysfunction not due to a substance or known physiological condition
+F64.2,Gender dysphoria,Gender dysphoria in children,Gender dysphoria in children,Gender identity disorder of childhood
+F64.0,Gender dysphoria,Gender dysphoria in adolescents and adults,Gender dysphoria in adolescents and adults,Transsexualism
+F64.8,Gender dysphoria,Other and unspecified gender dysphoria,Other specified,Other gender identity disorders
+F64.9,Gender dysphoria,Other and unspecified gender dysphoria,Unspecified,"Gender identity disorder, unspecified"
+F91.3,"Disruptive, impulse-control, and conduct disorders",Oppositional defiant disorder,Oppositional defiant disorder,Oppositional defiant disorder
+F63.81,"Disruptive, impulse-control, and conduct disorders",Intermittent explosive disorder,Intermittent explosive disorder,Intermittent explosive disorder
+F91.1,"Disruptive, impulse-control, and conduct disorders",Conduct disorder,Childhood-onset type,"Conduct disorder, childhood-onset type"
+F91.2,"Disruptive, impulse-control, and conduct disorders",Conduct disorder,Adolescent-onset type,"Conduct disorder, adolescent-onset type"
+F91.9,"Disruptive, impulse-control, and conduct disorders",Conduct disorder,"Unspecified onset / unspecified disruptive, impulse-control, and conduct disorder","Conduct disorder, unspecified"
+F63.1,"Disruptive, impulse-control, and conduct disorders",Pyromania,Pyromania,Pyromania
+F63.2,"Disruptive, impulse-control, and conduct disorders",Kleptomania,Kleptomania,Kleptomania
+F91.8,"Disruptive, impulse-control, and conduct disorders",Other specified disruptive disorder,"Other specified disruptive, impulse-control, and conduct disorder",Other conduct disorders
+F10.10,Substance-related and addictive disorders,Alcohol,"Use disorder, mild","Alcohol abuse, uncomplicated"
+F10.11,Substance-related and addictive disorders,Alcohol,"Use disorder, mild, in remission","Alcohol abuse, in remission"
+F10.20,Substance-related and addictive disorders,Alcohol,"Use disorder, moderate or severe","Alcohol dependence, uncomplicated"
+F10.21,Substance-related and addictive disorders,Alcohol,"Use disorder, moderate or severe, in remission","Alcohol dependence, in remission"
+F10.120,Substance-related and addictive disorders,Alcohol,"Intoxication, with mild use disorder","Alcohol abuse with intoxication, uncomplicated"
+F10.220,Substance-related and addictive disorders,Alcohol,"Intoxication, with moderate or severe use disorder","Alcohol dependence with intoxication, uncomplicated"
+F10.920,Substance-related and addictive disorders,Alcohol,"Intoxication, without use disorder","Alcohol use, unspecified with intoxication, uncomplicated"
+F10.121,Substance-related and addictive disorders,Alcohol,"Intoxication delirium, with mild use disorder",Alcohol abuse with intoxication delirium
+F10.221,Substance-related and addictive disorders,Alcohol,"Intoxication delirium, with moderate or severe use disorder",Alcohol dependence with intoxication delirium
+F10.921,Substance-related and addictive disorders,Alcohol,"Intoxication delirium, without use disorder","Alcohol use, unspecified with intoxication delirium"
+F10.130,Substance-related and addictive disorders,Alcohol,"Withdrawal, no perceptual disturbance, with mild use disorder","Alcohol abuse with withdrawal, uncomplicated"
+F10.230,Substance-related and addictive disorders,Alcohol,"Withdrawal, no perceptual disturbance, with moderate or severe use disorder","Alcohol dependence with withdrawal, uncomplicated"
+F10.930,Substance-related and addictive disorders,Alcohol,"Withdrawal, no perceptual disturbance, without use disorder","Alcohol use, unspecified with withdrawal, uncomplicated"
+F10.132,Substance-related and addictive disorders,Alcohol,"Withdrawal, with perceptual disturbance, with mild use disorder",Alcohol abuse with withdrawal with perceptual disturbance
+F10.232,Substance-related and addictive disorders,Alcohol,"Withdrawal, with perceptual disturbance, with moderate or severe use disorder",Alcohol dependence with withdrawal with perceptual disturbance
+F10.932,Substance-related and addictive disorders,Alcohol,"Withdrawal, with perceptual disturbance, without use disorder","Alcohol use, unspecified with withdrawal with perceptual disturbance"
+F10.131,Substance-related and addictive disorders,Alcohol,"Withdrawal delirium, with mild use disorder",Alcohol abuse with withdrawal delirium
+F10.231,Substance-related and addictive disorders,Alcohol,"Withdrawal delirium, with moderate or severe use disorder",Alcohol dependence with withdrawal delirium
+F10.931,Substance-related and addictive disorders,Alcohol,"Withdrawal delirium, without use disorder","Alcohol use, unspecified with withdrawal delirium"
+F10.159,Substance-related and addictive disorders,Alcohol,"Induced psychotic disorder, with mild use disorder","Alcohol abuse with alcohol-induced psychotic disorder, unspecified"
+F10.259,Substance-related and addictive disorders,Alcohol,"Induced psychotic disorder, with moderate or severe use disorder","Alcohol dependence with alcohol-induced psychotic disorder, unspecified"
+F10.959,Substance-related and addictive disorders,Alcohol,"Induced psychotic disorder, without use disorder","Alcohol use, unspecified with alcohol-induced psychotic disorder, unspecified"
+F10.14,Substance-related and addictive disorders,Alcohol,"Induced bipolar or depressive disorder, with mild use disorder",Alcohol abuse with alcohol-induced mood disorder
+F10.24,Substance-related and addictive disorders,Alcohol,"Induced bipolar or depressive disorder, with moderate or severe use disorder",Alcohol dependence with alcohol-induced mood disorder
+F10.94,Substance-related and addictive disorders,Alcohol,"Induced bipolar or depressive disorder, without use disorder","Alcohol use, unspecified with alcohol-induced mood disorder"
+F10.180,Substance-related and addictive disorders,Alcohol,"Induced anxiety disorder, with mild use disorder",Alcohol abuse with alcohol-induced anxiety disorder
+F10.280,Substance-related and addictive disorders,Alcohol,"Induced anxiety disorder, with moderate or severe use disorder",Alcohol dependence with alcohol-induced anxiety disorder
+F10.980,Substance-related and addictive disorders,Alcohol,"Induced anxiety disorder, without use disorder","Alcohol use, unspecified with alcohol-induced anxiety disorder"
+F10.182,Substance-related and addictive disorders,Alcohol,"Induced sleep disorder, with mild use disorder",Alcohol abuse with alcohol-induced sleep disorder
+F10.282,Substance-related and addictive disorders,Alcohol,"Induced sleep disorder, with moderate or severe use disorder",Alcohol dependence with alcohol-induced sleep disorder
+F10.982,Substance-related and addictive disorders,Alcohol,"Induced sleep disorder, without use disorder","Alcohol use, unspecified with alcohol-induced sleep disorder"
+F10.181,Substance-related and addictive disorders,Alcohol,"Induced sexual dysfunction, with mild use disorder",Alcohol abuse with alcohol-induced sexual dysfunction
+F10.281,Substance-related and addictive disorders,Alcohol,"Induced sexual dysfunction, with moderate or severe use disorder",Alcohol dependence with alcohol-induced sexual dysfunction
+F10.981,Substance-related and addictive disorders,Alcohol,"Induced sexual dysfunction, without use disorder","Alcohol use, unspecified with alcohol-induced sexual dysfunction"
+F10.26,Substance-related and addictive disorders,Alcohol,"Major NCD, amnestic-confabulatory, with moderate or severe use disorder",Alcohol dependence with alcohol-induced persisting amnestic disorder
+F10.96,Substance-related and addictive disorders,Alcohol,"Major NCD, amnestic-confabulatory, without use disorder","Alcohol use, unspecified with alcohol-induced persisting amnestic disorder"
+F10.27,Substance-related and addictive disorders,Alcohol,"Major NCD, nonamnestic, with moderate or severe use disorder",Alcohol dependence with alcohol-induced persisting dementia
+F10.97,Substance-related and addictive disorders,Alcohol,"Major NCD, nonamnestic, without use disorder","Alcohol use, unspecified with alcohol-induced persisting dementia"
+F10.188,Substance-related and addictive disorders,Alcohol,"Mild NCD, with mild use disorder",Alcohol abuse with other alcohol-induced disorder
+F10.288,Substance-related and addictive disorders,Alcohol,"Mild NCD, with moderate or severe use disorder",Alcohol dependence with other alcohol-induced disorder
+F10.988,Substance-related and addictive disorders,Alcohol,"Mild NCD, without use disorder","Alcohol use, unspecified with other alcohol-induced disorder"
+F10.99,Substance-related and addictive disorders,Alcohol,Unspecified related disorder,"Alcohol use, unspecified with unspecified alcohol-induced disorder"
+F12.10,Substance-related and addictive disorders,Cannabis,"Use disorder, mild","Cannabis abuse, uncomplicated"
+F12.11,Substance-related and addictive disorders,Cannabis,"Use disorder, mild, in remission","Cannabis abuse, in remission"
+F12.20,Substance-related and addictive disorders,Cannabis,"Use disorder, moderate or severe","Cannabis dependence, uncomplicated"
+F12.21,Substance-related and addictive disorders,Cannabis,"Use disorder, moderate or severe, in remission","Cannabis dependence, in remission"
+F12.120,Substance-related and addictive disorders,Cannabis,"Intoxication, no perceptual disturbance, with mild use disorder","Cannabis abuse with intoxication, uncomplicated"
+F12.220,Substance-related and addictive disorders,Cannabis,"Intoxication, no perceptual disturbance, with moderate or severe use disorder","Cannabis dependence with intoxication, uncomplicated"
+F12.920,Substance-related and addictive disorders,Cannabis,"Intoxication, no perceptual disturbance, without use disorder","Cannabis use, unspecified with intoxication, uncomplicated"
+F12.122,Substance-related and addictive disorders,Cannabis,"Intoxication, with perceptual disturbance, with mild use disorder",Cannabis abuse with intoxication with perceptual disturbance
+F12.222,Substance-related and addictive disorders,Cannabis,"Intoxication, with perceptual disturbance, with moderate or severe use disorder",Cannabis dependence with intoxication with perceptual disturbance
+F12.922,Substance-related and addictive disorders,Cannabis,"Intoxication, with perceptual disturbance, without use disorder","Cannabis use, unspecified with intoxication with perceptual disturbance"
+F12.121,Substance-related and addictive disorders,Cannabis,"Intoxication delirium, with mild use disorder",Cannabis abuse with intoxication delirium
+F12.221,Substance-related and addictive disorders,Cannabis,"Intoxication delirium, with moderate or severe use disorder",Cannabis dependence with intoxication delirium
+F12.921,Substance-related and addictive disorders,Cannabis,"Intoxication delirium, without use disorder","Cannabis use, unspecified with intoxication delirium"
+F12.13,Substance-related and addictive disorders,Cannabis,"Withdrawal, with mild use disorder",Cannabis abuse with withdrawal
+F12.23,Substance-related and addictive disorders,Cannabis,"Withdrawal, with moderate or severe use disorder",Cannabis dependence with withdrawal
+F12.93,Substance-related and addictive disorders,Cannabis,"Withdrawal, without use disorder","Cannabis use, unspecified with withdrawal"
+F12.159,Substance-related and addictive disorders,Cannabis,"Induced psychotic disorder, with mild use disorder","Cannabis abuse with psychotic disorder, unspecified"
+F12.259,Substance-related and addictive disorders,Cannabis,"Induced psychotic disorder, with moderate or severe use disorder","Cannabis dependence with psychotic disorder, unspecified"
+F12.959,Substance-related and addictive disorders,Cannabis,"Induced psychotic disorder, without use disorder","Cannabis use, unspecified with psychotic disorder, unspecified"
+F12.180,Substance-related and addictive disorders,Cannabis,"Induced anxiety disorder, with mild use disorder",Cannabis abuse with cannabis-induced anxiety disorder
+F12.280,Substance-related and addictive disorders,Cannabis,"Induced anxiety disorder, with moderate or severe use disorder",Cannabis dependence with cannabis-induced anxiety disorder
+F12.980,Substance-related and addictive disorders,Cannabis,"Induced anxiety disorder, without use disorder","Cannabis use, unspecified with anxiety disorder"
+F12.188,Substance-related and addictive disorders,Cannabis,"Induced sleep disorder, with mild use disorder",Cannabis abuse with other cannabis-induced disorder
+F12.288,Substance-related and addictive disorders,Cannabis,"Induced sleep disorder, with moderate or severe use disorder",Cannabis dependence with other cannabis-induced disorder
+F12.988,Substance-related and addictive disorders,Cannabis,"Induced sleep disorder, without use disorder","Cannabis use, unspecified with other cannabis-induced disorder"
+F12.99,Substance-related and addictive disorders,Cannabis,Unspecified related disorder,"Cannabis use, unspecified with unspecified cannabis-induced disorder"
+F16.10,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Use disorder, mild","Hallucinogen abuse, uncomplicated"
+F16.11,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Use disorder, mild, in remission","Hallucinogen abuse, in remission"
+F16.20,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Use disorder, moderate or severe","Hallucinogen dependence, uncomplicated"
+F16.21,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Use disorder, moderate or severe, in remission","Hallucinogen dependence, in remission"
+F16.120,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Intoxication, with mild use disorder","Hallucinogen abuse with intoxication, uncomplicated"
+F16.220,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Intoxication, with moderate or severe use disorder","Hallucinogen dependence with intoxication, uncomplicated"
+F16.920,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Intoxication, without use disorder","Hallucinogen use, unspecified with intoxication, uncomplicated"
+F16.121,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Intoxication delirium, with mild use disorder",Hallucinogen abuse with intoxication with delirium
+F16.221,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Intoxication delirium, with moderate or severe use disorder",Hallucinogen dependence with intoxication with delirium
+F16.921,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Intoxication delirium, without use disorder","Hallucinogen use, unspecified with intoxication with delirium"
+F16.159,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Induced psychotic disorder, with mild use disorder","Hallucinogen abuse with hallucinogen-induced psychotic disorder, unspecified"
+F16.259,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Induced psychotic disorder, with moderate or severe use disorder","Hallucinogen dependence with hallucinogen-induced psychotic disorder, unspecified"
+F16.959,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Induced psychotic disorder, without use disorder","Hallucinogen use, unspecified with hallucinogen-induced psychotic disorder, unspecified"
+F16.14,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Induced bipolar or depressive disorder, with mild use disorder",Hallucinogen abuse with hallucinogen-induced mood disorder
+F16.24,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Induced bipolar or depressive disorder, with moderate or severe use disorder",Hallucinogen dependence with hallucinogen-induced mood disorder
+F16.94,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Induced bipolar or depressive disorder, without use disorder","Hallucinogen use, unspecified with hallucinogen-induced mood disorder"
+F16.180,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Induced anxiety disorder, with mild use disorder",Hallucinogen abuse with hallucinogen-induced anxiety disorder
+F16.280,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Induced anxiety disorder, with moderate or severe use disorder",Hallucinogen dependence with hallucinogen-induced anxiety disorder
+F16.980,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine","Induced anxiety disorder, without use disorder","Hallucinogen use, unspecified with hallucinogen-induced anxiety disorder"
+F16.983,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine",Hallucinogen persisting perception disorder,"Hallucinogen use, unspecified with hallucinogen persisting perception disorder (flashbacks)"
+F16.99,Substance-related and addictive disorders,"Hallucinogens, including phencyclidine",Unspecified related disorder,"Hallucinogen use, unspecified with unspecified hallucinogen-induced disorder"
+F18.10,Substance-related and addictive disorders,Inhalants,"Use disorder, mild","Inhalant abuse, uncomplicated"
+F18.11,Substance-related and addictive disorders,Inhalants,"Use disorder, mild, in remission","Inhalant abuse, in remission"
+F18.20,Substance-related and addictive disorders,Inhalants,"Use disorder, moderate or severe","Inhalant dependence, uncomplicated"
+F18.21,Substance-related and addictive disorders,Inhalants,"Use disorder, moderate or severe, in remission","Inhalant dependence, in remission"
+F18.120,Substance-related and addictive disorders,Inhalants,"Intoxication, with mild use disorder","Inhalant abuse with intoxication, uncomplicated"
+F18.220,Substance-related and addictive disorders,Inhalants,"Intoxication, with moderate or severe use disorder","Inhalant dependence with intoxication, uncomplicated"
+F18.920,Substance-related and addictive disorders,Inhalants,"Intoxication, without use disorder","Inhalant use, unspecified with intoxication, uncomplicated"
+F18.121,Substance-related and addictive disorders,Inhalants,"Intoxication delirium, with mild use disorder",Inhalant abuse with intoxication delirium
+F18.221,Substance-related and addictive disorders,Inhalants,"Intoxication delirium, with moderate or severe use disorder",Inhalant dependence with intoxication delirium
+F18.921,Substance-related and addictive disorders,Inhalants,"Intoxication delirium, without use disorder","Inhalant use, unspecified with intoxication with delirium"
+F18.159,Substance-related and addictive disorders,Inhalants,"Induced psychotic disorder, with mild use disorder","Inhalant abuse with inhalant-induced psychotic disorder, unspecified"
+F18.259,Substance-related and addictive disorders,Inhalants,"Induced psychotic disorder, with moderate or severe use disorder","Inhalant dependence with inhalant-induced psychotic disorder, unspecified"
+F18.959,Substance-related and addictive disorders,Inhalants,"Induced psychotic disorder, without use disorder","Inhalant use, unspecified with inhalant-induced psychotic disorder, unspecified"
+F18.14,Substance-related and addictive disorders,Inhalants,"Induced depressive disorder, with mild use disorder",Inhalant abuse with inhalant-induced mood disorder
+F18.24,Substance-related and addictive disorders,Inhalants,"Induced depressive disorder, with moderate or severe use disorder",Inhalant dependence with inhalant-induced mood disorder
+F18.94,Substance-related and addictive disorders,Inhalants,"Induced depressive disorder, without use disorder","Inhalant use, unspecified with inhalant-induced mood disorder"
+F18.180,Substance-related and addictive disorders,Inhalants,"Induced anxiety disorder, with mild use disorder",Inhalant abuse with inhalant-induced anxiety disorder
+F18.280,Substance-related and addictive disorders,Inhalants,"Induced anxiety disorder, with moderate or severe use disorder",Inhalant dependence with inhalant-induced anxiety disorder
+F18.980,Substance-related and addictive disorders,Inhalants,"Induced anxiety disorder, without use disorder","Inhalant use, unspecified with inhalant-induced anxiety disorder"
+F18.17,Substance-related and addictive disorders,Inhalants,"Major NCD, with mild use disorder",Inhalant abuse with inhalant-induced dementia
+F18.27,Substance-related and addictive disorders,Inhalants,"Major NCD, with moderate or severe use disorder",Inhalant dependence with inhalant-induced dementia
+F18.97,Substance-related and addictive disorders,Inhalants,"Major NCD, without use disorder","Inhalant use, unspecified with inhalant-induced persisting dementia"
+F18.188,Substance-related and addictive disorders,Inhalants,"Mild NCD, with mild use disorder",Inhalant abuse with other inhalant-induced disorder
+F18.288,Substance-related and addictive disorders,Inhalants,"Mild NCD, with moderate or severe use disorder",Inhalant dependence with other inhalant-induced disorder
+F18.988,Substance-related and addictive disorders,Inhalants,"Mild NCD, without use disorder","Inhalant use, unspecified with other inhalant-induced disorder"
+F18.99,Substance-related and addictive disorders,Inhalants,Unspecified related disorder,"Inhalant use, unspecified with unspecified inhalant-induced disorder"
+F11.10,Substance-related and addictive disorders,Opioids,"Use disorder, mild","Opioid abuse, uncomplicated"
+F11.11,Substance-related and addictive disorders,Opioids,"Use disorder, mild, in remission","Opioid abuse, in remission"
+F11.20,Substance-related and addictive disorders,Opioids,"Use disorder, moderate or severe","Opioid dependence, uncomplicated"
+F11.21,Substance-related and addictive disorders,Opioids,"Use disorder, moderate or severe, in remission","Opioid dependence, in remission"
+F11.120,Substance-related and addictive disorders,Opioids,"Intoxication, no perceptual disturbance, with mild use disorder","Opioid abuse with intoxication, uncomplicated"
+F11.220,Substance-related and addictive disorders,Opioids,"Intoxication, no perceptual disturbance, with moderate or severe use disorder","Opioid dependence with intoxication, uncomplicated"
+F11.920,Substance-related and addictive disorders,Opioids,"Intoxication, no perceptual disturbance, without use disorder","Opioid use, unspecified with intoxication, uncomplicated"
+F11.122,Substance-related and addictive disorders,Opioids,"Intoxication, with perceptual disturbance, with mild use disorder",Opioid abuse with intoxication with perceptual disturbance
+F11.222,Substance-related and addictive disorders,Opioids,"Intoxication, with perceptual disturbance, with moderate or severe use disorder",Opioid dependence with intoxication with perceptual disturbance
+F11.922,Substance-related and addictive disorders,Opioids,"Intoxication, with perceptual disturbance, without use disorder","Opioid use, unspecified with intoxication with perceptual disturbance"
+F11.121,Substance-related and addictive disorders,Opioids,"Intoxication delirium, with mild use disorder",Opioid abuse with intoxication delirium
+F11.221,Substance-related and addictive disorders,Opioids,"Intoxication delirium, with moderate or severe use disorder",Opioid dependence with intoxication delirium
+F11.921,Substance-related and addictive disorders,Opioids,"Intoxication delirium, without use disorder","Opioid use, unspecified with intoxication delirium"
+F11.13,Substance-related and addictive disorders,Opioids,"Withdrawal, with mild use disorder",Opioid abuse with withdrawal
+F11.23,Substance-related and addictive disorders,Opioids,"Withdrawal, with moderate or severe use disorder",Opioid dependence with withdrawal
+F11.93,Substance-related and addictive disorders,Opioids,"Withdrawal, without use disorder","Opioid use, unspecified with withdrawal"
+F11.14,Substance-related and addictive disorders,Opioids,"Induced depressive disorder, with mild use disorder",Opioid abuse with opioid-induced mood disorder
+F11.24,Substance-related and addictive disorders,Opioids,"Induced depressive disorder, with moderate or severe use disorder",Opioid dependence with opioid-induced mood disorder
+F11.94,Substance-related and addictive disorders,Opioids,"Induced depressive disorder, without use disorder","Opioid use, unspecified with opioid-induced mood disorder"
+F11.188,Substance-related and addictive disorders,Opioids,"Induced anxiety disorder / withdrawal delirium, with mild use disorder",Opioid abuse with other opioid-induced disorder
+F11.288,Substance-related and addictive disorders,Opioids,"Induced anxiety disorder / withdrawal delirium, with moderate or severe use disorder",Opioid dependence with other opioid-induced disorder
+F11.988,Substance-related and addictive disorders,Opioids,"Induced anxiety disorder / withdrawal delirium, without use disorder","Opioid use, unspecified with other opioid-induced disorder"
+F11.182,Substance-related and addictive disorders,Opioids,"Induced sleep disorder, with mild use disorder",Opioid abuse with opioid-induced sleep disorder
+F11.282,Substance-related and addictive disorders,Opioids,"Induced sleep disorder, with moderate or severe use disorder",Opioid dependence with opioid-induced sleep disorder
+F11.982,Substance-related and addictive disorders,Opioids,"Induced sleep disorder, without use disorder","Opioid use, unspecified with opioid-induced sleep disorder"
+F11.181,Substance-related and addictive disorders,Opioids,"Induced sexual dysfunction, with mild use disorder",Opioid abuse with opioid-induced sexual dysfunction
+F11.281,Substance-related and addictive disorders,Opioids,"Induced sexual dysfunction, with moderate or severe use disorder",Opioid dependence with opioid-induced sexual dysfunction
+F11.981,Substance-related and addictive disorders,Opioids,"Induced sexual dysfunction, without use disorder","Opioid use, unspecified with opioid-induced sexual dysfunction"
+F11.99,Substance-related and addictive disorders,Opioids,Unspecified related disorder,"Opioid use, unspecified with unspecified opioid-induced disorder"
+F13.10,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Use disorder, mild","Sedative, hypnotic or anxiolytic abuse, uncomplicated"
+F13.11,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Use disorder, mild, in remission","Sedative, hypnotic or anxiolytic abuse, in remission"
+F13.20,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Use disorder, moderate or severe","Sedative, hypnotic or anxiolytic dependence, uncomplicated"
+F13.21,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Use disorder, moderate or severe, in remission","Sedative, hypnotic or anxiolytic dependence, in remission"
+F13.120,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Intoxication, with mild use disorder","Sedative, hypnotic or anxiolytic abuse with intoxication, uncomplicated"
+F13.220,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Intoxication, with moderate or severe use disorder","Sedative, hypnotic or anxiolytic dependence with intoxication, uncomplicated"
+F13.920,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Intoxication, without use disorder","Sedative, hypnotic or anxiolytic use, unspecified with intoxication, uncomplicated"
+F13.121,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Intoxication delirium, with mild use disorder","Sedative, hypnotic or anxiolytic abuse with intoxication delirium"
+F13.221,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Intoxication delirium, with moderate or severe use disorder","Sedative, hypnotic or anxiolytic dependence with intoxication delirium"
+F13.921,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Intoxication delirium, without use disorder","Sedative, hypnotic or anxiolytic use, unspecified with intoxication delirium"
+F13.130,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Withdrawal, no perceptual disturbance, with mild use disorder","Sedative, hypnotic or anxiolytic abuse with withdrawal, uncomplicated"
+F13.230,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Withdrawal, no perceptual disturbance, with moderate or severe use disorder","Sedative, hypnotic or anxiolytic dependence with withdrawal, uncomplicated"
+F13.930,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Withdrawal, no perceptual disturbance, without use disorder","Sedative, hypnotic or anxiolytic use, unspecified with withdrawal, uncomplicated"
+F13.132,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Withdrawal, with perceptual disturbance, with mild use disorder","Sedative, hypnotic or anxiolytic abuse with withdrawal with perceptual disturbance"
+F13.232,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Withdrawal, with perceptual disturbance, with moderate or severe use disorder","Sedative, hypnotic or anxiolytic dependence with withdrawal with perceptual disturbance"
+F13.932,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Withdrawal, with perceptual disturbance, without use disorder","Sedative, hypnotic or anxiolytic use, unspecified with withdrawal with perceptual disturbances"
+F13.131,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Withdrawal delirium, with mild use disorder","Sedative, hypnotic or anxiolytic abuse with withdrawal delirium"
+F13.231,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Withdrawal delirium, with moderate or severe use disorder","Sedative, hypnotic or anxiolytic dependence with withdrawal delirium"
+F13.931,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Withdrawal delirium, without use disorder","Sedative, hypnotic or anxiolytic use, unspecified with withdrawal delirium"
+F13.159,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Induced psychotic disorder, with mild use disorder","Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced psychotic disorder, unspecified"
+F13.259,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Induced psychotic disorder, with moderate or severe use disorder","Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced psychotic disorder, unspecified"
+F13.959,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Induced psychotic disorder, without use disorder","Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced psychotic disorder, unspecified"
+F13.14,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Induced bipolar or depressive disorder, with mild use disorder","Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced mood disorder"
+F13.24,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Induced bipolar or depressive disorder, with moderate or severe use disorder","Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced mood disorder"
+F13.94,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Induced bipolar or depressive disorder, without use disorder","Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced mood disorder"
+F13.180,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Induced anxiety disorder, with mild use disorder","Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced anxiety disorder"
+F13.280,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Induced anxiety disorder, with moderate or severe use disorder","Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced anxiety disorder"
+F13.980,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Induced anxiety disorder, without use disorder","Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced anxiety disorder"
+F13.182,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Induced sleep disorder, with mild use disorder","Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced sleep disorder"
+F13.282,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Induced sleep disorder, with moderate or severe use disorder","Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced sleep disorder"
+F13.982,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Induced sleep disorder, without use disorder","Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced sleep disorder"
+F13.181,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Induced sexual dysfunction, with mild use disorder","Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced sexual dysfunction"
+F13.281,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Induced sexual dysfunction, with moderate or severe use disorder","Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced sexual dysfunction"
+F13.981,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Induced sexual dysfunction, without use disorder","Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced sexual dysfunction"
+F13.27,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Major NCD, with moderate or severe use disorder","Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced persisting dementia"
+F13.97,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Major NCD, without use disorder","Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced persisting dementia"
+F13.188,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Mild NCD, with mild use disorder","Sedative, hypnotic or anxiolytic abuse with other sedative, hypnotic or anxiolytic-induced disorder"
+F13.288,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Mild NCD, with moderate or severe use disorder","Sedative, hypnotic or anxiolytic dependence with other sedative, hypnotic or anxiolytic-induced disorder"
+F13.988,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics","Mild NCD, without use disorder","Sedative, hypnotic or anxiolytic use, unspecified with other sedative, hypnotic or anxiolytic-induced disorder"
+F13.99,Substance-related and addictive disorders,"Sedatives, hypnotics, or anxiolytics",Unspecified related disorder,"Sedative, hypnotic or anxiolytic use, unspecified with unspecified sedative, hypnotic or anxiolytic-induced disorder"
+F15.10,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Use disorder, mild","Other stimulant abuse, uncomplicated"
+F15.11,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Use disorder, mild, in remission","Other stimulant abuse, in remission"
+F15.20,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Use disorder, moderate or severe","Other stimulant dependence, uncomplicated"
+F15.21,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Use disorder, moderate or severe, in remission","Other stimulant dependence, in remission"
+F15.120,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Intoxication, no perceptual disturbance, with mild use disorder","Other stimulant abuse with intoxication, uncomplicated"
+F15.220,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Intoxication, no perceptual disturbance, with moderate or severe use disorder","Other stimulant dependence with intoxication, uncomplicated"
+F15.920,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine",Caffeine intoxication / stimulant intoxication without use disorder,"Other stimulant use, unspecified with intoxication, uncomplicated"
+F15.122,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Intoxication, with perceptual disturbance, with mild use disorder",Other stimulant abuse with intoxication with perceptual disturbance
+F15.222,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Intoxication, with perceptual disturbance, with moderate or severe use disorder",Other stimulant dependence with intoxication with perceptual disturbance
+F15.922,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Intoxication, with perceptual disturbance, without use disorder","Other stimulant use, unspecified with intoxication with perceptual disturbance"
+F15.121,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Intoxication delirium, with mild use disorder",Other stimulant abuse with intoxication delirium
+F15.221,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Intoxication delirium, with moderate or severe use disorder",Other stimulant dependence with intoxication delirium
+F15.921,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Intoxication delirium, without use disorder","Other stimulant use, unspecified with intoxication delirium"
+F15.13,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Withdrawal, with mild use disorder",Other stimulant abuse with withdrawal
+F15.23,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Withdrawal, with moderate or severe use disorder",Other stimulant dependence with withdrawal
+F15.93,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine",Caffeine withdrawal / stimulant withdrawal without use disorder,"Other stimulant use, unspecified with withdrawal"
+F15.159,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Induced psychotic disorder, with mild use disorder","Other stimulant abuse with stimulant-induced psychotic disorder, unspecified"
+F15.259,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Induced psychotic disorder, with moderate or severe use disorder","Other stimulant dependence with stimulant-induced psychotic disorder, unspecified"
+F15.959,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Induced psychotic disorder, without use disorder","Other stimulant use, unspecified with stimulant-induced psychotic disorder, unspecified"
+F15.14,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Induced bipolar or depressive disorder, with mild use disorder",Other stimulant abuse with stimulant-induced mood disorder
+F15.24,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Induced bipolar or depressive disorder, with moderate or severe use disorder",Other stimulant dependence with stimulant-induced mood disorder
+F15.94,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Induced bipolar or depressive disorder, without use disorder","Other stimulant use, unspecified with stimulant-induced mood disorder"
+F15.180,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Induced anxiety disorder, with mild use disorder",Other stimulant abuse with stimulant-induced anxiety disorder
+F15.280,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Induced anxiety disorder, with moderate or severe use disorder",Other stimulant dependence with stimulant-induced anxiety disorder
+F15.980,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Caffeine- or stimulant-induced anxiety disorder, without use disorder","Other stimulant use, unspecified with stimulant-induced anxiety disorder"
+F15.188,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Induced OCD / mild NCD, with mild use disorder",Other stimulant abuse with other stimulant-induced disorder
+F15.288,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Induced OCD / mild NCD, with moderate or severe use disorder",Other stimulant dependence with other stimulant-induced disorder
+F15.988,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Induced OCD / mild NCD, without use disorder","Other stimulant use, unspecified with other stimulant-induced disorder"
+F15.182,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Induced sleep disorder, with mild use disorder",Other stimulant abuse with stimulant-induced sleep disorder
+F15.282,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Induced sleep disorder, with moderate or severe use disorder",Other stimulant dependence with stimulant-induced sleep disorder
+F15.982,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Caffeine- or stimulant-induced sleep disorder, without use disorder","Other stimulant use, unspecified with stimulant-induced sleep disorder"
+F15.181,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Induced sexual dysfunction, with mild use disorder",Other stimulant abuse with stimulant-induced sexual dysfunction
+F15.281,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Induced sexual dysfunction, with moderate or severe use disorder",Other stimulant dependence with stimulant-induced sexual dysfunction
+F15.981,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine","Induced sexual dysfunction, without use disorder","Other stimulant use, unspecified with stimulant-induced sexual dysfunction"
+F15.99,Substance-related and addictive disorders,"Amphetamine-type and other stimulants, with caffeine",Unspecified caffeine- or stimulant-related disorder,"Other stimulant use, unspecified with unspecified stimulant-induced disorder"
+F14.10,Substance-related and addictive disorders,Cocaine,"Use disorder, mild","Cocaine abuse, uncomplicated"
+F14.11,Substance-related and addictive disorders,Cocaine,"Use disorder, mild, in remission","Cocaine abuse, in remission"
+F14.20,Substance-related and addictive disorders,Cocaine,"Use disorder, moderate or severe","Cocaine dependence, uncomplicated"
+F14.21,Substance-related and addictive disorders,Cocaine,"Use disorder, moderate or severe, in remission","Cocaine dependence, in remission"
+F14.120,Substance-related and addictive disorders,Cocaine,"Intoxication, no perceptual disturbance, with mild use disorder","Cocaine abuse with intoxication, uncomplicated"
+F14.220,Substance-related and addictive disorders,Cocaine,"Intoxication, no perceptual disturbance, with moderate or severe use disorder","Cocaine dependence with intoxication, uncomplicated"
+F14.920,Substance-related and addictive disorders,Cocaine,"Intoxication, no perceptual disturbance, without use disorder","Cocaine use, unspecified with intoxication, uncomplicated"
+F14.122,Substance-related and addictive disorders,Cocaine,"Intoxication, with perceptual disturbance, with mild use disorder",Cocaine abuse with intoxication with perceptual disturbance
+F14.222,Substance-related and addictive disorders,Cocaine,"Intoxication, with perceptual disturbance, with moderate or severe use disorder",Cocaine dependence with intoxication with perceptual disturbance
+F14.922,Substance-related and addictive disorders,Cocaine,"Intoxication, with perceptual disturbance, without use disorder","Cocaine use, unspecified with intoxication with perceptual disturbance"
+F14.121,Substance-related and addictive disorders,Cocaine,"Intoxication delirium, with mild use disorder",Cocaine abuse with intoxication with delirium
+F14.221,Substance-related and addictive disorders,Cocaine,"Intoxication delirium, with moderate or severe use disorder",Cocaine dependence with intoxication delirium
+F14.921,Substance-related and addictive disorders,Cocaine,"Intoxication delirium, without use disorder","Cocaine use, unspecified with intoxication delirium"
+F14.13,Substance-related and addictive disorders,Cocaine,"Withdrawal, with mild use disorder","Cocaine abuse, unspecified with withdrawal"
+F14.23,Substance-related and addictive disorders,Cocaine,"Withdrawal, with moderate or severe use disorder",Cocaine dependence with withdrawal
+F14.93,Substance-related and addictive disorders,Cocaine,"Withdrawal, without use disorder","Cocaine use, unspecified with withdrawal"
+F14.159,Substance-related and addictive disorders,Cocaine,"Induced psychotic disorder, with mild use disorder","Cocaine abuse with cocaine-induced psychotic disorder, unspecified"
+F14.259,Substance-related and addictive disorders,Cocaine,"Induced psychotic disorder, with moderate or severe use disorder","Cocaine dependence with cocaine-induced psychotic disorder, unspecified"
+F14.959,Substance-related and addictive disorders,Cocaine,"Induced psychotic disorder, without use disorder","Cocaine use, unspecified with cocaine-induced psychotic disorder, unspecified"
+F14.14,Substance-related and addictive disorders,Cocaine,"Induced bipolar or depressive disorder, with mild use disorder",Cocaine abuse with cocaine-induced mood disorder
+F14.24,Substance-related and addictive disorders,Cocaine,"Induced bipolar or depressive disorder, with moderate or severe use disorder",Cocaine dependence with cocaine-induced mood disorder
+F14.94,Substance-related and addictive disorders,Cocaine,"Induced bipolar or depressive disorder, without use disorder","Cocaine use, unspecified with cocaine-induced mood disorder"
+F14.180,Substance-related and addictive disorders,Cocaine,"Induced anxiety disorder, with mild use disorder",Cocaine abuse with cocaine-induced anxiety disorder
+F14.280,Substance-related and addictive disorders,Cocaine,"Induced anxiety disorder, with moderate or severe use disorder",Cocaine dependence with cocaine-induced anxiety disorder
+F14.980,Substance-related and addictive disorders,Cocaine,"Induced anxiety disorder, without use disorder","Cocaine use, unspecified with cocaine-induced anxiety disorder"
+F14.188,Substance-related and addictive disorders,Cocaine,"Induced OCD / mild NCD, with mild use disorder",Cocaine abuse with other cocaine-induced disorder
+F14.288,Substance-related and addictive disorders,Cocaine,"Induced OCD / mild NCD, with moderate or severe use disorder",Cocaine dependence with other cocaine-induced disorder
+F14.988,Substance-related and addictive disorders,Cocaine,"Induced OCD / mild NCD, without use disorder","Cocaine use, unspecified with other cocaine-induced disorder"
+F14.182,Substance-related and addictive disorders,Cocaine,"Induced sleep disorder, with mild use disorder",Cocaine abuse with cocaine-induced sleep disorder
+F14.282,Substance-related and addictive disorders,Cocaine,"Induced sleep disorder, with moderate or severe use disorder",Cocaine dependence with cocaine-induced sleep disorder
+F14.982,Substance-related and addictive disorders,Cocaine,"Induced sleep disorder, without use disorder","Cocaine use, unspecified with cocaine-induced sleep disorder"
+F14.181,Substance-related and addictive disorders,Cocaine,"Induced sexual dysfunction, with mild use disorder",Cocaine abuse with cocaine-induced sexual dysfunction
+F14.281,Substance-related and addictive disorders,Cocaine,"Induced sexual dysfunction, with moderate or severe use disorder",Cocaine dependence with cocaine-induced sexual dysfunction
+F14.981,Substance-related and addictive disorders,Cocaine,"Induced sexual dysfunction, without use disorder","Cocaine use, unspecified with cocaine-induced sexual dysfunction"
+F14.99,Substance-related and addictive disorders,Cocaine,Unspecified related disorder,"Cocaine use, unspecified with unspecified cocaine-induced disorder"
+Z72.0,Substance-related and addictive disorders,Tobacco,"Use disorder, mild",Tobacco use
+F17.200,Substance-related and addictive disorders,Tobacco,"Use disorder, moderate or severe","Nicotine dependence, unspecified, uncomplicated"
+F17.201,Substance-related and addictive disorders,Tobacco,"Use disorder, moderate or severe, in remission","Nicotine dependence, unspecified, in remission"
+F17.203,Substance-related and addictive disorders,Tobacco,Withdrawal,"Nicotine dependence unspecified, with withdrawal"
+F17.208,Substance-related and addictive disorders,Tobacco,Induced sleep disorder,"Nicotine dependence, unspecified, with other nicotine-induced disorders"
+F17.209,Substance-related and addictive disorders,Tobacco,Unspecified related disorder,"Nicotine dependence, unspecified, with unspecified nicotine-induced disorders"
+F19.10,Substance-related and addictive disorders,Other or unknown substance,"Use disorder, mild","Other psychoactive substance abuse, uncomplicated"
+F19.11,Substance-related and addictive disorders,Other or unknown substance,"Use disorder, mild, in remission","Other psychoactive substance abuse, in remission"
+F19.20,Substance-related and addictive disorders,Other or unknown substance,"Use disorder, moderate or severe","Other psychoactive substance dependence, uncomplicated"
+F19.21,Substance-related and addictive disorders,Other or unknown substance,"Use disorder, moderate or severe, in remission","Other psychoactive substance dependence, in remission"
+F19.120,Substance-related and addictive disorders,Other or unknown substance,"Intoxication, no perceptual disturbance, with mild use disorder","Other psychoactive substance abuse with intoxication, uncomplicated"
+F19.220,Substance-related and addictive disorders,Other or unknown substance,"Intoxication, no perceptual disturbance, with moderate or severe use disorder","Other psychoactive substance dependence with intoxication, uncomplicated"
+F19.920,Substance-related and addictive disorders,Other or unknown substance,"Intoxication, no perceptual disturbance, without use disorder","Other psychoactive substance use, unspecified with intoxication, uncomplicated"
+F19.122,Substance-related and addictive disorders,Other or unknown substance,"Intoxication, with perceptual disturbance, with mild use disorder",Other psychoactive substance abuse with intoxication with perceptual disturbances
+F19.222,Substance-related and addictive disorders,Other or unknown substance,"Intoxication, with perceptual disturbance, with moderate or severe use disorder",Other psychoactive substance dependence with intoxication with perceptual disturbance
+F19.922,Substance-related and addictive disorders,Other or unknown substance,"Intoxication, with perceptual disturbance, without use disorder","Other psychoactive substance use, unspecified with intoxication with perceptual disturbance"
+F19.121,Substance-related and addictive disorders,Other or unknown substance,"Intoxication delirium, with mild use disorder",Other psychoactive substance abuse with intoxication delirium
+F19.221,Substance-related and addictive disorders,Other or unknown substance,"Intoxication delirium, with moderate or severe use disorder",Other psychoactive substance dependence with intoxication delirium
+F19.921,Substance-related and addictive disorders,Other or unknown substance,"Intoxication delirium, without use disorder","Other psychoactive substance use, unspecified with intoxication with delirium"
+F19.130,Substance-related and addictive disorders,Other or unknown substance,"Withdrawal, no perceptual disturbance, with mild use disorder","Other psychoactive substance abuse with withdrawal, uncomplicated"
+F19.230,Substance-related and addictive disorders,Other or unknown substance,"Withdrawal, no perceptual disturbance, with moderate or severe use disorder","Other psychoactive substance dependence with withdrawal, uncomplicated"
+F19.930,Substance-related and addictive disorders,Other or unknown substance,"Withdrawal, no perceptual disturbance, without use disorder","Other psychoactive substance use, unspecified with withdrawal, uncomplicated"
+F19.132,Substance-related and addictive disorders,Other or unknown substance,"Withdrawal, with perceptual disturbance, with mild use disorder",Other psychoactive substance abuse with withdrawal with perceptual disturbance
+F19.232,Substance-related and addictive disorders,Other or unknown substance,"Withdrawal, with perceptual disturbance, with moderate or severe use disorder",Other psychoactive substance dependence with withdrawal with perceptual disturbance
+F19.932,Substance-related and addictive disorders,Other or unknown substance,"Withdrawal, with perceptual disturbance, without use disorder","Other psychoactive substance use, unspecified with withdrawal with perceptual disturbance"
+F19.131,Substance-related and addictive disorders,Other or unknown substance,"Withdrawal delirium, with mild use disorder",Other psychoactive substance abuse with withdrawal delirium
+F19.231,Substance-related and addictive disorders,Other or unknown substance,"Withdrawal delirium, with moderate or severe use disorder",Other psychoactive substance dependence with withdrawal delirium
+F19.931,Substance-related and addictive disorders,Other or unknown substance,"Withdrawal delirium, without use disorder","Other psychoactive substance use, unspecified with withdrawal delirium"
+F19.159,Substance-related and addictive disorders,Other or unknown substance,"Induced psychotic disorder, with mild use disorder","Other psychoactive substance abuse with psychoactive substance-induced psychotic disorder, unspecified"
+F19.259,Substance-related and addictive disorders,Other or unknown substance,"Induced psychotic disorder, with moderate or severe use disorder","Other psychoactive substance dependence with psychoactive substance-induced psychotic disorder, unspecified"
+F19.959,Substance-related and addictive disorders,Other or unknown substance,"Induced psychotic disorder, without use disorder","Other psychoactive substance use, unspecified with psychoactive substance-induced psychotic disorder, unspecified"
+F19.14,Substance-related and addictive disorders,Other or unknown substance,"Induced bipolar or depressive disorder, with mild use disorder",Other psychoactive substance abuse with psychoactive substance-induced mood disorder
+F19.24,Substance-related and addictive disorders,Other or unknown substance,"Induced bipolar or depressive disorder, with moderate or severe use disorder",Other psychoactive substance dependence with psychoactive substance-induced mood disorder
+F19.94,Substance-related and addictive disorders,Other or unknown substance,"Induced bipolar or depressive disorder, without use disorder","Other psychoactive substance use, unspecified with psychoactive substance-induced mood disorder"
+F19.180,Substance-related and addictive disorders,Other or unknown substance,"Induced anxiety disorder, with mild use disorder",Other psychoactive substance abuse with psychoactive substance-induced anxiety disorder
+F19.280,Substance-related and addictive disorders,Other or unknown substance,"Induced anxiety disorder, with moderate or severe use disorder",Other psychoactive substance dependence with psychoactive substance-induced anxiety disorder
+F19.980,Substance-related and addictive disorders,Other or unknown substance,"Induced anxiety disorder, without use disorder","Other psychoactive substance use, unspecified with psychoactive substance-induced anxiety disorder"
+F19.188,Substance-related and addictive disorders,Other or unknown substance,"Induced OCD / mild NCD, with mild use disorder",Other psychoactive substance abuse with other psychoactive substance-induced disorder
+F19.288,Substance-related and addictive disorders,Other or unknown substance,"Induced OCD / mild NCD, with moderate or severe use disorder",Other psychoactive substance dependence with other psychoactive substance-induced disorder
+F19.988,Substance-related and addictive disorders,Other or unknown substance,"Induced OCD / mild NCD, without use disorder","Other psychoactive substance use, unspecified with other psychoactive substance-induced disorder"
+F19.182,Substance-related and addictive disorders,Other or unknown substance,"Induced sleep disorder, with mild use disorder",Other psychoactive substance abuse with psychoactive substance-induced sleep disorder
+F19.282,Substance-related and addictive disorders,Other or unknown substance,"Induced sleep disorder, with moderate or severe use disorder",Other psychoactive substance dependence with psychoactive substance-induced sleep disorder
+F19.982,Substance-related and addictive disorders,Other or unknown substance,"Induced sleep disorder, without use disorder","Other psychoactive substance use, unspecified with psychoactive substance-induced sleep disorder"
+F19.181,Substance-related and addictive disorders,Other or unknown substance,"Induced sexual dysfunction, with mild use disorder",Other psychoactive substance abuse with psychoactive substance-induced sexual dysfunction
+F19.281,Substance-related and addictive disorders,Other or unknown substance,"Induced sexual dysfunction, with moderate or severe use disorder",Other psychoactive substance dependence with psychoactive substance-induced sexual dysfunction
+F19.981,Substance-related and addictive disorders,Other or unknown substance,"Induced sexual dysfunction, without use disorder","Other psychoactive substance use, unspecified with psychoactive substance-induced sexual dysfunction"
+F19.17,Substance-related and addictive disorders,Other or unknown substance,"Major NCD, with mild use disorder",Other psychoactive substance abuse with psychoactive substance-induced persisting dementia
+F19.27,Substance-related and addictive disorders,Other or unknown substance,"Major NCD, with moderate or severe use disorder",Other psychoactive substance dependence with psychoactive substance-induced persisting dementia
+F19.97,Substance-related and addictive disorders,Other or unknown substance,"Major NCD, without use disorder","Other psychoactive substance use, unspecified with psychoactive substance-induced persisting dementia"
+F19.99,Substance-related and addictive disorders,Other or unknown substance,Unspecified related disorder,"Other psychoactive substance use, unspecified with unspecified psychoactive substance-induced disorder"
+F63.0,Substance-related and addictive disorders,Gambling disorder,Gambling disorder,Pathological gambling
+F05,Neurocognitive disorders,Delirium,Due to another medical condition / multiple etiologies / other specified / unspecified,Delirium due to known physiological condition
+F01.A0,Neurocognitive disorders,"Major NCD, probable vascular","Mild, without behavioral or psychological disturbance","Vascular dementia, mild, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F01.A11,Neurocognitive disorders,"Major NCD, probable vascular","Mild, with agitation","Vascular dementia, mild, with agitation"
+F01.A4,Neurocognitive disorders,"Major NCD, probable vascular","Mild, with anxiety","Vascular dementia, mild, with anxiety"
+F01.A3,Neurocognitive disorders,"Major NCD, probable vascular","Mild, with mood symptoms","Vascular dementia, mild, with mood disturbance"
+F01.A2,Neurocognitive disorders,"Major NCD, probable vascular","Mild, with psychotic disturbance","Vascular dementia, mild, with psychotic disturbance"
+F01.A18,Neurocognitive disorders,"Major NCD, probable vascular","Mild, with other behavioral or psychological disturbance","Vascular dementia, mild, with other behavioral disturbance"
+F01.B0,Neurocognitive disorders,"Major NCD, probable vascular","Moderate, without behavioral or psychological disturbance","Vascular dementia, moderate, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F01.B11,Neurocognitive disorders,"Major NCD, probable vascular","Moderate, with agitation","Vascular dementia, moderate, with agitation"
+F01.B4,Neurocognitive disorders,"Major NCD, probable vascular","Moderate, with anxiety","Vascular dementia, moderate, with anxiety"
+F01.B3,Neurocognitive disorders,"Major NCD, probable vascular","Moderate, with mood symptoms","Vascular dementia, moderate, with mood disturbance"
+F01.B2,Neurocognitive disorders,"Major NCD, probable vascular","Moderate, with psychotic disturbance","Vascular dementia, moderate, with psychotic disturbance"
+F01.B18,Neurocognitive disorders,"Major NCD, probable vascular","Moderate, with other behavioral or psychological disturbance","Vascular dementia, moderate, with other behavioral disturbance"
+F01.C0,Neurocognitive disorders,"Major NCD, probable vascular","Severe, without behavioral or psychological disturbance","Vascular dementia, severe, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F01.C11,Neurocognitive disorders,"Major NCD, probable vascular","Severe, with agitation","Vascular dementia, severe, with agitation"
+F01.C4,Neurocognitive disorders,"Major NCD, probable vascular","Severe, with anxiety","Vascular dementia, severe, with anxiety"
+F01.C3,Neurocognitive disorders,"Major NCD, probable vascular","Severe, with mood symptoms","Vascular dementia, severe, with mood disturbance"
+F01.C2,Neurocognitive disorders,"Major NCD, probable vascular","Severe, with psychotic disturbance","Vascular dementia, severe, with psychotic disturbance"
+F01.C18,Neurocognitive disorders,"Major NCD, probable vascular","Severe, with other behavioral or psychological disturbance","Vascular dementia, severe, with other behavioral disturbance"
+F01.50,Neurocognitive disorders,"Major NCD, probable vascular","Unspecified severity, without behavioral or psychological disturbance","Vascular dementia, unspecified severity, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F01.511,Neurocognitive disorders,"Major NCD, probable vascular","Unspecified severity, with agitation","Vascular dementia, unspecified severity, with agitation"
+F01.54,Neurocognitive disorders,"Major NCD, probable vascular","Unspecified severity, with anxiety","Vascular dementia, unspecified severity, with anxiety"
+F01.53,Neurocognitive disorders,"Major NCD, probable vascular","Unspecified severity, with mood symptoms","Vascular dementia, unspecified severity, with mood disturbance"
+F01.52,Neurocognitive disorders,"Major NCD, probable vascular","Unspecified severity, with psychotic disturbance","Vascular dementia, unspecified severity, with psychotic disturbance"
+F01.518,Neurocognitive disorders,"Major NCD, probable vascular","Unspecified severity, with other behavioral or psychological disturbance","Vascular dementia, unspecified severity, with other behavioral disturbance"
+F02.A0,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Mild, without behavioral or psychological disturbance","Dementia in other diseases classified elsewhere, mild, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F02.A11,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Mild, with agitation","Dementia in other diseases classified elsewhere, mild, with agitation"
+F02.A4,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Mild, with anxiety","Dementia in other diseases classified elsewhere, mild, with anxiety"
+F02.A3,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Mild, with mood symptoms","Dementia in other diseases classified elsewhere, mild, with mood disturbance"
+F02.A2,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Mild, with psychotic disturbance","Dementia in other diseases classified elsewhere, mild, with psychotic disturbance"
+F02.A18,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Mild, with other behavioral or psychological disturbance","Dementia in other diseases classified elsewhere, mild, with other behavioral disturbance"
+F02.B0,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Moderate, without behavioral or psychological disturbance","Dementia in other diseases classified elsewhere, moderate, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F02.B11,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Moderate, with agitation","Dementia in other diseases classified elsewhere, moderate, with agitation"
+F02.B4,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Moderate, with anxiety","Dementia in other diseases classified elsewhere, moderate, with anxiety"
+F02.B3,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Moderate, with mood symptoms","Dementia in other diseases classified elsewhere, moderate, with mood disturbance"
+F02.B2,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Moderate, with psychotic disturbance","Dementia in other diseases classified elsewhere, moderate, with psychotic disturbance"
+F02.B18,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Moderate, with other behavioral or psychological disturbance","Dementia in other diseases classified elsewhere, moderate, with other behavioral disturbance"
+F02.C0,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Severe, without behavioral or psychological disturbance","Dementia in other diseases classified elsewhere, severe, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F02.C11,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Severe, with agitation","Dementia in other diseases classified elsewhere, severe, with agitation"
+F02.C4,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Severe, with anxiety","Dementia in other diseases classified elsewhere, severe, with anxiety"
+F02.C3,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Severe, with mood symptoms","Dementia in other diseases classified elsewhere, severe, with mood disturbance"
+F02.C2,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Severe, with psychotic disturbance","Dementia in other diseases classified elsewhere, severe, with psychotic disturbance"
+F02.C18,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Severe, with other behavioral or psychological disturbance","Dementia in other diseases classified elsewhere, severe, with other behavioral disturbance"
+F02.80,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Unspecified severity, without behavioral or psychological disturbance","Dementia in other diseases classified elsewhere, unspecified severity, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F02.811,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Unspecified severity, with agitation","Dementia in other diseases classified elsewhere, unspecified severity, with agitation"
+F02.84,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Unspecified severity, with anxiety","Dementia in other diseases classified elsewhere, unspecified severity, with anxiety"
+F02.83,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Unspecified severity, with mood symptoms","Dementia in other diseases classified elsewhere, unspecified severity, with mood disturbance"
+F02.82,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Unspecified severity, with psychotic disturbance","Dementia in other diseases classified elsewhere, unspecified severity, with psychotic disturbance"
+F02.818,Neurocognitive disorders,"Major NCD, due to a known or probable medical etiology","Unspecified severity, with other behavioral or psychological disturbance","Dementia in other diseases classified elsewhere, unspecified severity, with other behavioral disturbance"
+F03.A0,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Mild, without behavioral or psychological disturbance","Unspecified dementia, mild, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F03.A11,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Mild, with agitation","Unspecified dementia, mild, with agitation"
+F03.A4,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Mild, with anxiety","Unspecified dementia, mild, with anxiety"
+F03.A3,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Mild, with mood symptoms","Unspecified dementia, mild, with mood disturbance"
+F03.A2,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Mild, with psychotic disturbance","Unspecified dementia, mild, with psychotic disturbance"
+F03.A18,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Mild, with other behavioral or psychological disturbance","Unspecified dementia, mild, with other behavioral disturbance"
+F03.B0,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Moderate, without behavioral or psychological disturbance","Unspecified dementia, moderate, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F03.B11,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Moderate, with agitation","Unspecified dementia, moderate, with agitation"
+F03.B4,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Moderate, with anxiety","Unspecified dementia, moderate, with anxiety"
+F03.B3,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Moderate, with mood symptoms","Unspecified dementia, moderate, with mood disturbance"
+F03.B2,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Moderate, with psychotic disturbance","Unspecified dementia, moderate, with psychotic disturbance"
+F03.B18,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Moderate, with other behavioral or psychological disturbance","Unspecified dementia, moderate, with other behavioral disturbance"
+F03.C0,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Severe, without behavioral or psychological disturbance","Unspecified dementia, severe, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F03.C11,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Severe, with agitation","Unspecified dementia, severe, with agitation"
+F03.C4,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Severe, with anxiety","Unspecified dementia, severe, with anxiety"
+F03.C3,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Severe, with mood symptoms","Unspecified dementia, severe, with mood disturbance"
+F03.C2,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Severe, with psychotic disturbance","Unspecified dementia, severe, with psychotic disturbance"
+F03.C18,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Severe, with other behavioral or psychological disturbance","Unspecified dementia, severe, with other behavioral disturbance"
+F03.90,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Unspecified severity, without behavioral or psychological disturbance","Unspecified dementia, unspecified severity, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F03.911,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Unspecified severity, with agitation","Unspecified dementia, unspecified severity, with agitation"
+F03.94,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Unspecified severity, with anxiety","Unspecified dementia, unspecified severity, with anxiety"
+F03.93,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Unspecified severity, with mood symptoms","Unspecified dementia, unspecified severity, with mood disturbance"
+F03.92,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Unspecified severity, with psychotic disturbance","Unspecified dementia, unspecified severity, with psychotic disturbance"
+F03.918,Neurocognitive disorders,"Major NCD, possible or unknown etiology","Unspecified severity, with other behavioral or psychological disturbance","Unspecified dementia, unspecified severity, with other behavioral disturbance"
+F06.70,Neurocognitive disorders,Mild neurocognitive disorder,"Due to a medical etiology, without behavioral disturbance",Mild neurocognitive disorder due to known physiological condition without behavioral disturbance
+F06.71,Neurocognitive disorders,Mild neurocognitive disorder,"Due to a medical etiology, with behavioral disturbance",Mild neurocognitive disorder due to known physiological condition with behavioral disturbance
+G31.84,Neurocognitive disorders,Mild neurocognitive disorder,Due to a possible or unknown etiology,Mild cognitive impairment of uncertain or unknown etiology
+R41.9,Neurocognitive disorders,Unspecified neurocognitive disorder,Unspecified neurocognitive disorder,Unspecified symptoms and signs involving cognitive functions and awareness
+F60.0,Personality disorders,Paranoid,Paranoid personality disorder,Paranoid personality disorder
+F60.1,Personality disorders,Schizoid,Schizoid personality disorder,Schizoid personality disorder
+F60.2,Personality disorders,Antisocial,Antisocial personality disorder,Antisocial personality disorder
+F60.3,Personality disorders,Borderline,Borderline personality disorder,Borderline personality disorder
+F60.4,Personality disorders,Histrionic,Histrionic personality disorder,Histrionic personality disorder
+F60.81,Personality disorders,Narcissistic,Narcissistic personality disorder,Narcissistic personality disorder
+F60.6,Personality disorders,Avoidant,Avoidant personality disorder,Avoidant personality disorder
+F60.7,Personality disorders,Dependent,Dependent personality disorder,Dependent personality disorder
+F60.5,Personality disorders,Obsessive-compulsive personality,Obsessive-compulsive personality disorder,Obsessive-compulsive personality disorder
+F07.0,Personality disorders,Personality change due to another medical condition,Personality change due to another medical condition,Personality change due to known physiological condition
+F60.89,Personality disorders,Other and unspecified personality disorder,Other specified,Other specific personality disorders
+F60.9,Personality disorders,Other and unspecified personality disorder,Unspecified,"Personality disorder, unspecified"
+F65.3,Paraphilic disorders,Voyeuristic disorder,Voyeuristic disorder,Voyeurism
+F65.2,Paraphilic disorders,Exhibitionistic disorder,Exhibitionistic disorder,Exhibitionism
+F65.81,Paraphilic disorders,Frotteuristic disorder,Frotteuristic disorder,Frotteurism
+F65.51,Paraphilic disorders,Sexual masochism disorder,Sexual masochism disorder,Sexual masochism
+F65.52,Paraphilic disorders,Sexual sadism disorder,Sexual sadism disorder,Sexual sadism
+F65.4,Paraphilic disorders,Pedophilic disorder,Pedophilic disorder,Pedophilia
+F65.0,Paraphilic disorders,Fetishistic disorder,Fetishistic disorder,Fetishism
+F65.1,Paraphilic disorders,Transvestic disorder,Transvestic disorder,Transvestic fetishism
+F65.89,Paraphilic disorders,Other and unspecified paraphilic disorder,Other specified,Other paraphilias
+F65.9,Paraphilic disorders,Other and unspecified paraphilic disorder,Unspecified,"Paraphilia, unspecified"
+F09,Other mental disorders and additional codes,Unspecified mental disorder due to another medical condition,Unspecified mental disorder due to another medical condition,Unspecified mental disorder due to known physiological condition
+F99,Other mental disorders and additional codes,Other or unspecified mental disorder,Other specified / unspecified mental disorder,"Mental disorder, not otherwise specified"
+Z03.89,Other mental disorders and additional codes,No diagnosis or condition,No diagnosis or condition,Encounter for observation for other suspected diseases and conditions ruled out
+G21.11,Medication-induced movement disorders,Parkinsonism,Antipsychotic- and other dopamine-blocking-agent-induced,Neuroleptic induced parkinsonism
+G21.19,Medication-induced movement disorders,Parkinsonism,Other medication-induced,Other drug induced secondary parkinsonism
+G21.0,Medication-induced movement disorders,Neuroleptic malignant syndrome,Neuroleptic malignant syndrome,Malignant neuroleptic syndrome
+G24.02,Medication-induced movement disorders,Acute dystonia,Medication-induced acute dystonia,Drug induced acute dystonia
+G25.71,Medication-induced movement disorders,Akathisia,Medication-induced acute akathisia / tardive akathisia,Drug induced akathisia
+G24.01,Medication-induced movement disorders,Tardive dyskinesia and dystonia,Tardive dyskinesia,Drug induced subacute dyskinesia
+G24.09,Medication-induced movement disorders,Tardive dyskinesia and dystonia,Tardive dystonia,Other drug induced dystonia
+G25.1,Medication-induced movement disorders,Postural tremor,Medication-induced postural tremor,Drug-induced tremor
+G25.79,Medication-induced movement disorders,Other medication-induced movement disorder,Other medication-induced movement disorder,Other drug induced movement disorders
+T43.205A,Medication-induced movement disorders,Antidepressant discontinuation syndrome,Initial encounter,"Adverse effect of unspecified antidepressants, initial encounter"
+T43.205D,Medication-induced movement disorders,Antidepressant discontinuation syndrome,Subsequent encounter,"Adverse effect of unspecified antidepressants, subsequent encounter"
+T43.205S,Medication-induced movement disorders,Antidepressant discontinuation syndrome,Sequelae,"Adverse effect of unspecified antidepressants, sequela"
+T50.905A,Medication-induced movement disorders,Other adverse effect of medication,Initial encounter,"Adverse effect of unspecified drugs, medicaments and biological substances, initial encounter"
+T50.905D,Medication-induced movement disorders,Other adverse effect of medication,Subsequent encounter,"Adverse effect of unspecified drugs, medicaments and biological substances, subsequent encounter"
+T50.905S,Medication-induced movement disorders,Other adverse effect of medication,Sequelae,"Adverse effect of unspecified drugs, medicaments and biological substances, sequela"
+T14.91XA,Other conditions that may be a focus of clinical attention,Suicidal behavior,"Current, initial encounter","Suicide attempt, initial encounter"
+T14.91XD,Other conditions that may be a focus of clinical attention,Suicidal behavior,"Current, subsequent encounter","Suicide attempt, subsequent encounter"
+Z91.51,Other conditions that may be a focus of clinical attention,Suicidal behavior,Personal history,Personal history of suicidal behavior
+R45.88,Other conditions that may be a focus of clinical attention,Nonsuicidal self-injury,Current,Nonsuicidal self-harm
+Z91.52,Other conditions that may be a focus of clinical attention,Nonsuicidal self-injury,Personal history,Personal history of nonsuicidal self-harm
+T74.12XA,Other conditions that may be a focus of clinical attention,Child maltreatment and neglect,"Physical abuse, confirmed, initial encounter","Child physical abuse, confirmed, initial encounter"
+T74.12XD,Other conditions that may be a focus of clinical attention,Child maltreatment and neglect,"Physical abuse, confirmed, subsequent encounter","Child physical abuse, confirmed, subsequent encounter"
+T76.12XA,Other conditions that may be a focus of clinical attention,Child maltreatment and neglect,"Physical abuse, suspected, initial encounter","Child physical abuse, suspected, initial encounter"
+T76.12XD,Other conditions that may be a focus of clinical attention,Child maltreatment and neglect,"Physical abuse, suspected, subsequent encounter","Child physical abuse, suspected, subsequent encounter"
+T74.22XA,Other conditions that may be a focus of clinical attention,Child maltreatment and neglect,"Sexual abuse, confirmed, initial encounter","Child sexual abuse, confirmed, initial encounter"
+T74.22XD,Other conditions that may be a focus of clinical attention,Child maltreatment and neglect,"Sexual abuse, confirmed, subsequent encounter","Child sexual abuse, confirmed, subsequent encounter"
+T76.22XA,Other conditions that may be a focus of clinical attention,Child maltreatment and neglect,"Sexual abuse, suspected, initial encounter","Child sexual abuse, suspected, initial encounter"
+T76.22XD,Other conditions that may be a focus of clinical attention,Child maltreatment and neglect,"Sexual abuse, suspected, subsequent encounter","Child sexual abuse, suspected, subsequent encounter"
+T74.02XA,Other conditions that may be a focus of clinical attention,Child maltreatment and neglect,"Neglect, confirmed, initial encounter","Child neglect or abandonment, confirmed, initial encounter"
+T74.02XD,Other conditions that may be a focus of clinical attention,Child maltreatment and neglect,"Neglect, confirmed, subsequent encounter","Child neglect or abandonment, confirmed, subsequent encounter"
+T76.02XA,Other conditions that may be a focus of clinical attention,Child maltreatment and neglect,"Neglect, suspected, initial encounter","Child neglect or abandonment, suspected, initial encounter"
+T76.02XD,Other conditions that may be a focus of clinical attention,Child maltreatment and neglect,"Neglect, suspected, subsequent encounter","Child neglect or abandonment, suspected, subsequent encounter"
+T74.32XA,Other conditions that may be a focus of clinical attention,Child maltreatment and neglect,"Psychological abuse, confirmed, initial encounter","Child psychological abuse, confirmed, initial encounter"
+T74.32XD,Other conditions that may be a focus of clinical attention,Child maltreatment and neglect,"Psychological abuse, confirmed, subsequent encounter","Child psychological abuse, confirmed, subsequent encounter"
+T76.32XA,Other conditions that may be a focus of clinical attention,Child maltreatment and neglect,"Psychological abuse, suspected, initial encounter","Child psychological abuse, suspected, initial encounter"
+T76.32XD,Other conditions that may be a focus of clinical attention,Child maltreatment and neglect,"Psychological abuse, suspected, subsequent encounter","Child psychological abuse, suspected, subsequent encounter"
+T74.11XA,Other conditions that may be a focus of clinical attention,Adult maltreatment and neglect,"Physical abuse, confirmed, initial encounter","Adult physical abuse, confirmed, initial encounter"
+T74.11XD,Other conditions that may be a focus of clinical attention,Adult maltreatment and neglect,"Physical abuse, confirmed, subsequent encounter","Adult physical abuse, confirmed, subsequent encounter"
+T76.11XA,Other conditions that may be a focus of clinical attention,Adult maltreatment and neglect,"Physical abuse, suspected, initial encounter","Adult physical abuse, suspected, initial encounter"
+T76.11XD,Other conditions that may be a focus of clinical attention,Adult maltreatment and neglect,"Physical abuse, suspected, subsequent encounter","Adult physical abuse, suspected, subsequent encounter"
+T74.21XA,Other conditions that may be a focus of clinical attention,Adult maltreatment and neglect,"Sexual abuse, confirmed, initial encounter","Adult sexual abuse, confirmed, initial encounter"
+T74.21XD,Other conditions that may be a focus of clinical attention,Adult maltreatment and neglect,"Sexual abuse, confirmed, subsequent encounter","Adult sexual abuse, confirmed, subsequent encounter"
+T76.21XA,Other conditions that may be a focus of clinical attention,Adult maltreatment and neglect,"Sexual abuse, suspected, initial encounter","Adult sexual abuse, suspected, initial encounter"
+T76.21XD,Other conditions that may be a focus of clinical attention,Adult maltreatment and neglect,"Sexual abuse, suspected, subsequent encounter","Adult sexual abuse, suspected, subsequent encounter"
+T74.01XA,Other conditions that may be a focus of clinical attention,Adult maltreatment and neglect,"Neglect, confirmed, initial encounter","Adult neglect or abandonment, confirmed, initial encounter"
+T74.01XD,Other conditions that may be a focus of clinical attention,Adult maltreatment and neglect,"Neglect, confirmed, subsequent encounter","Adult neglect or abandonment, confirmed, subsequent encounter"
+T76.01XA,Other conditions that may be a focus of clinical attention,Adult maltreatment and neglect,"Neglect, suspected, initial encounter","Adult neglect or abandonment, suspected, initial encounter"
+T76.01XD,Other conditions that may be a focus of clinical attention,Adult maltreatment and neglect,"Neglect, suspected, subsequent encounter","Adult neglect or abandonment, suspected, subsequent encounter"
+T74.31XA,Other conditions that may be a focus of clinical attention,Adult maltreatment and neglect,"Psychological abuse, confirmed, initial encounter","Adult psychological abuse, confirmed, initial encounter"
+T74.31XD,Other conditions that may be a focus of clinical attention,Adult maltreatment and neglect,"Psychological abuse, confirmed, subsequent encounter","Adult psychological abuse, confirmed, subsequent encounter"
+T76.31XA,Other conditions that may be a focus of clinical attention,Adult maltreatment and neglect,"Psychological abuse, suspected, initial encounter","Adult psychological abuse, suspected, initial encounter"
+T76.31XD,Other conditions that may be a focus of clinical attention,Adult maltreatment and neglect,"Psychological abuse, suspected, subsequent encounter","Adult psychological abuse, suspected, subsequent encounter"
+Z69.010,Other conditions that may be a focus of clinical attention,"Services and history, child maltreatment","Services for victim, parental",Encounter for mental health services for victim of parental child abuse
+Z69.011,Other conditions that may be a focus of clinical attention,"Services and history, child maltreatment","Services for perpetrator, parental",Encounter for mental health services for perpetrator of parental child abuse
+Z69.020,Other conditions that may be a focus of clinical attention,"Services and history, child maltreatment","Services for victim, nonparental",Encounter for mental health services for victim of non-parental child abuse
+Z69.021,Other conditions that may be a focus of clinical attention,"Services and history, child maltreatment","Services for perpetrator, nonparental",Encounter for mental health services for perpetrator of non-parental child abuse
+Z62.810,Other conditions that may be a focus of clinical attention,"Services and history, child maltreatment",History of physical or sexual abuse in childhood,Personal history of physical and sexual abuse in childhood
+Z62.811,Other conditions that may be a focus of clinical attention,"Services and history, child maltreatment",History of psychological abuse in childhood,Personal history of psychological abuse in childhood
+Z62.812,Other conditions that may be a focus of clinical attention,"Services and history, child maltreatment",History of neglect in childhood,Personal history of neglect in childhood
+Z69.11,Other conditions that may be a focus of clinical attention,"Services and history, adult maltreatment","Services for victim, spouse or partner",Encounter for mental health services for victim of spousal or partner abuse
+Z69.12,Other conditions that may be a focus of clinical attention,"Services and history, adult maltreatment","Services for perpetrator, spouse or partner",Encounter for mental health services for perpetrator of spousal or partner abuse
+Z69.81,Other conditions that may be a focus of clinical attention,"Services and history, adult maltreatment","Services for victim, nonpartner abuse or sexual violence",Encounter for mental health services for victim of other abuse
+Z69.82,Other conditions that may be a focus of clinical attention,"Services and history, adult maltreatment","Services for perpetrator, nonpartner",Encounter for mental health services for perpetrator of other abuse
+Z91.410,Other conditions that may be a focus of clinical attention,"Services and history, adult maltreatment",History of partner physical or sexual violence,Personal history of adult physical and sexual abuse
+Z91.411,Other conditions that may be a focus of clinical attention,"Services and history, adult maltreatment",History of partner psychological abuse,Personal history of adult psychological abuse
+Z91.412,Other conditions that may be a focus of clinical attention,"Services and history, adult maltreatment",History of partner neglect,Personal history of adult neglect
+Z62.820,Other conditions that may be a focus of clinical attention,Relational problems,Parent-biological child,Parent-biological child conflict
+Z62.821,Other conditions that may be a focus of clinical attention,Relational problems,Parent-adopted child,Parent-adopted child conflict
+Z62.822,Other conditions that may be a focus of clinical attention,Relational problems,Parent-foster child,Parent-foster child conflict
+Z62.898,Other conditions that may be a focus of clinical attention,Relational problems,Other caregiver-child / child affected by parental relationship distress,Other specified problems related to upbringing
+Z62.891,Other conditions that may be a focus of clinical attention,Relational problems,Sibling relational problem,Sibling rivalry
+Z63.0,Other conditions that may be a focus of clinical attention,Relational problems,Relationship distress with spouse or partner,Problems in relationship with spouse or partner
+Z62.29,Other conditions that may be a focus of clinical attention,Relational problems,Upbringing away from parents,Other upbringing away from parents
+Z63.5,Other conditions that may be a focus of clinical attention,Relational problems,Disruption of family by separation or divorce,Disruption of family by separation and divorce
+Z63.8,Other conditions that may be a focus of clinical attention,Relational problems,High expressed emotion level within family,Other specified problems related to primary support group
+Z55.0,Other conditions that may be a focus of clinical attention,Educational problems,Illiteracy and low-level literacy,Illiteracy and low-level literacy
+Z55.1,Other conditions that may be a focus of clinical attention,Educational problems,Schooling unavailable and unattainable,Schooling unavailable and unattainable
+Z55.2,Other conditions that may be a focus of clinical attention,Educational problems,Failed school examinations,Failed school examinations
+Z55.3,Other conditions that may be a focus of clinical attention,Educational problems,Underachievement in school,Underachievement in school
+Z55.4,Other conditions that may be a focus of clinical attention,Educational problems,Educational maladjustment and discord with teachers and classmates,Educational maladjustment and discord with teachers and classmates
+Z55.8,Other conditions that may be a focus of clinical attention,Educational problems,Problems related to inadequate teaching,Other problems related to education and literacy
+Z55.9,Other conditions that may be a focus of clinical attention,Educational problems,Other problems related to education and literacy,"Problems related to education and literacy, unspecified"
+Z56.82,Other conditions that may be a focus of clinical attention,Occupational problems,Current military deployment status,Military deployment status
+Z56.0,Other conditions that may be a focus of clinical attention,Occupational problems,Unemployment,"Unemployment, unspecified"
+Z56.1,Other conditions that may be a focus of clinical attention,Occupational problems,Change of job,Change of job
+Z56.2,Other conditions that may be a focus of clinical attention,Occupational problems,Threat of job loss,Threat of job loss
+Z56.3,Other conditions that may be a focus of clinical attention,Occupational problems,Stressful work schedule,Stressful work schedule
+Z56.4,Other conditions that may be a focus of clinical attention,Occupational problems,Discord with boss and workmates,Discord with boss and workmates
+Z56.5,Other conditions that may be a focus of clinical attention,Occupational problems,Uncongenial work environment,Uncongenial work environment
+Z56.6,Other conditions that may be a focus of clinical attention,Occupational problems,Other physical and mental strain related to work,Other physical and mental strain related to work
+Z56.81,Other conditions that may be a focus of clinical attention,Occupational problems,Sexual harassment on the job,Sexual harassment on the job
+Z56.9,Other conditions that may be a focus of clinical attention,Occupational problems,Other problem related to employment,Unspecified problems related to employment
+Z59.01,Other conditions that may be a focus of clinical attention,Housing problems,Sheltered homelessness,Sheltered homelessness
+Z59.02,Other conditions that may be a focus of clinical attention,Housing problems,Unsheltered homelessness,Unsheltered homelessness
+Z59.10,Other conditions that may be a focus of clinical attention,Housing problems,Inadequate housing,"Inadequate housing, unspecified"
+Z59.2,Other conditions that may be a focus of clinical attention,Housing problems,"Discord with neighbor, lodger or landlord","Discord with neighbors, lodgers and landlord"
+Z59.3,Other conditions that may be a focus of clinical attention,Housing problems,Problem related to living in a residential institution,Problems related to living in residential institution
+Z59.9,Other conditions that may be a focus of clinical attention,Housing problems,Other housing or economic problem,"Problem related to housing and economic circumstances, unspecified"
+Z59.41,Other conditions that may be a focus of clinical attention,Economic problems,Food insecurity,Food insecurity
+Z58.6,Other conditions that may be a focus of clinical attention,Economic problems,Lack of safe drinking water,Inadequate drinking-water supply
+Z59.5,Other conditions that may be a focus of clinical attention,Economic problems,Extreme poverty,Extreme poverty
+Z59.6,Other conditions that may be a focus of clinical attention,Economic problems,Low income,Low income
+Z59.71,Other conditions that may be a focus of clinical attention,Economic problems,Insufficient health insurance,Insufficient health insurance coverage
+Z59.72,Other conditions that may be a focus of clinical attention,Economic problems,Insufficient welfare support,Insufficient welfare support
+Z60.2,Other conditions that may be a focus of clinical attention,Social environment problems,Living alone,Problems related to living alone
+Z60.3,Other conditions that may be a focus of clinical attention,Social environment problems,Acculturation difficulty,Acculturation difficulty
+Z60.4,Other conditions that may be a focus of clinical attention,Social environment problems,Social exclusion or rejection,Social exclusion and rejection
+Z60.5,Other conditions that may be a focus of clinical attention,Social environment problems,Target of perceived adverse discrimination or persecution,Target of (perceived) adverse discrimination and persecution
+Z60.9,Other conditions that may be a focus of clinical attention,Social environment problems,Other problem related to social environment,"Problem related to social environment, unspecified"
+Z65.0,Other conditions that may be a focus of clinical attention,Legal system problems,Conviction without imprisonment,Conviction in civil and criminal proceedings without imprisonment
+Z65.1,Other conditions that may be a focus of clinical attention,Legal system problems,Imprisonment or other incarceration,Imprisonment and other incarceration
+Z65.2,Other conditions that may be a focus of clinical attention,Legal system problems,Release from prison,Problems related to release from prison
+Z65.3,Other conditions that may be a focus of clinical attention,Legal system problems,Other legal circumstances,Problems related to other legal circumstances
+Z64.0,Other conditions that may be a focus of clinical attention,Other psychosocial and environmental problems,Unwanted pregnancy,Problems related to unwanted pregnancy
+Z64.1,Other conditions that may be a focus of clinical attention,Other psychosocial and environmental problems,Multiparity,Problems related to multiparity
+Z64.4,Other conditions that may be a focus of clinical attention,Other psychosocial and environmental problems,Discord with social service provider,Discord with counselors
+Z65.4,Other conditions that may be a focus of clinical attention,Other psychosocial and environmental problems,"Victim of crime, terrorism or torture",Victim of crime and terrorism
+Z65.5,Other conditions that may be a focus of clinical attention,Other psychosocial and environmental problems,"Exposure to disaster, war or other hostilities","Exposure to disaster, war and other hostilities"
+Z65.9,Other conditions that may be a focus of clinical attention,Other psychosocial and environmental problems,Other problem related to psychosocial circumstances,Problem related to unspecified psychosocial circumstances
+Z75.3,Other conditions that may be a focus of clinical attention,Access to care and adherence,Health care facilities unavailable or inaccessible,Unavailability and inaccessibility of health-care facilities
+Z75.4,Other conditions that may be a focus of clinical attention,Access to care and adherence,Other helping agencies unavailable or inaccessible,Unavailability and inaccessibility of other helping agencies
+Z91.199,Other conditions that may be a focus of clinical attention,Access to care and adherence,Nonadherence to medical treatment,Patient's noncompliance with other medical treatment and regimen due to unspecified reason
+Z70.9,Other conditions that may be a focus of clinical attention,Counseling and personal history,Sex counseling,"Sex counseling, unspecified"
+Z71.9,Other conditions that may be a focus of clinical attention,Counseling and personal history,Other counseling or consultation,"Counseling, unspecified"
+Z91.49,Other conditions that may be a focus of clinical attention,Counseling and personal history,Personal history of psychological trauma,"Other personal history of psychological trauma, not elsewhere classified"
+Z91.82,Other conditions that may be a focus of clinical attention,Counseling and personal history,Personal history of military deployment,Personal history of military deployment
+Z91.83,Other conditions that may be a focus of clinical attention,Additional conditions,Wandering associated with a mental disorder,Wandering in diseases classified elsewhere
+Z63.4,Other conditions that may be a focus of clinical attention,Additional conditions,Uncomplicated bereavement,Disappearance and death of family member
+Z60.0,Other conditions that may be a focus of clinical attention,Additional conditions,Phase of life problem,Problems of adjustment to life-cycle transitions
+Z65.8,Other conditions that may be a focus of clinical attention,Additional conditions,Religious or spiritual problem,Other specified problems related to psychosocial circumstances
+Z72.811,Other conditions that may be a focus of clinical attention,Additional conditions,Adult antisocial behavior,Adult antisocial behavior
+Z72.810,Other conditions that may be a focus of clinical attention,Additional conditions,Child or adolescent antisocial behavior,Child and adolescent antisocial behavior
+Z76.5,Other conditions that may be a focus of clinical attention,Additional conditions,Malingering,Malingerer [conscious simulation]
+R41.81,Other conditions that may be a focus of clinical attention,Additional conditions,Age-related cognitive decline,Age-related cognitive decline
+R41.83,Other conditions that may be a focus of clinical attention,Additional conditions,Borderline intellectual functioning,Borderline intellectual functioning
+R45.89,Other conditions that may be a focus of clinical attention,Additional conditions,Impairing emotional outbursts,Other symptoms and signs involving emotional state
+Z72.9,Other conditions that may be a focus of clinical attention,Additional conditions,Problem related to lifestyle,"Problem related to lifestyle, unspecified"
+Z91.89,Other conditions that may be a focus of clinical attention,Additional conditions,Other personal risk factors,"Other specified personal risk factors, not elsewhere classified"
+E66.9,Other conditions that may be a focus of clinical attention,Additional conditions,Overweight or obesity,"Obesity, unspecified"
