@@ -134,7 +134,7 @@
   "n": 24,
   "date": "2026-11-05",
   "id": "1429870519318157",
-  "title": "Your listing video cost $250\u2013$550 (motion reel)",
+  "title": "Your listing video cost $250–$550 (motion reel)",
   "note": "published by the 2026-11-05 catch-up run; its record push was refused (repo not in the routine's sources), recorded from that run's output"
  },
  {
@@ -162,5 +162,19 @@
   "id": "122116758105512660",
   "title": "Free Claude Code cheat sheet",
   "note": "caption already on the page; skipped to avoid a duplicate"
+ },
+ {
+  "n": 25,
+  "date": "2026-12-16",
+  "id": "already-live",
+  "title": "Bodega Bay: one phone photo, one flight",
+  "note": "found already on the page by the 2026-12-17 run; that run's record could not be pushed, recorded here"
+ },
+ {
+  "n": 29,
+  "date": "2026-12-18",
+  "id": "2248932029024508",
+  "title": "Cargo Ridge: modern container estates (concept reel)",
+  "note": "published by the 2026-12-18 run (https://www.facebook.com/2248932029024508); that run's record could not be pushed, recorded here"
  }
 ]
