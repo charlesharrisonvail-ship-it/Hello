@@ -141,6 +141,11 @@ project concept pages and site visuals.
 | Will this sofa, bed or table fit the room | `furniture-fit` skill |
 | Pascal's AI designer generating a whole building from a brief | `pascal-architect` skill. **Spends Pascal credits: ask Charles first** |
 | Read or edit a real Revit project (levels, rooms, walls, takeoffs) | Revit MCP (`mcp-server-for-revit`). Needs Autodesk Revit, which is paid; ask before any spend |
+| Free BIM: an IFC model, Bonsai in Blender, 4D/5D schedules, takeoffs, clash checks, a web BIM viewer | IfcOpenShell/Bonsai, That Open Engine (`tools/hd-aec/`) |
+| Claude modeling in Blender or FreeCAD (estate homes, terrain, parametric drawings) | `blender` and `freecad` MCPs (`tools/hd-aec/`). Never press MCP for Blender's Premium AI buttons: they spend money |
+| Site analysis: parcels, slope, contours, sun path, solar angles, real terrain | `qgis` MCP, Ladybug, BlenderGIS (`tools/hd-aec/`) |
+| Urban design: street networks, walkability, lot coverage, density, street sections | OSMnx, momepy, Streetmix (`tools/hd-aec/`) |
+| Build schedules and site or bubble diagrams | Frappe Gantt, draw.io Desktop, Excalidraw (`tools/hd-aec/`) |
 
 HD rules for anything these tools make:
 
