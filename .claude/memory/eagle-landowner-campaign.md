@@ -19,3 +19,10 @@ business partner/referrals). Draft to Steve is in Gmail, showcasing plan set or 
 sale (plan-to-home image built from assets/studio plans + ph/c0-c3). HD is NOT construction: never claim we build
 houses; say we take a plan set or idea to plans, 3D, film and sale.
 Charles prefers the film's 2nd home (the dark modern at dusk that pans out, cover.mp4 ~22-28 s) as the showcase image; he did not like the chalet stage grid. Cargo Ridge dropped from Steve's email.
+2026-12-22 SENT (Charles said yes): Steve Kim email; then the contractor version ("From a plan set to a finished home,
+before you break ground", EpiVail signature, PO Box footer + opt-out) to 20 builders from the Nov 17 / Dec 10 flyover
+emails: kirklandprop (Chip), crowncustombuilders (Frank), cliverdevelopment (Scott), keithkellybuilders (Keith),
+kedrowskibuilders (Robert), mwcontractors (Ben), 4cscontractor (Joe), resoluteinv (Gary), sundialconstructionllc (Paul),
+pcwbuilds (Todd), beckbuilds, shaefferhyde, vailcustom, ranelson, cchvail, ulfbuilt, dreamteamconstruction,
+designbuildsteamboat, pinnaclemtnhomes, customhouseconstruction. Not found anywhere: Keith Payne, John Paeknovich,
+Todd Morrison (asked Charles for their emails). Skipped Aptitude (Edwards River Park pitch). Next ask: 100 developers.
