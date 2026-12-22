@@ -26,3 +26,7 @@ kedrowskibuilders (Robert), mwcontractors (Ben), 4cscontractor (Joe), resolutein
 pcwbuilds (Todd), beckbuilds, shaefferhyde, vailcustom, ranelson, cchvail, ulfbuilt, dreamteamconstruction,
 designbuildsteamboat, pinnaclemtnhomes, customhouseconstruction. Not found anywhere: Keith Payne, John Paeknovich,
 Todd Morrison (asked Charles for their emails). Skipped Aptitude (Edwards River Park pitch). Next ask: 100 developers.
+2026-12-22 developers: 75 Apollo free lookups used (75/75 this cycle, resets 2027-01-19); all verified.
+List in harrison-development/outreach/data/developers.csv (gitignored), review copy previews/developers-list.md.
+Dropped Tim Beecher (CCH Vail, already got contractor email) -> 74. Not sent: waiting on Charles's OK + developer wording.
+HD architecture kit (tools/hd-aec, 14 free tools) cherry-picked from claude/brave-brahmagupta-mlqjfh; HD skill table updated.
