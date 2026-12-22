@@ -24,7 +24,7 @@ Tick the box that you can act on the company's behalf, then **Create page**.
 
 ### Tagline (LinkedIn limit 120 characters)
 
-> Development Advisory & Project Sales for Colorado's mountain markets. Knows the market. Teaches the AI. Carries the sale.
+> Development Advisory & Project Sales, Colorado's mountain markets. Knows the market. Teaches the AI. Carries the sale.
 
 ## 2. Edit page → finish the details
 
