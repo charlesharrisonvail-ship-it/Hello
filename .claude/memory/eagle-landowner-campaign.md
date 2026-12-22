@@ -14,3 +14,7 @@ mailing address; any template draft subject starts "[TEMPLATE - DO NOT SEND]". S
 Update 2026-12-18: mailing address for the footer is PO Box 6275, Avon, CO 81620 (Harrison Development). The template
 is saved at harrison-development/outreach/eagle-landowner-email.html (send with his Gmail signature). He verified
 harrisondev.org in OpenAI the same day.
+2026-12-22: Charles asked for an EpiVail-signed version for his neighbor Steve Kim (owns many properties; possible
+business partner/referrals). Draft to Steve is in Gmail, showcasing plan set or concept -> plans, 3D, film, feasibility,
+sale (plan-to-home image built from assets/studio plans + ph/c0-c3). HD is NOT construction: never claim we build
+houses; say we take a plan set or idea to plans, 3D, film and sale.
