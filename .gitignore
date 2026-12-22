@@ -4,3 +4,4 @@ checkpoints/
 .claude/chief-of-staff/contacts/*
 !.claude/chief-of-staff/contacts/example-contact.md
 harrison-development/outreach/data/
+previews/
