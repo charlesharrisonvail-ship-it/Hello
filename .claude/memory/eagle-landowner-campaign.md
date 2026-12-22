@@ -18,3 +18,4 @@ harrisondev.org in OpenAI the same day.
 business partner/referrals). Draft to Steve is in Gmail, showcasing plan set or concept -> plans, 3D, film, feasibility,
 sale (plan-to-home image built from assets/studio plans + ph/c0-c3). HD is NOT construction: never claim we build
 houses; say we take a plan set or idea to plans, 3D, film and sale.
+Charles prefers the film's 2nd home (the dark modern at dusk that pans out, cover.mp4 ~22-28 s) as the showcase image; he did not like the chalet stage grid. Cargo Ridge dropped from Steve's email.
