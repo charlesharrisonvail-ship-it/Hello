@@ -11,7 +11,7 @@
 #vig{background:linear-gradient(180deg,#0a162888,#0a162800 14%,#0a162800 72%,#0a162877)}
 </style>
 <script type=importmap>{"imports":{"three":"./node_modules/three/build/three.module.js","three/":"./node_modules/three/"}}</script>
-<div id=gl></div><div class=f id=vig></div><div class=f id=flash></div>
+<div id=gl></div><div class=f id=vig></div><div class=f id=flash></div><div class=f id=sweep style="mix-blend-mode:screen;display:none"></div>
 <div id=cards></div><div id=chrome><b>EPIVAIL</b><span>Charles Harrison - Epique Colorado - Area Leader</span></div>
 <script type=module>
 import * as T from 'three';import {TTFLoader} from 'three/examples/jsm/loaders/TTFLoader.js';import {Font} from 'three/examples/jsm/loaders/FontLoader.js';import {mergeGeometries} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
@@ -122,5 +122,6 @@ window.renderFrame=n=>{const t=n/30,{c,look,s,p}=chase(t);
  cards.forEach((e,i)=>{const [a,b,h]=CT[i],on=t>=a&&t<b;e.style.display=on?'block':'none';if(!on)return;const y=(1-spr(t-a,.62,12))*-460,o=sm(t,b-.3,b),hit=t>=h?Math.exp(-(t-h)*9)*.06:0;e.style.transform=`translate(${-o*1050}px,${y}px) rotate(${(1-spr(t-a,.6,10))*-7}deg) scale(${1-hit})`;const st=e.querySelector('.stamp'),z=spr(t-h,.5,20);st.style.opacity=t>=h?1:0;st.style.transform=`rotate(-12deg) scale(${mix(2.6,1,z)})`});
  document.getElementById('chrome').style.opacity=sm(t,4.3,4.9)*(1-sm(t,27.4,28));document.getElementById('vig').style.opacity=sm(t,3,4.5)*(1-back);
 };
+{const o=window.renderFrame;window.renderFrame=n=>{o(n);const t=n/30,e=document.getElementById('sweep');let p=-1;for(const a of [29.6,33.4,37.2])if(t>=a&&t<a+1.1)p=(t-a)/1.1;e.style.display=p<0?'none':'block';if(p>=0){const x=-40+p*180;e.style.background=`linear-gradient(112deg,transparent ${x-16}%,#ffdf8a66 ${x}%,transparent ${x+16}%)`}}}
 window.ready=true;
 </script>
