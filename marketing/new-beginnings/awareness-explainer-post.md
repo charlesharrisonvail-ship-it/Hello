@@ -5,15 +5,14 @@ It shows the code city (each block a code, each tower a family of codes), ends o
 New Beginnings Mental Health card (nbmentalhealth.com) and the 988 crisis line.
 It was made in a separate claude.ai chat; this is the only copy in the repo.
 
-## Short post (345 characters, Charles asked for under 400)
+## Short post (385 characters; Charles: no client ask, no "need help" line)
 
 What if every mental health diagnosis code were a building? 🏙️
 Taller towers mean more detail, not more serious. Some blocks aren't illness at all, just life: grief, losing a home, living alone. A code never describes the whole person.
-Need to talk? nbmentalhealth.com
-In a crisis, call or text 988.
-What did you think? Tell us in the comments 💚
+Explore the city yourself, free: harrisondev.org/dx-city/
+I'd love your feedback. What was clear, and what would you change? Tell me in the comments.
 
-## Longer post (draft, Charles posts it himself)
+## Longer post (older draft, asks for clients; Charles turned that framing down 2026-12-24)
 
 What if every mental health diagnosis code were a building? 🏙️
 
