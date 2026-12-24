@@ -5,7 +5,15 @@ It shows the code city (each block a code, each tower a family of codes), ends o
 New Beginnings Mental Health card (nbmentalhealth.com) and the 988 crisis line.
 It was made in a separate claude.ai chat; this is the only copy in the repo.
 
-## Post (draft, Charles posts it himself)
+## Short post (345 characters, Charles asked for under 400)
+
+What if every mental health diagnosis code were a building? 🏙️
+Taller towers mean more detail, not more serious. Some blocks aren't illness at all, just life: grief, losing a home, living alone. A code never describes the whole person.
+Need to talk? nbmentalhealth.com
+In a crisis, call or text 988.
+What did you think? Tell us in the comments 💚
+
+## Longer post (draft, Charles posts it himself)
 
 What if every mental health diagnosis code were a building? 🏙️
 
