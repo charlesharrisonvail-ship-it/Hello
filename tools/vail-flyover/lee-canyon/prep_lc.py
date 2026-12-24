@@ -49,7 +49,7 @@ def stylize(rgb,e,ext,px_m,thr,seed):
     return np.asarray(img).astype('f4')/255
 
 def thr_of(a,e):
-    v=(a.astype('f4')/255).max(-1); vb=gf(v,1.5); low=e<2000
+    v=(a.astype('f4')/255).max(-1); vb=gf(v,1.5); low=e<max(2000,float(np.percentile(e,10)))
     return float(np.percentile(vb[low],38))
 D=(-3000,-4000,9288,8288)
 mos=Image.new('RGB',(6144,6144))

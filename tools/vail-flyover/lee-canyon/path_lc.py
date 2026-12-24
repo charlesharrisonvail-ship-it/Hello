@@ -1,4 +1,4 @@
-# Camera keys and reveal windows for the Aspen reel (2100 frames, 70 s at 30 fps)
+# Camera keys and reveal windows for the Lee Canyon reel (2100 frames, 70 s at 30 fps)
 import json, math, numpy as np
 D=(-3000,-4000,9288,8288); N=1230
 M=(-16000,-18000,24000,22000); MN=2001
@@ -7,7 +7,7 @@ def ground(e,n):
     if D[0]<e<D[2] and D[1]<n<D[3]: return float(dd[int(round((D[3]-n)/10)),int(round((e-D[0])/10))])
     return float(md[min(MN-1,max(0,int(round((M[3]-n)/20)))),min(MN-1,max(0,int(round((e-M[0])/20))))])
 R=json.load(open('ski/route_lc.json'))
-STEPS=[[340,560],[590,860],[890,1080],[1120,1830]]
+STEPS=[[340,680],[705,1120],[1145,1400],[1425,1830]]
 rev=[None]*len(R)
 for k,(a,b) in enumerate(STEPS):
     ids=[i for i,s in enumerate(R) if s['step']==k]
@@ -36,19 +36,22 @@ def follow2(f0,f1,back,up,side,every=30):
         dx,dy=b[0]-a[0],b[1]-a[1]; L=math.hypot(dx,dy) or 1; dx/=L; dy/=L
         p=[t[0]-dx*back-dy*side,t[1]-dy*back+dx*side,0]; p[2]=max(t[2],ground(p[0],p[1]))+up
         key(f,p,[t[0],t[1],t[2]-40])
-key(0,   (6500,4500,8000),(500,1500,3000))
-key(100, (5600,3800,6000),(800,1600,3000))
-key(170, (4200,3200,4000),(1700,1900,2800))
-key(250, (3300,3100,3400),(1950,1950,2780))
-key(330, (2650,3000,3360),(2000,1900,2800))
-follow2(342,562,1000,620,-400)
-follow2(592,862,1000,620,400)
-follow2(892,1082,1000,620,-400)
-follow2(1122,1832,1000,620,380)
-key(1870,(2800,2700,3050),(2093,2052,2760))
-key(1940,(3300,3000,3200),(2050,2000,2770))
-key(2020,(5600,3800,6000),(800,1600,3000))
-key(2100,(6500,4500,8000),(500,1500,3000))
+def followF(f0,f1,ox,oy,up,every=30):
+    for f in range(f0,f1,every):
+        t=head(f+6); sm=[head(f+d) for d in (-30,-15,0,15,30)]; t=[sum(q[i] for q in sm)/5 for i in range(3)]
+        p=[t[0]+ox,t[1]+oy,0]; p[2]=max(t[2],ground(p[0],p[1]))+up
+        key(f,p,[t[0],t[1],t[2]-40])
+key(0,   (1850,4400,4791),(1850,1500,2641))
+key(100, (1850,4250,4541),(1850,1550,2591))
+key(170, (1901,3700,4291),(1901,1691,2341))
+key(235, (1958,3232,3641),(1953,1682,2291))
+key(312, (1958,2932,3241),(1953,1882,2291))
+followF(342,1772,0,1000,760)
+key(1810,(1958,2932,3241),(1953,1882,2291))
+key(1870,(1901,3900,4041),(1901,1600,2541))
+key(1940,(1850,4600,4841),(1850,1400,2941))
+key(2020,(1850,4700,4941),(1850,1350,3241))
+key(2100,(1850,4800,5041),(1850,1300,3491))
 json.dump(K,open('ski/path_lc.json','w'))
 F=[k[0] for k in K]; P=[k[1] for k in K]
 def cr(f):
@@ -63,3 +66,6 @@ sp=[math.dist(cr(f),cr(f+1)) for f in range(0,2099)]
 for a,b in [[0,100],[100,340]]+STEPS+[[1830,2099]]: print(a,b,'mean',round(np.mean(sp[a:b])),'max',round(max(sp[a:b])))
 print(rev)
 for a,b in [[100,170],[170,250],[250,330],[330,360],[1830,1870],[1870,1940],[1940,2020]]: print(a,b,'mean',round(np.mean(sp[a:b]),1),'max',round(max(sp[a:b]),1))
+import sys
+if len(sys.argv)>1:
+    for f0 in range(330,1900,30): print(f0, round(max(sp[f0:f0+30]),1), [round(x) for x in cr(f0)])
