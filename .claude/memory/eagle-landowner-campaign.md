@@ -37,3 +37,5 @@ Charles. Batch 1 = the 23 mountain-town developers (IceCap Group / icecap.diamon
 company, not a developer). 25 a day. Not sent: waiting on Charles's yes. LinkedIn page kit parked ("later").
 2026-12-24 SENT (Charles said yes): developer email batch 1 to all 23 mountain-town developers (rows 1-24 of
 previews/developers-list.md, minus IceCap). Remaining: 50 Front Range developers, ~25/day, each on his yes. IceCap still held.
+2026-12-24 SENT batch 2 (Charles: "send the next 25 now"): rows 25-49 of previews/developers-list.md (Pedcor through
+Rothschild Downes). Total developers sent: 48. Remaining: rows 50-74 (25, Denver/Front Range) on his yes; IceCap held.
