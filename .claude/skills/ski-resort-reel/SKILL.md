@@ -16,7 +16,7 @@ Finished videos and thumbnails: `tools/vail-flyover/output/`.
 - **All winter.** No half-summer look: snow everywhere, forests snow-loaded, never dark summer-green blocks.
 - **Realistic 3D trees, always** (Charles, 2026-12-01) — the snow-loaded spruce below. Not needed retroactively on the older reels.
 - **Real buildings** from aerial photos (USDA NAIP), winterized: real roofs with snow, plowed streets.
-- **Ski runs labeled** trail-map style (● green, ■ blue, ◆ black, ◆◆ double) from OpenSkiMap names.
+- **Ski runs labeled** trail-map style (every named run near the route, `taos/runlbl.py`; never ship `runs_lbl.json` empty) (● green, ■ blue, ◆ black, ◆◆ double) from OpenSkiMap names.
 - **No credit lines anywhere** — not on screen, not in captions (memory `epivail-reels-no-credits`).
 - **On-screen name:** "Charles Harrison - Mountain Area Leader Epique Colorado" pill throughout and on the closing card (Charles, 2026-12-05; replaces "Charles Harrison - Epique Realty Vail" on every new reel and thumbnail). This is the on-screen line only; captions are still signed `Charles Harrison, Epique Area/Growth Leader`.
 - **Music:** "Eternal Hope" (Kevin MacLeod), `atrim=58:103` for a 45 s reel, fades in/out, loudnorm -15 LUFS.
