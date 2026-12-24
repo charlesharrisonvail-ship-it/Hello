@@ -35,3 +35,5 @@ modern-home.jpg + plan-to-finished.jpg pulled from the sent contractor email). S
 project, before you break ground", EpiVail signature, PO Box footer + opt-out. Template draft in Gmail addressed to
 Charles. Batch 1 = the 23 mountain-town developers (IceCap Group / icecap.diamonds held back: looks like a diamond
 company, not a developer). 25 a day. Not sent: waiting on Charles's yes. LinkedIn page kit parked ("later").
+2026-12-24 SENT (Charles said yes): developer email batch 1 to all 23 mountain-town developers (rows 1-24 of
+previews/developers-list.md, minus IceCap). Remaining: 50 Front Range developers, ~25/day, each on his yes. IceCap still held.
