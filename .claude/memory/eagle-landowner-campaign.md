@@ -39,3 +39,4 @@ company, not a developer). 25 a day. Not sent: waiting on Charles's yes. LinkedI
 previews/developers-list.md, minus IceCap). Remaining: 50 Front Range developers, ~25/day, each on his yes. IceCap still held.
 2026-12-24 SENT batch 2 (Charles: "send the next 25 now"): rows 25-49 of previews/developers-list.md (Pedcor through
 Rothschild Downes). Total developers sent: 48. Remaining: rows 50-74 (25, Denver/Front Range) on his yes; IceCap held.
+2026-12-24: batch 3 (rows 50-74) scheduled for 2026-12-25 10:12 Mountain via scheduled task trig_013av2SBxLvooACkYFoKbT1M, on Charles's yes.
