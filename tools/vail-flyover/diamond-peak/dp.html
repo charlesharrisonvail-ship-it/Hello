@@ -40,7 +40,7 @@
 </style></head>
 <body>
 <div id="shade"></div>
-<div class="pin">📍 Durango, Colorado</div><div id="steps"></div><div class="brand" id="brand"><div>Charles Harrison - Mountain Area Leader Epique Colorado</div></div>
+<div class="pin">📍 Incline Village, Nevada</div><div id="steps"></div><div class="brand" id="brand"><div>Charles Harrison - Mountain Area Leader Epique Colorado</div></div>
 <div class="legend" id="legend"><div><i style="background:#e8352b"></i>Ski route</div><div><i style="background:#ffb21a"></i>Chairlift</div></div><div id="runs"></div><div id="labels"></div><div id="titles"></div><div id="pins"></div><div id="prog"><div class="pl">Base</div><div class="track"><div id="pfill"></div><div id="pdot"></div><div id="pmile"></div></div><div class="pr">Base</div></div>
 <script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
 <script type="module">
@@ -171,14 +171,14 @@ const HM=new THREE.Group();{const w=new THREE.Mesh(new THREE.SphereGeometry(1,20
 function reveal(f){tubes.forEach(({core,glow,w:[a,b]})=>{let u=Math.min(1,Math.max(0,(f-a)/(b-a)));u=u*u*(3-2*u);
   for(const t of [core,glow]){t.m.visible=u>0;t.m.geometry.setDrawRange(0,Math.floor(u*t.segs)*10*6);}});}
 // real chairlifts on the lift legs: towers set to the terrain, sagging haul rope, gold chairs moving
-function chairlift(sg,win){const GON=!!sg.gondola;
+function chairlift(sg,win){const GON=!!sg.gondola,TRAM=!!sg.tram;
   const A=sg.pts[0],B=sg.pts[sg.pts.length-1];
   const dx=B[0]-A[0],dy=B[1]-A[1],LEN=Math.hypot(dx,dy),ux=dx/LEN,uy=dy/LEN,px=-uy,py=ux,at=s=>[A[0]+ux*s,A[1]+uy*s];
   const steel=new THREE.MeshLambertMaterial({color:0x4d5562}),gold=new THREE.MeshLambertMaterial({color:0xffb21a}),
         roof=new THREE.MeshLambertMaterial({color:0xf4f7fb}),wall=new THREE.MeshLambertMaterial({color:0x7a5a3e}),rope=new THREE.MeshBasicMaterial({color:0xffb21a});
   const grp=new THREE.Group(); scene.add(grp);
   const T=[{s:0,top:elev(...at(0))+14}]; let s=0;
-  while(s<LEN-1){let span=Math.min(260,LEN-s),ok=false,hgt=16,it=0;
+  while(s<LEN-1){let span=Math.min(TRAM?900:260,LEN-s),ok=false,hgt=16,it=0;
     while(!ok){if(++it>60){T.push({s:Math.min(LEN,s+span),top:elev(...at(Math.min(LEN,s+span)))+hgt});s=Math.min(LEN,s+span);break;}const s2=s+span,last=s2>=LEN-1,top2=elev(...at(s2))+(last?14:hgt),top1=T[T.length-1].top;ok=true;
       for(let k=1;k<20;k++){const q=k/20,ss=s+span*q,sag=span*0.02*4*q*(1-q),z=top1+(top2-top1)*q-sag;if(z<elev(...at(ss))+9){ok=false;break;}}
       if(ok){T.push({s:s2,top:top2});s=s2;} else if(span>90) span*=0.8; else hgt+=4;}}
@@ -194,17 +194,20 @@ function chairlift(sg,win){const GON=!!sg.gondola;
   const ropes=[-1,1].map(side=>{const pts=[];for(let k=0;k<=300;k++)pts.push(ropePt(side,LEN*k/300));
     const m=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),300,1.6,5,false),rope);grp.add(m);return m;});
   const chairs=[];
-  if(!/T-Bar/.test(sg.name)) for(const side of [-1,1]) for(let s0=0;s0<LEN;s0+=(GON?90:60)){const c=new THREE.Group();
-    if(GON){const cab=new THREE.Mesh(new THREE.BoxGeometry(7,6,6),gold);cab.position.y=-9;c.add(cab);
+  if(!/T-Bar/.test(sg.name)) for(const side of [-1,1]) for(let s0=0;s0<LEN;s0+=(TRAM?LEN+1:GON?90:60)){const c=new THREE.Group();
+    if(TRAM){const cab=new THREE.Mesh(new THREE.BoxGeometry(14,9,10),gold);cab.position.y=-14;c.add(cab);
+      const win=new THREE.Mesh(new THREE.BoxGeometry(14.3,3,10.3),new THREE.MeshLambertMaterial({color:0x223348}));win.position.y=-12;c.add(win);
+      const hg=new THREE.Mesh(new THREE.BoxGeometry(0.8,9,0.8),steel);hg.position.y=-5;c.add(hg);}
+    else if(GON){const cab=new THREE.Mesh(new THREE.BoxGeometry(7,6,6),gold);cab.position.y=-9;c.add(cab);
       const win=new THREE.Mesh(new THREE.BoxGeometry(7.3,2.2,6.3),new THREE.MeshLambertMaterial({color:0x223348}));win.position.y=-7.6;c.add(win);}
     else{const seat=new THREE.Mesh(new THREE.BoxGeometry(5,1.2,7),gold);seat.position.y=-8;c.add(seat);
     const back=new THREE.Mesh(new THREE.BoxGeometry(1.2,3.5,7),gold);back.position.set(-2.4,-6.5,0);c.add(back);}
     const hang=new THREE.Mesh(new THREE.BoxGeometry(0.8,7,0.8),steel);hang.position.y=-4;c.add(hang);
     c.rotation.y=-Math.atan2(uy,ux);grp.add(c);chairs.push({c,side,s0});}
-  return f=>{const [a,b]=win;let u=Math.min(1,Math.max(0,(f-a)/(b-a)));u=u*u*(3-2*u);const reach=u*LEN;const dim=(f>565&&f<885)||(f>1085&&f<1895);rope.color.set(dim?0x9aa1ad:0xffb21a);
+  return f=>{const [a,b]=win;let u=Math.min(1,Math.max(0,(f-a)/(b-a)));u=u*u*(3-2*u);const reach=u*LEN;const dim=(f>975&&f<1895);rope.color.set(dim?0x9aa1ad:0xffb21a);
     T.forEach(t=>t.obj.forEach(o=>o.visible=t.s<=reach+1));
     ropes.forEach(m=>{m.visible=u>0;m.geometry.setDrawRange(0,Math.floor(u*300)*5*6);});
-    chairs.forEach(k=>{let s=((k.side>0?k.s0+f*2.2:k.s0-f*2.2)%LEN+LEN)%LEN;k.c.visible=u>0&&s<=reach&&!dim;if(k.c.visible)k.c.position.copy(ropePt(k.side,s));});};
+    chairs.forEach(k=>{let s=TRAM?(k.side>0?Math.max(1,reach-2):Math.max(1,LEN-reach)):((k.side>0?k.s0+f*2.2:k.s0-f*2.2)%LEN+LEN)%LEN;if(TRAM&&!dim){k.c.visible=u>0;k.c.position.copy(ropePt(k.side,Math.min(LEN-1,s)));return;}k.c.visible=u>0&&s<=reach&&!dim;if(k.c.visible)k.c.position.copy(ropePt(k.side,s));});};
 }
 const LIFTS=ROUTE.map((sg,i)=>sg.kind==='lift'?chairlift(sg,REVEAL[i]):null).filter(Boolean);
 scene.add(new THREE.HemisphereLight(0xeef4ff,0x8088a0,2.0));
@@ -220,14 +223,14 @@ function cr(arr,f){let i=0;while(i<KF.length-2&&f>KF[i+1])i++;
   const p0=arr[Math.max(0,i-1)],p1=arr[i],p2=arr[i+1],p3=arr[Math.min(arr.length-1,i+2)],c=new THREE.Vector3(),t=u,t2=t*t,t3=t2*t;
   for(const a of ['x','y','z']) c[a]=0.5*((2*p1[a])+(-p0[a]+p2[a])*t+(2*p0[a]-5*p1[a]+4*p2[a]-p3[a])*t2+(-p0[a]+3*p1[a]-3*p2[a]+p3[a])*t3);return c;}
 // place labels: [name, [e,n], height above ground, windows, big]
-const LB=[['Top of Village Express · 10,469 ft',[694, 721],60,[[520,640]],2],['Top of Hermosa Park Express · 10,548 ft',[24, 993],60,[[1095,1175]],2]];
+const LB=[['Top of Crystal Express · 8,513 ft',[4024,2532],60,[[940,1030]],2]];
 const lbox=document.getElementById('labels');
 const lels=LB.map(([t,,,,big])=>{const d=document.createElement('div');d.className='lbl'+(big===1?' big':'');d.textContent=t;if(big>1){d.className='lbl stem';d.innerHTML=t+`<div class=st style=height:${big===3?170:70}px></div><div class=dot></div>`;}lbox.appendChild(d);return d;});
-const ST=[[335,565,'<b>①</b> START at Purgatory Village: Purgatory Village Express up to 10,469 feet'],[570,875,'<b>②</b> Ski Nirvana and Peace down the back side to Hermosa Park'],
- [880,1100,'<b>③</b> Hermosa Park Express up to 10,548 feet'],[1105,1835,"<b>④</b> Ski Silvertip, Sa's Psyche and Demon home to the FINISH"]];
+const ST=[[335,605,'<b>①</b> START at the base: Lodgepole Quad over to Crystal Express'],[610,955,'<b>②</b> Crystal Express to the top at 8,513 feet'],
+ [960,1345,'<b>③</b> Ski Crystal Ridge down from the top'],[1350,1835,'<b>④</b> Ski Lakeview and Penguin home to the FINISH']];
 const sbox=document.getElementById('steps');
 const sels=ST.map(([a,b,h])=>{const d=document.createElement('div');d.className='step';d.innerHTML=h;sbox.appendChild(d);return d;});
-const T=[[14,140,'Purgatory','Front side, back side and home'],[1950,2100,'Purgatory.','Village Express and Hermosa Park, about 5.9 miles',true]];
+const T=[[14,140,'Diamond Peak','Nevada Top 4 · #2'],[1950,2100,'Diamond Peak, Nevada.','Two lifts · 2.9 miles',true]];
 const SYM={easy:['●','#3fbf5a'],novice:['●','#3fbf5a'],intermediate:['■','#2f8cff'],advanced:['◆','#111'],expert:['◆◆','#111'],freeride:['◆◆','#111']};
 const RUNS=[];{const seen=new Set();for(const [n,d,e,nn] of await (await fetch('runs_lbl.json')).json()){
   const nm=n.replace(/ - (Upper|Lower|Middle|East|West)$/,'');if(seen.has(nm))continue;seen.add(nm);
@@ -249,11 +252,11 @@ function runLabels(f,tgt){
   for(const r of RUNS){const goal=show.has(r)?1:0;r.o+=(goal-r.o)*0.18;if(r.o<0.02&&!goal){r.el.style.opacity=0;continue;}
     if(show.has(r)){r.el.style.left=r.x+'px';r.el.style.top=r.y+'px';}r.el.style.opacity=r.o.toFixed(2);}
 }
-const PINS=[['START &amp; 🏁 FINISH · Purgatory Village','#1fa64a',[2093,2052]]].map(([t,c,pos])=>{const d=document.createElement('div');d.className='pb';
+const PINS=[['START &amp; 🏁 FINISH · Lodgepole Quad','#1fa64a',[2093,2052]]].map(([t,c,pos])=>{const d=document.createElement('div');d.className='pb';
   d.innerHTML=`<div class=pill style="background:${c}">${t}</div><div class=st></div><div class=dot style="background:${c}"></div>`;document.getElementById('pins').appendChild(d);return {d,pos};});
 const box=document.getElementById('titles');
 const els=T.map(([a,b,big,small,sig])=>{const d=document.createElement('div');d.className='title';d.style.top=a>1500?'150px':'300px';
-  d.innerHTML=(big?`<div class="big">${big}</div>`:'')+(small?`<div class="small">${small}</div>`:'')+(sig?`<div class="sig">Charles Harrison - Mountain Area Leader Epique Colorado</div>`:'');box.appendChild(d);return d;});
+  d.innerHTML=(big?`<div class="big" style="${big.length>23?'font-size:66px':big.length>17?'font-size:78px':''}">${big}</div>`:'')+(small?`<div class="small">${small}</div>`:'')+(sig?`<div class="sig">Charles Harrison - Mountain Area Leader Epique Colorado</div>`:'');box.appendChild(d);return d;});
 const shade=document.getElementById('shade');const pinT=document.querySelector('.pin');
 window.renderFrame=F=>{const f=F*BASE/TOTAL;
   const p=cr(KP,f),t=cr(KT,f); const g=elev(p.x,-p.z)+120; if(p.y<g)p.y=g;
@@ -262,7 +265,7 @@ window.renderFrame=F=>{const f=F*BASE/TOTAL;
    const h=headAt(f),act=f>=345&&f<=1835;HM.visible=act;if(act){const z=elev(h[0],h[1])+14;HM.position.copy(v3(h[0],h[1],z));HM.scale.setScalar(Math.max(10,p.distanceTo(HM.position)*0.011));}
    const pr=document.getElementById('prog');pr.style.opacity=f<335||f>1850?0:Math.min(1,(f-335)/20,(1850-f)/20);
    const fr=Math.min(1,h[2]/CUM[CUM.length-1]);document.getElementById('pfill').style.width=(fr*100)+'%';document.getElementById('pdot').style.left=(fr*100)+'%';
-   const pm=document.getElementById('pmile');pm.style.left=(fr*100)+'%';pm.textContent='Mile '+(h[2]/1609.34).toFixed(1)+' of 5.9';}
+   const pm=document.getElementById('pmile');pm.style.left=(fr*100)+'%';pm.textContent='Mile '+(h[2]/1609.34).toFixed(1)+' of 2.9';}
   cam.position.copy(p); cam.lookAt(t); TREECH.forEach(c=>{const o=Math.min(1,Math.max(0,(3200-Math.hypot(c.e-p.x,c.n+p.z,p.y-elev(c.e,c.n)))/1200));c.m.visible=o>0.01;c.m.material.opacity=o;}); cam.updateMatrixWorld(); renderer.render(scene,cam); runLabels(f,t);
   let any=0;
   T.forEach(([a,b],i)=>{let o=0;if(f>=a&&f<=b)o=Math.min(1,(f-a)/14,b>=BASE-1?1:(b-f)/14);
