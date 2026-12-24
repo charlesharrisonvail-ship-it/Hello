@@ -18,6 +18,10 @@ export default {
     }
     const url = new URL(request.url);
     let key = decodeURIComponent(url.pathname.replace(/^\/+/, ""));
+    // a folder page asked for without its slash (/join) goes to /join/
+    if (key !== "" && !key.endsWith("/") && !key.split("/").pop().includes(".")) {
+      return Response.redirect(url.origin + "/" + key + "/" + url.search, 301);
+    }
     if (key === "" || key.endsWith("/")) key += "index.html";
     if (key.includes("..")) return new Response("Not found", { status: 404 });
     const body = await env.SITE.get(key, { type: "arrayBuffer" });
