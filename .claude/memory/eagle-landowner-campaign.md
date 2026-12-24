@@ -30,3 +30,8 @@ Todd Morrison (asked Charles for their emails). Skipped Aptitude (Edwards River 
 List in harrison-development/outreach/data/developers.csv (gitignored), review copy previews/developers-list.md.
 Dropped Tim Beecher (CCH Vail, already got contractor email) -> 74. Not sent: waiting on Charles's OK + developer wording.
 HD architecture kit (tools/hd-aec, 14 free tools) cherry-picked from claude/brave-brahmagupta-mlqjfh; HD skill table updated.
+2026-12-24: Developer email template ready (previews/dev-email/developer-email.html, {first} placeholder; images
+modern-home.jpg + plan-to-finished.jpg pulled from the sent contractor email). Subject "From a plan set to a finished
+project, before you break ground", EpiVail signature, PO Box footer + opt-out. Template draft in Gmail addressed to
+Charles. Batch 1 = the 23 mountain-town developers (IceCap Group / icecap.diamonds held back: looks like a diamond
+company, not a developer). 25 a day. Not sent: waiting on Charles's yes. LinkedIn page kit parked ("later").
