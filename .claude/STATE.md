@@ -23,7 +23,7 @@ from `claude/stan-store-access-k4hjdu`, not `main`. ChatGPT makes cards from
 `marketing/chatgpt-brief.md`; check every image (no name, Claude Code "(not
 included)", $67/$97) before queuing.
 
-Utah Top 10 reel series done 2026-12-18 (`recall.py utah`); California Top 10 series done 2026-12-18 (`recall.py california`; all 10 delivered); Nevada Top 4 done 2026-12-24 (`recall.py nevada`; all 4 delivered). New Mexico Top 5 under way 2026-12-24 with the reel quality fixes (`recall.py new mexico`, `recall.py quality`); Taos #1 done. Alta is in
+Utah Top 10 reel series done 2026-12-18 (`recall.py utah`); California Top 10 series done 2026-12-18 (`recall.py california`; all 10 delivered); Nevada Top 4 done 2026-12-24 (`recall.py nevada`; all 4 delivered). New Mexico Top 5 under way 2026-12-24 with the reel quality fixes (`recall.py new mexico`, `recall.py quality`); Taos #1 and Angel Fire #2 done. Alta is in
 `tools/vail-flyover/alta`). The Colorado ghost series is parked at #10 Saint Mary's Glacier.
 
 ## Open question for Charles
@@ -44,14 +44,14 @@ not rule on it, so ask rather than pick.
 
 ## Working thread (auto-banked)
 
-### banked 2026-12-18 21:08
-(compaction point -- the thread above this line was summarised; anything not written down here is gone)
-
-
 ### banked 2026-12-24 03:32
 (compaction point -- the thread above this line was summarised; anything not written down here is gone)
 
 
 ### banked 2026-12-24 06:18
+(compaction point -- the thread above this line was summarised; anything not written down here is gone)
+
+
+### banked 2026-12-26 06:45
 (compaction point -- the thread above this line was summarised; anything not written down here is gone)
 
