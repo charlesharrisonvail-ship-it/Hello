@@ -41,3 +41,7 @@ previews/developers-list.md, minus IceCap). Remaining: 50 Front Range developers
 Rothschild Downes). Total developers sent: 48. Remaining: rows 50-74 (25, Denver/Front Range) on his yes; IceCap held.
 2026-12-24: batch 3 (rows 50-74) scheduled for 2026-12-25 10:12 Mountain via scheduled task trig_013av2SBxLvooACkYFoKbT1M, on Charles's yes.
 2026-12-24: Charles moved batch 3 to Fri 2026-12-26 10:12 Mountain (same scheduled task) and DROPPED Jason Fox (goco.com, Great Outdoors Colorado) - never email him in this campaign. Batch 3 = 24.
+2026-12-26 SENT batch 3 (scheduled task, on Charles's 12-24 OK): 24 developers, rows 50-74 minus Jason Fox. Developer
+campaign COMPLETE: 72 sent (23 + 25 + 24); IceCap and Jason Fox never sent. Replies so far: out-of-office from TJ Dlubac
+(back 12/28) and Ryan Laber; Marc Hogan (bhhpartners) BOUNCED, mailbox full - retry later only on Charles's say.
+No opt-outs as of 12-26.
