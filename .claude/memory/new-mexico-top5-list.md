@@ -5,7 +5,7 @@ and Nevada, with the quality fixes in `reel-quality-regression.md`. Order (Taos 
 the rest by size):
 1. Taos Ski Valley (done 2026-12-24, `tools/vail-flyover/taos`)
 2. Angel Fire Resort (done 2026-12-26, `tools/vail-flyover/angel-fire`)
-3. Ski Santa Fe
+3. Ski Santa Fe (done 2026-12-26, `tools/vail-flyover/ski-santa-fe`)
 4. Red River Ski Area
 5. Sandia Peak if it is open this season, else Sipapu
 OpenSkiMap NM extract: scratch `ski/nmx.py` (bbox lon -109.05..-103, lat 31.3..37). UTM 13N, EPSG 26913.
