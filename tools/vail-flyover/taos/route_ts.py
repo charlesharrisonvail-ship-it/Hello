@@ -79,8 +79,11 @@ def chain(*parts):
 # ROUTE
 L1=L['Lift 1']; L4=L['Lift 4']; LK=L['Kachina Peak Lift']
 HOME=(2093,2052)
+L2=L['Lift 2']
 SEG=[dict(step=0,name='Lift 1',kind='lift',pts=lift('Lift 1')),
-     dict(step=1,name='Bambi, Honeysuckle and Winkelried to Lift 4',kind='ski',pts=chain(tuple(L1[-1]),'Bambi','Honeysuckle','Winkelried',tuple(L4[0]))),
+     dict(step=0,name='Over to Lift 2',kind='ski',pts=chain(tuple(L1[-1]),tuple(L2[0]))),
+     dict(step=0,name='Lift 2',kind='lift',pts=lift('Lift 2')),
+     dict(step=1,name='Honeysuckle and Winkelried to Lift 4',kind='ski',pts=chain(tuple(L2[-1]),'Honeysuckle','Winkelried',tuple(L4[0]))),
      dict(step=2,name='Lift 4',kind='lift',pts=lift('Lift 4')),
      dict(step=2,name='Easy Trip to Kachina',kind='ski',pts=chain(tuple(L4[-1]),'Easy Trip',tuple(LK[0]))),
      dict(step=2,name='Kachina Peak Lift',kind='lift',pts=lift('Kachina Peak Lift')),

@@ -7,7 +7,7 @@ def ground(e,n):
     if D[0]<e<D[2] and D[1]<n<D[3]: return float(dd[int(round((D[3]-n)/10)),int(round((e-D[0])/10))])
     return float(md[min(MN-1,max(0,int(round((M[3]-n)/20)))),min(MN-1,max(0,int(round((e-M[0])/20))))])
 R=json.load(open('ski/route_ts.json'))
-STEPS=[[340,632],[655,1040],[1060,1375],[1395,1830]]
+STEPS=[[340,700],[720,1035],[1055,1335],[1355,1830]]
 rev=[None]*len(R)
 for k,(a,b) in enumerate(STEPS):
     ids=[i for i,s in enumerate(R) if s['step']==k]

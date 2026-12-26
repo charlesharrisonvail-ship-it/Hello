@@ -10,7 +10,7 @@ R("</style>","""#steps,#legend,#brand,#prog,#runs,#titles,#pins,.pin{display:non
  .ov h1{margin:0;font:900 76px/1 Inter;letter-spacing:-1px}.ov h2{margin:12px 0 0;font:italic 700 34px Inter}
  .tag{position:absolute;left:48px;bottom:34px;background:rgba(20,24,32,.72);color:#fff;font:700 21px Inter;padding:10px 20px;border-radius:40px;border:2px solid rgba(255,255,255,.35)}
  .badge{position:absolute;right:48px;bottom:34px;background:#e8352b;color:#fff;font:800 28px Inter;padding:12px 24px;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.4)}</style>""")
-R('<div id="shade"></div>','<div id="shade"></div><div class="ov"><h1>Taos Ski Valley, New Mexico</h1><h2>New Mexico Top 5 · #1: three lifts to Kachina Peak</h2></div><div class="tag">Charles Harrison - Mountain Area Leader Epique Colorado</div><div class="badge">▶ Up to 12,443 feet · 7.0 miles</div>')
+R('<div id="shade"></div>','<div id="shade"></div><div class="ov"><h1>Taos Ski Valley, New Mexico</h1><h2>New Mexico Top 5 · #1: four lifts to Kachina Peak</h2></div><div class="tag">Charles Harrison - Mountain Area Leader Epique Colorado</div><div class="badge">▶ Up to 12,443 feet · 7.5 miles</div>')
 R("renderer.setSize(1080,1920);","renderer.setSize(1280,720);")
 R("new THREE.PerspectiveCamera(50,1080/1920,10,150000)","new THREE.PerspectiveCamera(40,1280/720,10,150000)")
 R("window.ready=true;","""window.thumb=(P,T,F,SHOW)=>{cam.position.set(P[0],P[2],-P[1]);cam.lookAt(new THREE.Vector3(T[0],T[2],-T[1]));cam.updateMatrixWorld();

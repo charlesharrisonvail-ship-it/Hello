@@ -210,7 +210,7 @@ function chairlift(sg,win){const GON=!!sg.gondola,TRAM=!!sg.tram;
     const back=new THREE.Mesh(new THREE.BoxGeometry(1.2,3.5,7),gold);back.position.set(-2.4,-6.5,0);c.add(back);}
     const hang=new THREE.Mesh(new THREE.BoxGeometry(0.8,7,0.8),steel);hang.position.y=-4;c.add(hang);
     c.rotation.y=-Math.atan2(uy,ux);grp.add(c);chairs.push({c,side,s0});}
-  return f=>{const [a,b]=win;let u=Math.min(1,Math.max(0,(f-a)/(b-a)));u=u*u*(3-2*u);const reach=u*LEN;const dim=(f>1385&&f<1895);rope.color.set(dim?0x9aa1ad:0xffb21a);
+  return f=>{const [a,b]=win;let u=Math.min(1,Math.max(0,(f-a)/(b-a)));u=u*u*(3-2*u);const reach=u*LEN;const dim=(f>1345&&f<1895);rope.color.set(dim?0x9aa1ad:0xffb21a);
     T.forEach(t=>t.obj.forEach(o=>o.visible=t.s<=reach+1));
     ropes.forEach(m=>{m.visible=u>0;m.geometry.setDrawRange(0,Math.floor(u*300)*5*6);});
     chairs.forEach(k=>{let s=TRAM?(k.side>0?Math.max(1,reach-2):Math.max(1,LEN-reach)):((k.side>0?k.s0+f*2.2:k.s0-f*2.2)%LEN+LEN)%LEN;if(TRAM&&!dim){k.c.visible=u>0;k.c.position.copy(ropePt(k.side,Math.min(LEN-1,s)));return;}k.c.visible=u>0&&s<=reach&&!dim;if(k.c.visible)k.c.position.copy(ropePt(k.side,s));});};
@@ -229,14 +229,14 @@ function cr(arr,f){let i=0;while(i<KF.length-2&&f>KF[i+1])i++;
   const p0=arr[Math.max(0,i-1)],p1=arr[i],p2=arr[i+1],p3=arr[Math.min(arr.length-1,i+2)],c=new THREE.Vector3(),t=u,t2=t*t,t3=t2*t;
   for(const a of ['x','y','z']) c[a]=0.5*((2*p1[a])+(-p0[a]+p2[a])*t+(2*p0[a]-5*p1[a]+4*p2[a]-p3[a])*t2+(-p0[a]+3*p1[a]-3*p2[a]+p3[a])*t3);return c;}
 // place labels: [name, [e,n], height above ground, windows, big]
-const LB=[['Top of Lift 1 · 11,123 ft',[1807,902],60,[[600,680]],2],['Kachina Peak Lift · 12,443 ft',[2334,-1562],60,[[1330,1420]],2]];
+const LB=[['Top of Lift 2 · 11,822 ft',[1582,86],60,[[660,735]],2],['Kachina Peak Lift · 12,443 ft',[2334,-1562],60,[[1290,1370]],2]];
 const lbox=document.getElementById('labels');
 const lels=LB.map(([t,,,,big])=>{const d=document.createElement('div');d.className='lbl'+(big===1?' big':'');d.textContent=t;if(big>1){d.className='lbl stem';d.innerHTML=t+`<div class=st style=height:${big===3?170:70}px></div><div class=dot></div>`;}lbox.appendChild(d);return d;});
-const ST=[[335,640,'<b>①</b> START at the base: Lift 1 up to 11,123 feet'],[645,1045,'<b>②</b> Ski Bambi, Honeysuckle and Winkelried over to Lift 4'],
- [1050,1380,'<b>③</b> Lift 4, then the Kachina Peak Lift up to 12,443 feet'],[1385,1835,'<b>④</b> Ski Main Street, Shalako and Rubezahl home to the FINISH']];
+const ST=[[335,705,'<b>①</b> START at the base: Lift 1, then Lift 2 up to 11,822 feet'],[710,1040,'<b>②</b> Ski Honeysuckle and Winkelried down the backside to Lift 4'],
+ [1045,1340,'<b>③</b> Lift 4, then the Kachina Peak Lift up to 12,443 feet'],[1345,1835,'<b>④</b> Ski Main Street, Shalako and Rubezahl home to the FINISH']];
 const sbox=document.getElementById('steps');
 const sels=ST.map(([a,b,h])=>{const d=document.createElement('div');d.className='step';d.innerHTML=h;sbox.appendChild(d);return d;});
-const T=[[14,140,'Taos Ski Valley','New Mexico Top 5 · #1'],[1950,2100,'Taos Ski Valley, New Mexico.','Three lifts to 12,443 feet · 7.0 miles',true]];
+const T=[[14,140,'Taos Ski Valley','New Mexico Top 5 · #1'],[1950,2100,'Taos Ski Valley, New Mexico.','Four lifts to 12,443 feet · 7.5 miles',true]];
 const SYM={easy:['●','#3fbf5a'],novice:['●','#3fbf5a'],intermediate:['■','#2f8cff'],advanced:['◆','#111'],expert:['◆◆','#111'],freeride:['◆◆','#111']};
 const RUNS=[];{const seen=new Set();for(const [n,d,e,nn] of await (await fetch('runs_lbl.json')).json()){
   const nm=n.replace(/ - (Upper|Lower|Middle|East|West)$/,'');if(seen.has(nm))continue;seen.add(nm);
@@ -294,7 +294,7 @@ window.renderFrame=F=>{const f=F*BASE/TOTAL;
    const h=headAt(f),act=f>=345&&f<=1835;HM.visible=act;if(act){const z=elev(h[0],h[1])+14;HM.position.copy(v3(h[0],h[1],z));HM.scale.setScalar(Math.max(10,p.distanceTo(HM.position)*0.011));}
    const pr=document.getElementById('prog');pr.style.opacity=f<335||f>1850?0:Math.min(1,(f-335)/20,(1850-f)/20);
    const fr=Math.min(1,h[2]/CUM[CUM.length-1]);document.getElementById('pfill').style.width=(fr*100)+'%';document.getElementById('pdot').style.left=(fr*100)+'%';
-   const pm=document.getElementById('pmile');pm.style.left=(fr*100)+'%';pm.textContent='Mile '+(h[2]/1609.34).toFixed(1)+' of 7.0';}
+   const pm=document.getElementById('pmile');pm.style.left=(fr*100)+'%';pm.textContent='Mile '+(h[2]/1609.34).toFixed(1)+' of 7.5';}
   cam.position.copy(p); cam.lookAt(t); TREECH.forEach(c=>{const o=Math.min(1,Math.max(0,(3200-Math.hypot(c.e-p.x,c.n+p.z,p.y-elev(c.e,c.n)))/1200));c.m.visible=o>0.01;c.m.material.opacity=o;}); cam.updateMatrixWorld(); renderer.render(scene,cam); runLabels(f,t);
   let any=0; mapFx(f);
   T.forEach(([a,b],i)=>{let o=0;if(f>=a&&f<=b)o=Math.min(1,(f-a)/14,b>=BASE-1?1:(b-f)/14);

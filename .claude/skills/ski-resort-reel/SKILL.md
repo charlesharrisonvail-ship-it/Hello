@@ -20,6 +20,9 @@ Finished videos and thumbnails: `tools/vail-flyover/output/`.
 - **No credit lines anywhere** — not on screen, not in captions (memory `epivail-reels-no-credits`).
 - **On-screen name:** "Charles Harrison - Mountain Area Leader Epique Colorado" pill throughout and on the closing card (Charles, 2026-12-05; replaces "Charles Harrison - Epique Realty Vail" on every new reel and thumbnail). This is the on-screen line only; captions are still signed `Charles Harrison, Epique Area/Growth Leader`.
 - **Music:** "Eternal Hope" (Kevin MacLeod), `atrim=58:103` for a 45 s reel, fades in/out, loudnorm -15 LUFS.
+- **Every ski leg must run downhill** (Charles, 2026-12-26, after viewers caught Taos skiing up Bambi): run
+  `python3 tools/vail-flyover/downhill_check.py ski/route_<tag>.json` after every route build and fix any CLIMB
+  before rendering. The run chainer can follow a run backwards. Ask whether the route is how a local would ski it.
 - **Facts must be real.** Lift and run names from OpenSkiMap; elevations from USGS 3DEP at the lift station; place
   labels only where verified (OSM, lift geometry). Drop a label rather than guess (e.g. East Wall was dropped).
 - Free/public data only; no paid AI video (it invents buildings). Higgsfield only with a cost estimate and his OK.
