@@ -7,5 +7,5 @@ the rest by size):
 2. Angel Fire Resort (done 2026-12-26, `tools/vail-flyover/angel-fire`)
 3. Ski Santa Fe (done 2026-12-26, `tools/vail-flyover/ski-santa-fe`)
 4. Red River Ski Area
-5. Sandia Peak if it is open this season, else Sipapu
+5. Sandia Peak (confirmed open for 2026/27 on sandia.ski, checked 2026-12-26; Sipapu not needed)
 OpenSkiMap NM extract: scratch `ski/nmx.py` (bbox lon -109.05..-103, lat 31.3..37). UTM 13N, EPSG 26913.
