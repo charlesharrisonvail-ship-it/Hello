@@ -1,7 +1,7 @@
 # EpiVail ski reels: every state, start to now
 
 Updated 2026-12-26. Finished videos and Lofty thumbnails are in `output/`; each reel's folder holds its caption
-(`caption.md`), notes and scripts. **73 videos, 5 states.**
+(`caption.md`), notes and scripts. **74 videos, 6 states.**
 
 | State | Reels | Dates |
 |---|---|---|
@@ -10,6 +10,7 @@ Updated 2026-12-26. Finished videos and Lofty thumbnails are in `output/`; each 
 | California | Top 10 | Dec 18 |
 | Nevada | Top 4 | Dec 24 |
 | New Mexico | Top 5 | Dec 24 – 26 |
+| Wyoming | Top 5 (in progress) | Dec 27 – |
 
 ## 1. Colorado
 
@@ -104,6 +105,13 @@ Stagecoach (Steamboat Springs).
 5. Sandia Peak
 
 New Mexico is the first series built with the quality fixes (run labels, fuller forest, chase camera, map card).
+
+## 6. Wyoming Top 5 (started Dec 26), in progress
+1. Jackson Hole (Dec 27)
+2. Grand Targhee (rendering)
+3. Snow King
+4. Snowy Range
+5. White Pine
 
 ## Route check
 Since Dec 26, every ski leg must pass `downhill_check.py`. The California, Nevada and New Mexico reels have all been
