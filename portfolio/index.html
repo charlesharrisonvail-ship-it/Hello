@@ -444,6 +444,9 @@ footer a:hover{color:var(--ink)}
   border:1px solid rgba(255,255,255,.28);
   box-shadow:inset 0 1px 1px rgba(255,255,255,.55),inset 0 -8px 14px rgba(255,255,255,.06),inset 6px 0 10px -8px rgba(255,255,255,.6),0 14px 24px -12px rgba(0,0,0,.55)}
 .sico .glass::before{content:"";position:absolute;left:5px;top:3px;width:62%;height:32%;border-radius:50%;background:linear-gradient(180deg,rgba(255,255,255,.5),rgba(255,255,255,0));transform:rotate(-12deg)}
+.sico .qimg{position:relative;width:26px;height:26px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
+.chq{display:block;width:52px;height:52px;margin-bottom:18px;filter:drop-shadow(0 6px 16px rgba(188,166,129,.45))}
+@media (max-width:700px){.chq{width:42px;height:42px;margin-bottom:14px}}
 .sico svg{position:relative;width:19px;height:19px;color:#fff;filter:drop-shadow(0 1px 1px rgba(0,0,0,.6))}
 @media (max-width:900px){ .srow{grid-template-columns:54px 110px 1fr 44px} }
 @media (max-width:560px){ .srow{grid-template-columns:54px 1fr 44px} }
@@ -642,7 +645,7 @@ footer a:hover{color:var(--ink)}
       <ul>
         <li><a href="https://harrisondev.org" target="_blank" rel="noopener"><i class="fi fi-img"><img src="assets/tile-hd.jpg" alt=""></i><span>HD</span></a></li>
         <li><a href="https://learn.aireestate.com" target="_blank" rel="noopener"><i class="fi" style="background:#04070d;color:#38bdf8"><svg viewBox="0 0 100 100"><use href="#aire"/></svg></i><span>AiRE</span></a></li>
-        <li><a href="https://charlesharrison.epiquerealty.com" target="_blank" rel="noopener"><i class="fi" style="background:#0b1630;color:#fff"><svg viewBox="0 0 24 24"><use href="#g-home"/></svg></i><span>Epique</span></a></li>
+        <li><a href="https://charlesharrison.epiquerealty.com" target="_blank" rel="noopener"><i class="fi" style="background:#0b1630"><img src="/assets/epique-q-gold.png?v=20261226" alt="" width="15" height="15" style="width:15px;height:15px"></i><span>Epique</span></a></li>
         <li><a href="https://www.linkedin.com/in/charlesharrisonvail/" target="_blank" rel="noopener me"><i class="fi" style="background:#0a66c2;color:#fff"><b>in</b></i><span>LinkedIn</span></a></li>
         <li><a href="mailto:charlesharrison@epique.me"><i class="fi" style="background:#fff;color:#0b1630"><svg viewBox="0 0 24 24"><use href="#g-mail"/></svg></i><span>Email</span></a></li>
       </ul>
@@ -786,6 +789,7 @@ footer a:hover{color:var(--ink)}
     <div class="stick">
       <div class="ghost" aria-hidden="true">32</div>
       <div class="copy">
+        <img class="chq rv" src="/assets/epique-q-gold.png?v=20261226" alt="Epique Realty" width="52" height="52">
         <span class="kicker rv"><i></i>Chapter 03 · Epique Realty</span>
         <div class="year rv">2024</div>
         <h2 class="rv">Building the team, then the system behind it.</h2>
@@ -965,7 +969,7 @@ footer a:hover{color:var(--ink)}
         <a class="srow rv" href="mailto:charlesharrison@epique.me"><i class="sico" aria-hidden="true"><i class="blob"></i><i class="glass"><svg><use href="#g-mail"/></svg></i></i><b>Email</b><span>charlesharrison@epique.me</span><i class="go"><svg><use href="#arrow"/></svg></i></a>
         <a class="srow rv" href="https://harrisondev.org" target="_blank" rel="noopener"><i class="sico" aria-hidden="true"><i class="blob"></i><i class="glass"><svg><use href="#g-web"/></svg></i></i><b>Harrison Development</b><span>harrisondev.org</span><i class="go"><svg><use href="#arrow"/></svg></i></a>
         <a class="srow rv" href="https://learn.aireestate.com" target="_blank" rel="noopener"><i class="sico" aria-hidden="true"><i class="blob"></i><i class="glass"><svg><use href="#g-cap"/></svg></i></i><b>AiRE Estate</b><span>learn.aireestate.com</span><i class="go"><svg><use href="#arrow"/></svg></i></a>
-        <a class="srow rv" href="https://charlesharrison.epiquerealty.com" target="_blank" rel="noopener"><i class="sico" aria-hidden="true"><i class="blob"></i><i class="glass"><svg><use href="#g-home"/></svg></i></i><b>Epique Realty</b><span>charlesharrison.epiquerealty.com</span><i class="go"><svg><use href="#arrow"/></svg></i></a>
+        <a class="srow rv" href="https://charlesharrison.epiquerealty.com" target="_blank" rel="noopener"><i class="sico" aria-hidden="true"><i class="blob"></i><i class="glass"><img class="qimg" src="/assets/epique-q-gold.png?v=20261226" alt="" width="22" height="22"></i></i><b>Epique Realty</b><span>charlesharrison.epiquerealty.com</span><i class="go"><svg><use href="#arrow"/></svg></i></a>
         <a class="srow rv" href="https://www.linkedin.com/in/charlesharrisonvail/" target="_blank" rel="noopener me"><i class="sico" aria-hidden="true"><i class="blob"></i><i class="glass"><svg><use href="#g-in"/></svg></i></i><b>LinkedIn</b><span>linkedin.com/in/charlesharrisonvail</span><i class="go"><svg><use href="#arrow"/></svg></i></a>
       </div>
     </section>
