@@ -17,3 +17,4 @@ Route (5.0 mi, real lifts and runs, OpenSkiMap `Bridger Bowl`; both ski legs pas
 
 The Ridge (Schlasman's lift) has no named runs in OpenSkiMap, so it is left out rather than guessed.
 UTM 12N (origin 505897, 5071703). OpenSkiMap input is the Montana extract `mt_lifts`/`mt_runs`.
+Camera raised over Pierre's Knob (frames 1360–1530: chase back 650, up 1350) after the first cut showed blurry ground under a low camera at 47 s; those 300 frames were re-rendered. Thumbnail: cam (900,5600,5200), target (800,1500,2050).

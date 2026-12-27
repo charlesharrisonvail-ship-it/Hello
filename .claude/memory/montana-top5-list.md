@@ -6,8 +6,8 @@ Charles asked for a Montana Top 5 on 2026-12-27 (after Wyoming). Order, picked f
 OpenSkiMap by size and reputation; the Yellowstone Club is left out because it is private:
 1. Big Sky Resort (done 2026-12-27; Swift Current, Lone Peak Tram, Big Couloir, 5.6 mi)
 2. Whitefish Mountain Resort (done 2026-12-27; Chair 1, Gray Wolf, Chair 7, Toni Matt, 5.8 mi)
-3. Bridger Bowl (rendering, `small/mtq4.sh` runs wf, bb, rl, dv)
-4. Red Lodge Mountain (queued)
+3. Bridger Bowl (done 2026-12-27; Virginia City, Bridger, Pierre's Knob, Missouri Breaks, 5.0 mi)
+4. Red Lodge Mountain (rendering, `small/mtq5.sh` runs rl then dv)
 5. Discovery Ski Area (queued; Rumsey, Center Stage, Granite, Berkeley, 4.4 mi)
 Same format and quality fixes as New Mexico and Wyoming; every route must pass `tools/vail-flyover/downhill_check.py`.
 UTM zones: Whitefish is zone 11 (EPSG 26911); Big Sky, Bridger, Red Lodge and Discovery are zone 12 (26912).
