@@ -14,3 +14,4 @@ Route (3.1 mi, real lifts and runs, OpenSkiMap `Red Lodge Mountain`; both ski le
 4. Ski Lazy M home to the FINISH (the last stretch runs down Lodge Trail and Little Forest; 6 of 149 off)
 
 UTM 12N (origin 628579, 5003493). OpenSkiMap input is the Montana extract `mt_lifts`/`mt_runs`.
+Village texture blended into the snow with `../fixv.py`. Thumbnail: cam (-900,4100,4500), target (1350,1350,2450), looking southeast.
