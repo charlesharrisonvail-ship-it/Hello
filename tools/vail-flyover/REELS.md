@@ -1,7 +1,7 @@
 # EpiVail ski reels: every state, start to now
 
 Updated 2026-12-26. Finished videos and Lofty thumbnails are in `output/`; each reel's folder holds its caption
-(`caption.md`), notes and scripts. **76 videos, 6 states.**
+(`caption.md`), notes and scripts. **77 videos, 6 states.**
 
 | State | Reels | Dates |
 |---|---|---|
@@ -110,8 +110,8 @@ New Mexico is the first series built with the quality fixes (run labels, fuller 
 1. Jackson Hole (Dec 27)
 2. Grand Targhee (Dec 27)
 3. Snow King (Dec 27)
-4. Snowy Range (rendering)
-5. White Pine
+4. Snowy Range (Dec 27)
+5. White Pine (rendering)
 
 ## Route check
 Since Dec 26, every ski leg must pass `downhill_check.py`. The California, Nevada and New Mexico reels have all been
