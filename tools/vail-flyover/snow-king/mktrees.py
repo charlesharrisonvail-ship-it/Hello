@@ -20,7 +20,7 @@ E,N=E[keep],N[keep]
 for b in skip:
     m=(E>b[0])&(E<b[2])&(N>b[1])&(N<b[3]); E,N=E[~m],N[~m]
 i=np.clip(((E-D[0])/2).astype(int),0,W-1); j=np.clip(((D[3]-N)/2).astype(int),0,H-1)
-p=np.clip((0.42-T[j,i])/0.18,0,1)
+p=np.clip((0.50-T[j,i])/0.20,0,1)
 sel=rng.random(len(E))<p*0.92; E,N=E[sel],N[sel]
 h=rng.uniform(9,21,len(E))*(0.8+0.4*rng.random(len(E)))
 json.dump([[round(float(a),1),round(float(b),1),round(float(c),1)] for a,b,c in zip(E,N,h)],open(out,'w'),separators=(',',':'))

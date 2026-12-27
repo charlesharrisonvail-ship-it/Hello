@@ -1,10 +1,10 @@
-# Purgatory route on real lifts and runs (OpenSkiMap). Scene metres from UTM 12N (517259, 4811266).
+# Snow King Mountain route on real lifts and runs (OpenSkiMap). Scene metres from UTM 13N (517259, 4811266).
 import heapq, json, math, numpy as np
 from PIL import Image, ImageDraw
 D=(-3000,-4000,9288,8288); N=1230; PX=10
 dd=np.fromfile('ski/ddem.f32','<f4').reshape(N,N)
 def ground(e,n): return float(dd[min(N-1,max(0,int(round((D[3]-n)/PX)))),min(N-1,max(0,int(round((e-D[0])/PX))))])
-sk=json.load(open('ski_local.json'))
+sk=json.load(open('ski_local_osm.json'))
 R=Image.new('L',(N,N),0); dr=ImageDraw.Draw(R)
 px=lambda p:((p[0]-D[0])/PX,(D[3]-p[1])/PX)
 for r in sk['runs']:
@@ -50,11 +50,11 @@ def via(*w):
     for a,b in zip(w,w[1:]): out+=route(a,b)[(1 if out else 0):]
     return out
 def line(a,b,n=60): return [(a[0]+(b[0]-a[0])*k/n,a[1]+(b[1]-a[1])*k/n) for k in range(n+1)]
-L={l['n']:l['c'] for l in sk['lifts'] if l['n']}
+L={l['n']:l['c'] for l in sk['lifts'] if l['n'] and l['st'] in (None,'operating') and any(a and a=='Snow King Mountain' for a in l['a'])}
 lift=lambda n:line(L[n][0],L[n][-1])
 RGL={}
 for r in sk['runs']:
-    if r['n'] and r['t']=='LineString': RGL.setdefault(r['n'],[]).append(r['c'])
+    if r['n'] and r['t']=='LineString' and any(a and a=='Snow King Mountain' for a in r['a']): RGL.setdefault(r['n'],[]).append(r['c'])
 RG={n:max(v,key=len) for n,v in RGL.items()}
 def dense(c,st=12):
     out=[c[0]]
@@ -70,17 +70,21 @@ def chain(*parts):
             c=dense(RG[p] if isinstance(p,str) else RGL[p[0]][p[1]]); k=0
             if out: k=min(range(len(c)),key=lambda i:math.dist(c[i],out[-1]))
             c=c[k:]
+            CUT={}
+            if p in CUT: c=c[:min(range(len(c)),key=lambda i:math.dist(c[i],CUT[p]))+1]
             if out and math.dist(out[-1],c[0])>25: out+=route(out[-1],c[0])[1:]
             out+=c
         else:
             if out and math.dist(out[-1],p)>25: out+=route(out[-1],p)[1:]
             elif not out: out=[p]
     return out
-MB=tuple(L['Purgatory Village Express #1'][0]); MT=tuple(L['Purgatory Village Express #1'][-1]); PB=tuple(L['Hermosa Park Express #3'][0]); PT=tuple(L['Hermosa Park Express #3'][-1])
-SEG=[dict(step=0,name='Purgatory Village Express',kind='lift',pts=lift('Purgatory Village Express #1')),
-     dict(step=1,name='Nirvana and Peace to Hermosa Park',kind='ski',pts=chain(MT,'Nirvana','Peace',PB)),
-     dict(step=2,name='Hermosa Park Express',kind='lift',pts=lift('Hermosa Park Express #3')),
-     dict(step=3,name="Sa's Psyche and Demon home",kind='ski',pts=chain(PT,'Silvertip',"Sa's Psyche",'Upper Demon','Lower Demon',MB))]
+# ROUTE
+LG=L['Summit Gondola']; LS=L['Sunnyside']
+HOME=tuple(LG[0])
+SEG=[dict(step=0,name='Summit Gondola',kind='lift',pts=lift('Summit Gondola')),
+     dict(step=1,name='Sun Bowl down the back side to Sunnyside',kind='ski',pts=chain(tuple(LG[-1]),'Sun Bowl',tuple(LS[0]))),
+     dict(step=2,name='Sunnyside',kind='lift',pts=lift('Sunnyside')),
+     dict(step=3,name="Grizzly, Old Man's Flats and Holy Land home",kind='ski',pts=chain(tuple(LS[-1]),'Grizzly',"Old Man's Flats",'Holy Land',HOME))]
 tot=0
 for s in SEG:
     s['pts']=[[round(e),round(n),round(ground(e,n))] for e,n in s['pts']]
