@@ -23,7 +23,7 @@ from `claude/stan-store-access-k4hjdu`, not `main`. ChatGPT makes cards from
 `marketing/chatgpt-brief.md`; check every image (no name, Claude Code "(not
 included)", $67/$97) before queuing.
 
-Utah Top 10 reel series done 2026-12-18 (`recall.py utah`); California Top 10 series done 2026-12-18 (`recall.py california`; all 10 delivered); Nevada Top 4 done 2026-12-24 (`recall.py nevada`; all 4 delivered). New Mexico Top 5 COMPLETE 2026-12-26 (started 2026-12-24) with the reel quality fixes (`recall.py new mexico`, `recall.py quality`); Taos #1, Angel Fire #2, Ski Santa Fe #3, Red River #4 and Sandia Peak #5 done; Taos re-cut with corrected route. Wyoming Top 5 started 2026-12-26 (`recall.py wyoming`): Jackson Hole #1 done; Grand Targhee #2 next. Alta is in
+Utah Top 10 reel series done 2026-12-18 (`recall.py utah`); California Top 10 series done 2026-12-18 (`recall.py california`; all 10 delivered); Nevada Top 4 done 2026-12-24 (`recall.py nevada`; all 4 delivered). New Mexico Top 5 COMPLETE 2026-12-26 (started 2026-12-24) with the reel quality fixes (`recall.py new mexico`, `recall.py quality`); Taos #1, Angel Fire #2, Ski Santa Fe #3, Red River #4 and Sandia Peak #5 done; Taos re-cut with corrected route. Wyoming Top 5 started 2026-12-26 (`recall.py wyoming`): Jackson Hole #1 and Grand Targhee #2 done; Snow King #3 rendering, Snowy Range #4 building, White Pine #5 last. Alta is in
 `tools/vail-flyover/alta`). The Colorado ghost series is parked at #10 Saint Mary's Glacier.
 
 ## Open question for Charles

@@ -1,7 +1,7 @@
 # EpiVail ski reels: every state, start to now
 
 Updated 2026-12-26. Finished videos and Lofty thumbnails are in `output/`; each reel's folder holds its caption
-(`caption.md`), notes and scripts. **74 videos, 6 states.**
+(`caption.md`), notes and scripts. **75 videos, 6 states.**
 
 | State | Reels | Dates |
 |---|---|---|
@@ -108,8 +108,8 @@ New Mexico is the first series built with the quality fixes (run labels, fuller 
 
 ## 6. Wyoming Top 5 (started Dec 26), in progress
 1. Jackson Hole (Dec 27)
-2. Grand Targhee (rendering)
-3. Snow King
+2. Grand Targhee (Dec 27)
+3. Snow King (rendering)
 4. Snowy Range
 5. White Pine
 
