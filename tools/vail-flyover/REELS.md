@@ -1,7 +1,7 @@
 # EpiVail ski reels: every state, start to now
 
 Updated 2026-12-26. Finished videos and Lofty thumbnails are in `output/`; each reel's folder holds its caption
-(`caption.md`), notes and scripts. **79 videos, 7 states.**
+(`caption.md`), notes and scripts. **80 videos, 7 states.**
 
 | State | Reels | Dates |
 |---|---|---|
@@ -116,7 +116,7 @@ New Mexico is the first series built with the quality fixes (run labels, fuller 
 
 ## 7. Montana Top 5 (started Dec 27), in progress
 1. Big Sky (Dec 27)
-2. Whitefish (rendering)
+2. Whitefish (Dec 27)
 3. Bridger Bowl
 4. Red Lodge Mountain
 5. Discovery

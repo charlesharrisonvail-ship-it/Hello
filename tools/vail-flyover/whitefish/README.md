@@ -16,3 +16,4 @@ Route (5.8 mi, real lifts and runs, OpenSkiMap `Whitefish Mountain Resort`; both
 4. Ski Toni Matt home to the FINISH (10 of 184 off)
 
 UTM 11N (origin 693441, 5371423; roads transform 26911). OpenSkiMap input is the Montana extract `mt_lifts`/`mt_runs`.
+Village texture blended into the snow with `../fixv.py`. Thumbnail: cam (6900,3200,4700), target (2750,3700,1850), looking west over Whitefish Lake.
