@@ -1,0 +1,14 @@
+---
+name: montana-top5-list
+description: Montana Top 5 reel series order and progress (started 2026-12-27)
+---
+Charles asked for a Montana Top 5 on 2026-12-27 (after Wyoming). Order, picked from Montana's operating areas in
+OpenSkiMap by size and reputation; the Yellowstone Club is left out because it is private:
+1. Big Sky Resort
+2. Whitefish Mountain Resort
+3. Bridger Bowl
+4. Red Lodge Mountain
+5. Discovery Ski Area
+Same format and quality fixes as New Mexico and Wyoming; every route must pass `tools/vail-flyover/downhill_check.py`.
+UTM zones: Whitefish is zone 11 (EPSG 26911); Big Sky, Bridger, Red Lodge and Discovery are zone 12 (26912).
+Check the roads transform in each ported `route_*.py`.
