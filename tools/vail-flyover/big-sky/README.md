@@ -18,3 +18,4 @@ Route (5.6 mi, real lifts and runs, OpenSkiMap `Big Sky Resort`; both ski legs p
 
 UTM 12N (origin 466377, 5012441). OpenSkiMap input is the Montana extract `mt_lifts`/`mt_runs` (`mtx.py`).
 The Yellowstone Club next door is private and is left out of the series.
+Thumbnail: cam (200,6800,6500), target (200,1500,2500), looking south so Lone Peak sits on the right.
