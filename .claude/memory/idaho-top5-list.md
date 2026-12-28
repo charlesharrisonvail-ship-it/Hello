@@ -12,3 +12,9 @@ OpenSkiMap (`places` iso3166_2 US-ID; nordic-only areas left out) by run length 
 Silver Mountain was a close #6. All five are UTM zone 11 (EPSG 26911); check the roads transform in each ported
 `route_*.py`. Extract: `scratchpad/ski/idx.py` makes `id_lifts`/`id_runs`.
 Same format and fixes as Montana: every route passes `downhill_check.py`, every village texture goes through `fixv.py`.
+
+Progress (2026-12-28): all five routes pass downhill_check. Sun Valley 7.3 mi, Schweitzer 5.3 mi, Bogus Basin 4.2 mi
+(Morning Star, Smuggler, Superior, Lodge Cat Track + Sunshine), Tamarack 8.1 mi (Tamarack Express + Summit Express,
+Wildwood Way + Tamarack, Wildwood Express, Lower Showtime), Brundage 4.0 mi (Centennial, Lakeview Ridge + Dropline,
+Lakeview Lift, 45th Parallel). Renders chained sv → sw → bg → tm → br via scratchpad idq1–4.sh. Captions written for all.
+Brundage's pale summit patch in the overview is real open meadow (checked against NAIP).

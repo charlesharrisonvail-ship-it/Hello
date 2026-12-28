@@ -16,3 +16,7 @@ the village trees are far sparser than the corridor forest, so the slope shows a
 thin forest. Fix: set the skip box to the base village's buildings (bbox of buildings within ~900 m of the base, plus
 ~150 m), rerun `mktrees.py` with it, and keep only the `vtrees` inside that box. Check a test frame where the route
 crosses the old box edge.
+
+Automated since Bogus Basin (2026-12-28): `tools/vail-flyover/tightbox.py <tag>` replaces the plain mktrees step in
+each reel's `pipeline.sh` (`sed -i 's#^python3 mktrees.py .*#python3 tightbox.py <tag> > trees.log 2>\&1#' pipeline.sh`).
+It fits the skip box to buildings within 900 m of the base plus 150 m and trims vtrees to that box.
