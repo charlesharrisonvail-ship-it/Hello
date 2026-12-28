@@ -623,8 +623,10 @@ footer a:hover{color:var(--ink)}
 .cred:hover .ci{transform:translateY(-3px) rotate(-4deg)}
 .ci-img img{width:100%;height:100%;object-fit:cover}
 .ci-txt{background:linear-gradient(135deg,#0b1630,#1c3f8f);color:#fff;font:700 13px Archivo,Inter,sans-serif;letter-spacing:.04em}
-.ci-ins{background:#0b1630;display:flex;gap:2px;padding:6px}
+.ci-ins{background:#0b1630;display:flex;gap:4px;padding:6px 8px;flex-basis:auto !important;width:auto}
 .ci-ins img{height:40px;width:auto}
+.cred .mos{display:flex !important;align-items:center;gap:6px;margin-top:7px !important;font-size:12.5px !important}
+.cred .mos i{font-style:normal;font:600 10.5px 'IBM Plex Mono',monospace;letter-spacing:.06em;padding:3px 7px;border-radius:7px;background:#0b1630;color:#fff}
 .ci-edu{background:linear-gradient(135deg,#5d1725,#8c2335);color:#fff}
 .ci-edu svg{width:26px;height:26px}
 .skills{margin-top:22px;border-radius:26px;background:var(--ink,#0b1630);background:#070b14;color:#fff;padding:30px 0 26px;overflow:hidden}
@@ -764,7 +766,7 @@ footer a:hover{color:var(--ink)}
       <div class="studio-left rv">
         <div>
           <span class="eyebrow"><i class="dot"></i>About</span>
-          <div class="faces" aria-label="Me, Harrison Development, my Army service and Eva Vail"><span title="Charles Harrison"><img src="assets/tile-broker.jpg" alt="Charles Harrison"></span><span title="Harrison Development"><img src="assets/tile-hd.jpg" alt="Harrison Development monogram"></span><span class="navy" title="HQ USAREUR and 18th MP Brigade"><img src="assets/ins-usareur-crest.png" alt="HQ USAREUR crest" style="object-fit:contain;padding:9px"></span><span title="Eva Vail"><img src="assets/tile-eva.jpg" alt="Eva Vail, AI presenter"></span></div>
+          <div class="faces" aria-label="Me, Harrison Development, my Army service and Eva Vail"><span title="Charles Harrison"><img src="assets/tile-broker.jpg" alt="Charles Harrison"></span><span title="Harrison Development"><img src="assets/tile-hd.jpg" alt="Harrison Development monogram"></span><span class="navy" title="HQ USAREUR and 18th MP Brigade"><img src="assets/ins-usareur-ssi.png" alt="HQ USAREUR flaming sword patch" style="object-fit:contain;padding:7px"></span><span title="Eva Vail"><img src="assets/tile-eva.jpg" alt="Eva Vail, AI presenter"></span></div>
         </div>
         <div class="foot-note">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></svg>
@@ -772,7 +774,7 @@ footer a:hover{color:var(--ink)}
         </div>
       </div>
       <div>
-        <p class="scrub" id="scrub">I’m Charles. I build teams, and I build the AI that makes them faster. I spent 24 years designing land as a landscape architect, sold the mountains as a Colorado broker, and recruited and led agents at Epique Realty. Today I run Harrison Development and AiRE Estate, and I build the tools behind both myself. I’m a U.S. Army veteran (HQ USAREUR, 18th MP Brigade). I lived in Germany, and I work in English, German and Spanish.</p>
+        <p class="scrub" id="scrub">I’m Charles. I build teams, and I build the AI that makes them faster. I spent 24 years designing land as a landscape architect, sold the mountains as a Colorado broker, and recruited and led agents at Epique Realty. Today I run Harrison Development and AiRE Estate, and I build the tools behind both myself. I’m a U.S. Army veteran. I held two MOSs, 71L and 95B: I worked at HQ USAREUR in the Office of the Political Advisor, then the Office of the Commander in Chief, and served as a military police soldier in Operation Joint Endeavor. I lived in Germany, and I work in English, German and Spanish.</p>
         <a class="btn-line begin" href="#ch-2000">Read my story <span class="arr"><svg style="transform:rotate(90deg)"><use href="#arrow"/></svg></span></a>
       </div>
     </section>
@@ -1040,7 +1042,7 @@ footer a:hover{color:var(--ink)}
         <div class="cred-list">
           <div class="cred tilt rv"><span class="shine" aria-hidden="true"></span><span class="ci ci-img"><img src="assets/tile-broker.jpg" alt=""></span><div><b>Colorado Real Estate Broker</b><span>Licensed since 2013</span></div><em class="yr">2013</em></div>
           <div class="cred tilt rv"><span class="shine" aria-hidden="true"></span><span class="ci ci-txt">RSPS</span><div><b>Resort &amp; Second-Home Property Specialist</b><span>RSPS designation</span></div></div>
-          <div class="cred tilt rv"><span class="shine" aria-hidden="true"></span><span class="ci ci-ins"><img src="assets/ins-usareur-crest.png" alt="HQ USAREUR crest"><img src="assets/ins-18mp.png" alt="18th MP Brigade patch"></span><div><b>U.S. Army Veteran</b><span>HQ USAREUR · 18th MP Brigade</span></div></div>
+          <div class="cred tilt rv"><span class="shine" aria-hidden="true"></span><span class="ci ci-ins"><img src="assets/ins-usareur-ssi.png" alt="HQ USAREUR flaming sword patch"><img src="assets/ins-18mp.png" alt="18th MP Brigade patch"></span><div><b>U.S. Army Veteran</b><span>HQ USAREUR: Office of the Political Advisor, then Office of the Commander in Chief</span><span class="mos"><i>71L</i><i>95B</i>Operation Joint Endeavor</span></div></div>
           <div class="cred edu tilt rv"><span class="shine" aria-hidden="true"></span><img class="dip" src="assets/msu-diploma.jpg?v=20261228" alt="" aria-hidden="true" loading="lazy" width="420" height="398"><span class="ci ci-edu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/><path d="M22 9v6"/></svg></span><div><b>Mississippi State University</b><span>Bachelor of Landscape Architecture</span></div><em class="yr">Education</em></div>
         </div>
       </div>
@@ -1148,14 +1150,14 @@ footer a:hover{color:var(--ink)}
     hd:'<img src="assets/tile-hd.jpg" alt="Harrison Development monogram">',
     eva:'<img src="assets/tile-eva.jpg" alt="Eva Vail, AI presenter">',
     cert:'<div class="seal aire-tile"><svg viewBox="0 0 100 100"><use href="#aire-seal"/></svg></div>',
-    army:'<div class="ins"><img src="assets/ins-usareur-crest.png" alt="HQ USAREUR crest"><img src="assets/ins-18mp.png" alt="18th Military Police Brigade patch"></div>',
+    army:'<div class="ins"><img src="assets/ins-usareur-ssi.png" alt="HQ USAREUR flaming sword patch"><img src="assets/ins-18mp.png" alt="18th Military Police Brigade patch"></div>',
   };
   const slides = [
     {l:'Licensed', t:'Colorado Real Estate Broker', s:'Licensed since 2013', tile:T.broker},
     {l:'Owner, CEO', t:'Harrison Development', s:'harrisondev.org', href:'https://harrisondev.org', tile:T.hd},
     {l:'Creator', t:'Eva Vail, my AI presenter', s:'Voice, look and video, built with AI', href:'#case-eva', tile:T.eva},
     {l:'Certified', t:'AiRE Agent', s:'AiRE Estate certification', href:'#credentials', tile:T.cert},
-    {l:'Service', t:'U.S. Army Veteran', s:'HQ USAREUR · 18th MP Brigade', tile:T.army},
+    {l:'Service', t:'U.S. Army Veteran', s:'HQ USAREUR · Operation Joint Endeavor', tile:T.army},
   ];
   let si = 0, timer;
   const lbl = document.getElementById('cLbl'), ttl = document.getElementById('cTtl'), sub = document.getElementById('cSub'), tileIn = document.getElementById('tileIn'), barsEl = document.getElementById('bars');
