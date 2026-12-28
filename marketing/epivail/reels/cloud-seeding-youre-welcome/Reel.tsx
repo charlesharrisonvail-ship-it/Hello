@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Audio, Composition, Easing, OffthreadVideo, Sequence, Still, continueRender, delayRender, interpolate, random, registerRoot, spring, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Audio, Composition, Easing, Img, OffthreadVideo, Sequence, Still, continueRender, delayRender, interpolate, random, registerRoot, spring, staticFile, useCurrentFrame} from 'remotion';
 
 const h = delayRender('fonts');
 Promise.all([['Bebas', 'bebas'], ['Corm', 'corm'], ['DM', 'dm']].map(([n, f]) => new FontFace(n, `url(${staticFile(f + '.woff2')})`).load().then((x) => (document as any).fonts.add(x)))).then(() => continueRender(h));
@@ -10,7 +10,7 @@ const F = (b: number) => Math.round(b * BEAT * FPS);
 const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const sp = (frame: number, at: number, damping = 13, stiffness = 210) => spring({frame: frame - at, fps: FPS, config: {damping, stiffness, mass: 0.8}});
 // scene starts, in beats
-const S = {news: 0, board: 7, how: 19, stat: 31, olaf: 37, line: 44, end: 50, total: 59};
+const S = {news: 0, board: 7, how: 19, stat: 31, olaf: 37, line: 44, end: 52, total: 61};
 export const TOTAL = F(S.total);
 
 const Slam: React.FC<{at: number; children: React.ReactNode; size: number; color?: string; from?: number; style?: React.CSSProperties}> = ({at, children, size, color = c.cream, from = 2.4, style}) => {
@@ -73,14 +73,14 @@ const Board: React.FC = () => {
         <Tag>EXHIBIT A</Tag>
         <div style={{background: '#060d19', borderRadius: 52, padding: 16, border: `3px solid ${c.gold}`, boxShadow: '0 40px 80px rgba(0,0,0,.6)'}}>
           <div style={{height: 590, borderRadius: 38, overflow: 'hidden', position: 'relative', background: 'linear-gradient(180deg,#2b4f86,#7fa6d3)'}}>
-            <div style={{position: 'absolute', left: 52, top: 100 + Math.sin(f / 9) * 7}}><CloudShape fill="#fff" w={290} /></div>
-            {Array.from({length: 16}, (_, i) => <div key={i} style={{position: 'absolute', left: 70 + random('q' + i) * 250, top: 265 + ((random('w' + i) * 330 + f * 4) % 330), width: 10, height: 10, borderRadius: 9, background: '#fff'}} />)}
-            <div style={{position: 'absolute', left: 139, top: 215, width: 120, height: 120, borderRadius: 99, background: 'rgba(10,22,40,.8)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}><div style={{marginLeft: 12, borderLeft: `46px solid ${c.bright}`, borderTop: '28px solid transparent', borderBottom: '28px solid transparent'}} /></div>
+            {[1, 2, 3, 4].map((n, i) => <Img key={n} src={staticFile(`first${n}.jpg`)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: interpolate(f, [F(i * 2) - 5, F(i * 2)], [i ? 0 : 1, 1], cl), transform: `scale(${1.04 + f * 0.0009})`}} />)}
+            <AbsoluteFill style={{background: 'linear-gradient(180deg,rgba(10,22,40,0) 50%,rgba(10,22,40,.92))'}} />
+            <div style={{position: 'absolute', bottom: 34, width: '100%', textAlign: 'center', fontFamily: 'Bebas', fontSize: 84, lineHeight: 1, color: c.cream}}>YES <span style={{fontFamily: 'Corm', fontStyle: 'italic', fontSize: 58}}>or</span> NO?</div>
           </div>
         </div>
       </div>
       <div style={{position: 'absolute', left: 540, top: 400, width: 480}}>
-        <Slam at={F(0.7)} size={150}>I MADE</Slam><Slam at={F(1.2)} size={150} color={c.bright}>ONE REEL</Slam><Script at={F(1.8)} size={66} color={c.cream} style={{marginTop: 14}}>about cloud seeding.</Script>
+<Slam at={F(0.6)} size={122}>I ASKED ONE</Slam><Slam at={F(1.1)} size={156} color={c.bright}>QUESTION</Slam><Script at={F(1.6)} size={66} color={c.cream} style={{marginTop: 14}}>Should Vail fund it again?</Script>
       </div>
       <div style={{position: 'absolute', left: 120, top: 1075, width: 860, transform: `translateX(${(1 - b) * 1100}px) rotate(${interpolate(b, [0, 1], [22, 2.5])}deg)`}}>
         <Tag>EXHIBIT B</Tag>
@@ -160,12 +160,15 @@ const Olaf: React.FC = () => {
     <AbsoluteFill style={{background: '#fff', opacity: interpolate(f, [0, 9], [1, 0], cl)}} />
   </AbsoluteFill>;
 };
-const LINE = 'Ve do not speak of zis.'.split(' '), LT = [0.29, 0.49, 0.61, 0.79, 1.07, 1.29]; // seconds into the shot
+// Professor Olaf clip and his approved HeyGen voice; words timed from the finished audio
+const WORDS: [number, string][] = [[0.08, 'He has...'], [0.9, 'how you say...'], [1.62, 'a PROBLEM.'], [2.68, 'PROST!']];
 const Line: React.FC = () => {
-  const f = useCurrentFrame();
-  return <AbsoluteFill><AbsoluteFill style={{transform: `scale(${1.42 + f * 0.0007})`, transformOrigin: '64% 38%'}}><OffthreadVideo src={staticFile('olaf.mp4')} startFrom={Math.round(4.7 * FPS)} muted /></AbsoluteFill>
+  const f = useCurrentFrame(); const cur = WORDS.filter(([a]) => f >= Math.round(a * FPS)).length - 1; const [at, word] = WORDS[Math.max(0, cur)]; const big = cur >= 2;
+  const p = sp(f, Math.round(at * FPS), 14, 280);
+  return <AbsoluteFill><AbsoluteFill style={{transform: `scale(${1.02 + f * 0.0005})`, transformOrigin: '50% 35%'}}><OffthreadVideo src={staticFile('talk2.mp4')} startFrom={30} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} /></AbsoluteFill>
     <Snow n={40} seed="l" />
-    <div style={{position: 'absolute', top: 1270, width: 1080, textAlign: 'center'}}>{LINE.map((w, i) => { const at = Math.round(LT[i] * FPS), on = f >= at && (i === LINE.length - 1 || f < Math.round(LT[i + 1] * FPS)); const p = sp(f, at, 12, 300); return <span key={i} style={{display: 'inline-block', margin: '0 14px', fontFamily: 'Bebas', fontSize: 150, lineHeight: 1, color: on ? c.navy : c.cream, background: on ? c.bright : c.navy, padding: '16px 20px 0', opacity: f >= at ? 1 : 0, transform: `translateY(${(1 - p) * 50}px) rotate(${i % 2 ? 1.5 : -1.5}deg)`, marginBottom: 14}}>{w}</span>; })}</div>
+    <div style={{position: 'absolute', top: 262, width: 1080, textAlign: 'center'}}><span style={{fontFamily: 'Corm', fontStyle: 'italic', fontSize: 62, color: c.cream, background: 'rgba(10,22,40,.82)', padding: '6px 30px 14px'}}>Olaf, on Charles taking credit</span></div>
+    {cur >= 0 && <div style={{position: 'absolute', top: 1290, width: 1080, textAlign: 'center'}}><div style={{display: 'inline-block', fontFamily: 'Bebas', fontSize: big ? 210 : 150, lineHeight: 0.92, color: big ? c.navy : c.cream, background: big ? c.bright : c.navy, borderBottom: big ? 'none' : `10px solid ${c.gold}`, padding: '22px 34px 8px', opacity: Math.min(1, p * 2), transform: `scale(${interpolate(p, [0, 1], [big ? 1.8 : 1.2, 1])}) rotate(${big ? -3 : 0}deg)`, boxShadow: '0 30px 70px rgba(10,22,40,.5)'}}>{word}</div></div>}
   </AbsoluteFill>;
 };
 
@@ -185,7 +188,7 @@ const End: React.FC = () => {
 
 const Mark: React.FC = () => <div style={{position: 'absolute', top: 150, width: 1080, textAlign: 'center'}}><div style={{display: 'inline-block', background: 'rgba(10,22,40,.78)', border: `2px solid ${c.gold}`, borderRadius: 99, padding: '13px 30px', fontFamily: 'DM', fontSize: 28, color: c.cream}}><span style={{fontFamily: 'Bebas', color: c.bright, fontSize: 36, letterSpacing: 5, marginRight: 16, verticalAlign: -3}}>EPIVAIL</span>Charles Harrison - Mountain Area Leader Epique Colorado</div></div>;
 
-const SFX: [number, string, number][] = [[0, 'whoosh', 0.5], [0.35, 'boom', 0.55], [1, 'stamp', 0.45], [6.5, 'whoosh', 0.6], [7.7, 'pop', 0.5], [8.2, 'pop', 0.5], [10, 'whoosh', 0.5], [13, 'twang', 0.5], [14.5, 'boom', 0.5], [16.5, 'stamp', 1], [19, 'whoosh', 0.5], [19.2, 'hiss', 0.35], [23, 'pop', 0.5], [27, 'pop', 0.5], [27.3, 'chime', 0.35], ...Array.from({length: 8}, (_, i) => [31 + i * 0.25, 'tick', 0.5] as [number, string, number]), [33, 'boom', 0.8], [36.9, 'whump', 1], [39.5, 'boom', 0.9], [41, 'chime', 0.3], [50, 'whoosh', 0.6], [50.4, 'stamp', 0.5], [51, 'stamp', 0.6], [52.4, 'chime', 0.35]];
+const SFX: [number, string, number][] = [[0, 'whoosh', 0.5], [0.35, 'boom', 0.55], [1, 'stamp', 0.45], [6.5, 'whoosh', 0.6], [7.6, 'pop', 0.3], [8.1, 'pop', 0.3], [10, 'whoosh', 0.5], [13, 'twang', 0.5], [14.5, 'boom', 0.5], [16.5, 'stamp', 1], [19, 'whoosh', 0.5], [19.2, 'hiss', 0.35], [23, 'pop', 0.5], [27, 'pop', 0.5], [27.3, 'chime', 0.35], ...Array.from({length: 8}, (_, i) => [31 + i * 0.25, 'tick', 0.5] as [number, string, number]), [33, 'boom', 0.8], [36.9, 'whump', 1], [39.5, 'boom', 0.9], [41, 'chime', 0.3], [52, 'whoosh', 0.6], [52.4, 'stamp', 0.5], [53, 'stamp', 0.6], [54.4, 'chime', 0.35]];
 
 const Reel: React.FC = () => {
   const f = useCurrentFrame(); const seq = (k: keyof typeof S, n: keyof typeof S, el: React.ReactNode, extra = 0) => <Sequence from={F(S[k])} durationInFrames={F(S[n]) - F(S[k]) + extra}>{el}</Sequence>;
@@ -194,9 +197,11 @@ const Reel: React.FC = () => {
     {seq('board', 'how', <Board />)}{seq('news', 'board', <News />)}{seq('how', 'stat', <How />)}{seq('stat', 'olaf', <Stat />)}{seq('olaf', 'line', <Olaf />)}{seq('line', 'end', <Line />, 14)}
     {f < F(37) && <Bank level={level} />}
     {seq('end', 'total', <End />)}
-    {f < F(50) && <Mark />}
-    <Audio src={staticFile('music.wav')} volume={(x) => interpolate(x, [0, F(36.7), F(37.2), F(49.6), F(50.2), F(57), TOTAL], [0.6, 0.6, 0.0, 0.0, 0.6, 0.6, 0], cl)} />
-    <Sequence from={F(S.line)} durationInFrames={F(6)}><Audio src={staticFile('olaf.mp4')} startFrom={Math.round(4.7 * FPS)} volume={1.6} /></Sequence>
+    {f < F(S.end) && <Mark />}
+    <Sequence durationInFrames={F(38)}><Audio src={staticFile('music.wav')} volume={(x) => interpolate(x, [0, F(7.3), F(7.6), F(10.6), F(11), F(36.7), F(37.2)], [0.6, 0.6, 0.16, 0.16, 0.6, 0.6, 0], cl)} /></Sequence>
+    <Sequence from={F(S.end) - 3}><Audio src={staticFile('music.wav')} startFrom={F(50) - 3} volume={(x) => interpolate(x, [0, 9, F(5), F(9)], [0, 0.6, 0.6, 0], cl)} /></Sequence>
+    <Sequence from={F(7.7)} durationInFrames={50}><Audio src={staticFile('ask.wav')} volume={1.5} /></Sequence>
+    <Sequence from={F(S.line)} durationInFrames={F(8)}><Audio src={staticFile('olafline.wav')} volume={1.25} /></Sequence>
     {SFX.map(([b, s, v], i) => <Sequence key={i} from={F(b)} durationInFrames={100}><Audio src={staticFile(`sfx/${s}.wav`)} volume={v} /></Sequence>)}
   </AbsoluteFill>;
 };
