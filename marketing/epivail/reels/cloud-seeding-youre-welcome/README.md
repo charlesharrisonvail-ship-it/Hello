@@ -12,8 +12,10 @@ Nov 2026. No credits spent.
   check). 8-12% is KUNC's rough range for a storm's snowfall while generators run; a Colorado
   State scientist calls the gains small and hard to measure, hence "roughly".
 - **Olaf's voice:** "He has, how you say, a problem. Prost!" is lifted from the Professor Olaf reel
-  (branch `ccr-10748c24-s02cfz`, 31.7 s), HeyGen "Olaf v2 - German" at the approved settings.
+  (branch `ccr-10748c24-s02cfz`, 31.7 s), HeyGen "Olaf v2 - German" at the settings he approved on 2026-12-04.
   Charles rejected version 1, which used a Higgsfield voice ("That's not Olaf's voice either").
+  He rejected this one too (2026-12-28, "That is not his voice"). NOT APPROVED: do not make another
+  version until he names the voice.
   Picture: Higgsfield job a63fda11 from 1.0 s, frame-matched to that audio.
 - **Snow shot:** Higgsfield ski clip (job 0fb17df0), picture only; its voice is not used.
 - **Vail shot:** `tools/vail-flyover/output/vail-drone-reel.mp4` from 8 s.
