@@ -39,7 +39,7 @@ for key,(E0,N0,E1,N1) in PATCH.items():
     box=(int((E0-GX)*MPM),int((GN1-N1)*MPM),int((E1-GX)*MPM),int((GN1-N0)*MPM))
     nir=np.asarray(nmos.crop(box).resize((W,H),Image.BILINEAR)).astype('f4')/255
     nd=(nir-r)/(nir+r+1e-3); nb=blur(nir,1.5)
-    veg=np.clip((nd-0.25)/0.1,0,1)
+    veg=np.clip((nd-0.12)/0.1,0,1)
     con=np.clip(blur(veg*np.clip((0.47-nb)/0.09,0,1),1.4)*1.25,0,1)
     dec=np.clip(blur(veg*np.clip((nb-0.45)/0.08,0,1),1.2),0,1)*(1-con)
     bm=Image.new('L',(W,H),0); db=ImageDraw.Draw(bm)
