@@ -18,3 +18,8 @@ Progress (2026-12-28): all five routes pass downhill_check. Sun Valley 7.3 mi, S
 Wildwood Way + Tamarack, Wildwood Express, Lower Showtime), Brundage 4.0 mi (Centennial, Lakeview Ridge + Dropline,
 Lakeview Lift, 45th Parallel). Renders chained sv → sw → bg → tm → br via scratchpad idq1–4.sh. Captions written for all.
 Brundage's pale summit patch in the overview is real open meadow (checked against NAIP).
+
+COMPLETE 2026-12-28: all five delivered (video + thumbnail + caption together). REELS.md: 88 videos, 8 states.
+Open offer to Charles: Tamarack and Brundage wide overview shots show a soft darker oval (close 3D trees fading in under
+the camera, same as Discovery). Not a hard square. Lighten only if he asks; tm and br frames kept in scratchpad for a quick
+re-render of frames 0–330 and 1830–2100.
