@@ -9,3 +9,10 @@ Fix, from Montana #2 on: after the pipeline, run `python3 tools/vail-flyover/fix
 original as `v_<key>_orig.png`, lightens dark forest floor toward snow and fades the edges over 22% of the width).
 Check an overview frame before the full render.
 Big Sky (Montana #1) shipped with the square; Charles said not to redo it. Do not re-render earlier reels for this.
+
+Second edge (Schweitzer, 2026-12-28): the village tree set (`vtrees_*`) and the corridor forest's skip box
+(`mktrees.py ... 850,850,3350,3350`) meet along a hard straight line. Where the village box covers forested slopes,
+the village trees are far sparser than the corridor forest, so the slope shows a straight edge between dense and
+thin forest. Fix: set the skip box to the base village's buildings (bbox of buildings within ~900 m of the base, plus
+~150 m), rerun `mktrees.py` with it, and keep only the `vtrees` inside that box. Check a test frame where the route
+crosses the old box edge.

@@ -5,7 +5,7 @@ T=Transformer.from_crs(4326,26911,always_xy=True)
 X0,Y0=710055,4836615
 def loc(c): x,y=T.transform(c[0],c[1]); return [round(x-X0,1),round(y-Y0,1)]
 out={'runs':[],'lifts':[]}
-for kind,fn in (('lifts','../ski/co_lifts.geojson'),('runs','../ski/co_runs.geojson')):
+for kind,fn in (('lifts','../ski/id_lifts.geojson'),('runs','../ski/id_runs.geojson')):
     d=json.load(open(fn))
     for f in d['features']:
         g=f['geometry'];p=f['properties']

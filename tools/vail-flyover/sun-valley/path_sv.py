@@ -1,4 +1,4 @@
-# Camera keys and reveal windows for the Aspen reel (2100 frames, 70 s at 30 fps)
+# Camera keys and reveal windows for the Sun Valley reel (2100 frames, 70 s at 30 fps)
 import json, math, numpy as np
 D=(-3000,-4000,9288,8288); N=1230
 M=(-16000,-18000,24000,22000); MN=2001
@@ -7,7 +7,7 @@ def ground(e,n):
     if D[0]<e<D[2] and D[1]<n<D[3]: return float(dd[int(round((D[3]-n)/10)),int(round((e-D[0])/10))])
     return float(md[min(MN-1,max(0,int(round((M[3]-n)/20)))),min(MN-1,max(0,int(round((e-M[0])/20))))])
 R=json.load(open('ski/route_sv.json'))
-STEPS=[[340,560],[590,860],[890,1080],[1120,1830]]
+STEPS=[[340,700],[720,1060],[1080,1380],[1400,1830]]
 rev=[None]*len(R)
 for k,(a,b) in enumerate(STEPS):
     ids=[i for i,s in enumerate(R) if s['step']==k]
@@ -36,19 +36,32 @@ def follow2(f0,f1,back,up,side,every=30):
         dx,dy=b[0]-a[0],b[1]-a[1]; L=math.hypot(dx,dy) or 1; dx/=L; dy/=L
         p=[t[0]-dx*back-dy*side,t[1]-dy*back+dx*side,0]; p[2]=max(t[2],ground(p[0],p[1]))+up
         key(f,p,[t[0],t[1],t[2]-40])
-key(0,   (6500,4500,8000),(500,1500,3000))
-key(100, (5600,3800,6000),(800,1600,3000))
-key(170, (4200,3200,4000),(1700,1900,2800))
-key(250, (3300,3100,3400),(1950,1950,2780))
-key(330, (2650,3000,3360),(2000,1900,2800))
-follow2(342,562,1000,620,-400)
-follow2(592,862,1000,620,400)
-follow2(892,1082,1000,620,-400)
-follow2(1122,1832,1000,620,380)
-key(1870,(2800,2700,3050),(2093,2052,2760))
-key(1940,(3300,3000,3200),(2050,2000,2770))
-key(2020,(5600,3800,6000),(800,1600,3000))
-key(2100,(6500,4500,8000),(500,1500,3000))
+def followF(f0,f1,ox,oy,up,every=30):
+    for f in range(f0,f1,every):
+        t=head(f+6); sm=[head(f+d) for d in (-30,-15,0,15,30)]; t=[sum(q[i] for q in sm)/5 for i in range(3)]
+        p=[t[0]+ox,t[1]+oy,0]; p[2]=max(t[2],ground(p[0],p[1]))+up
+        key(f,p,[t[0],t[1],t[2]-40])
+def chase(f0,f1,back,up,side,every=20,W=50,rate=0.04):
+    # look-ahead chase camera that orbits through turnarounds at a capped turn rate (drone-style)
+    R=math.hypot(back,side); off=math.atan2(side,back); h=None
+    for f in range(f0,f1+1):
+        a=head(f-W); b=head(f+W); hd=math.atan2(b[1]-a[1],b[0]-a[0])
+        if h is None: h=hd
+        d=(hd-h+math.pi)%(2*math.pi)-math.pi; h+=max(-rate,min(rate,d))
+        if (f-f0)%every: continue
+        t=head(f+10); dx,dy=math.cos(h),math.sin(h)
+        ang=h+math.pi-off; p=[t[0]+R*math.cos(ang),t[1]+R*math.sin(ang),0]; p[2]=max(t[2],ground(p[0],p[1]))+up
+        key(f,p,[t[0]+dx*120,t[1]+dy*120,t[2]-30])
+key(0,   (4300,2100,9800),(300,2100,2300))
+key(110, (4200,2100,9500),(350,2100,2280))
+key(200, (3900,1200,5200),(1500,2150,2100))
+key(285, (3000,1500,3500),(2093,2100,1800))
+chase(330,1815,950,580,420,rate=0.03)
+key(1880,(3000,1500,3600),(2050,2100,1850))
+key(1935,(3900,1100,5600),(1300,2200,2150))
+key(1985,(4200,2100,9500),(350,2100,2300))
+key(2030,(4300,2100,9800),(300,2100,2350))
+key(2100,(4400,2100,10100),(300,2100,2400))
 json.dump(K,open('ski/path_sv.json','w'))
 F=[k[0] for k in K]; P=[k[1] for k in K]
 def cr(f):
@@ -62,4 +75,7 @@ print('keys',len(K),'lowest clearance:',[(round(a),b) for a,b in w[:5]])
 sp=[math.dist(cr(f),cr(f+1)) for f in range(0,2099)]
 for a,b in [[0,100],[100,340]]+STEPS+[[1830,2099]]: print(a,b,'mean',round(np.mean(sp[a:b])),'max',round(max(sp[a:b])))
 print(rev)
-for a,b in [[100,170],[170,250],[250,330],[330,360],[1830,1870],[1870,1940],[1940,2020]]: print(a,b,'mean',round(np.mean(sp[a:b]),1),'max',round(max(sp[a:b]),1))
+for a,b in [[110,200],[200,290],[290,340],[1830,1880],[1880,1950],[1950,2030]]: print(a,b,'mean',round(np.mean(sp[a:b]),1),'max',round(max(sp[a:b]),1))
+import sys
+if len(sys.argv)>1:
+    for f0 in range(330,1900,30): print(f0, round(max(sp[f0:f0+30]),1), [round(x) for x in cr(f0)])

@@ -1,12 +1,14 @@
-# Run labels for the Purgatory reel: only the runs skied, at the middle of the route's stretch on each run.
+# Trail-map run labels for the Sun Valley reel: every named run whose middle is within 900 m of the route.
 import json, math
 sk=json.load(open('ski_local.json')); R=json.load(open('ski/route_sv.json'))
-RG={}
+pts=[p[:2] for s in R for p in s['pts']][::4]
+best={}
 for r in sk['runs']:
-    if r['n'] and r['t']=='LineString': RG.setdefault(r['n'],[]).append((r['c'],r['d']))
-out=[]
-for name,step in [('Nirvana',1),('Peace',1),("Sa's Psyche",3),('Upper Demon',3),('Lower Demon',3)]:
-    pts=[p for s in R if s['step']==step for p in s['pts']]
-    on=[p for p in pts if any(min(math.dist(p[:2],q) for q in cs)<20 for cs,_ in RG[name])]
-    m=on[len(on)//2]; out.append([name,RG[name][0][1],m[0],m[1]]); print(name,len(on),m[:2])
-json.dump(out,open('ski/runs_lbl.json','w'))
+    if not r['n'] or r['t']!='LineString' or not any(a=='Sun Valley - Bald Mountain' for a in r['a']): continue
+    c=r['c']; L=sum(math.dist(a,b) for a,b in zip(c,c[1:]))
+    if L<150 or ('Gully' in r['n'] and L<250): continue
+    m=c[len(c)//2]
+    if min(math.dist(m,p) for p in pts)>900: continue
+    if r['n'] not in best or L>best[r['n']][0]: best[r['n']]=(L,r['d'],m)
+out=[[n,d,round(m[0]),round(m[1])] for n,(L,d,m) in sorted(best.items(),key=lambda x:-x[1][0])]
+json.dump(out,open('ski/runs_lbl.json','w')); print(len(out),[o[0] for o in out])
