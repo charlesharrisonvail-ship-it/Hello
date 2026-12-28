@@ -1,7 +1,7 @@
 # EpiVail ski reels: every state, start to now
 
 Updated 2026-12-28. Finished videos and Lofty thumbnails are in `output/`; each reel's folder holds its caption
-(`caption.md`), notes and scripts. **86 videos, 8 states.**
+(`caption.md`), notes and scripts. **87 videos, 8 states.**
 
 | State | Reels | Dates |
 |---|---|---|
@@ -126,7 +126,7 @@ New Mexico is the first series built with the quality fixes (run labels, fuller 
 1. Sun Valley (Dec 28)
 2. Schweitzer (Dec 28)
 3. Bogus Basin (Dec 28)
-4. Tamarack (rendering)
+4. Tamarack (Dec 28)
 5. Brundage (rendering)
 
 ## Route check
