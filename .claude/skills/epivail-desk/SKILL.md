@@ -53,6 +53,7 @@ them in the order shown and pass each one's output to the next.
 | A reply to an inquiry or open-house lead | `lead-follow-up` (Lofty history first) |
 | One person looked up in full | `lead-enrichment` agent (`/enrich`) |
 | To show up on Google and Maps | `/local:gbp-build` -> `/local:reviews` -> `/local:gbp-post` |
+| To be recommended by ChatGPT, Gemini or Google's AI | Start from the scorecard `epivail/local-seo/AI-VISIBILITY-36.md` (36 places, all three brands) and do its next unfinished step |
 | Pages that rank for Vail Valley searches | `/local:keyword-research` -> `/local:service-page` and `/local:blog-post` -> Lofty site drafts |
 | His website improved | `realtor-website-builder`, working on his Lofty site through the Lofty site tools |
 | A lead magnet (seller prep guide, relocation guide) | `lead-magnet-builder` -> `funnel-building` for the path to Lofty |

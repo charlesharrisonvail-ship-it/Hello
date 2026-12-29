@@ -14,8 +14,11 @@ guess.
 - **Country:** United States (use the US keyword database)
 - **Kind of business:** licensed real estate brokerage, residential and
   mixed-use (Luxury Resimercial™) buying and selling, plus agent recruiting
-- **Name on the Google Business Profile:** ASK CHARLES (the profile name must
-  match his real-world signage and licence; never add keywords or a city)
+- **Google Business Profile (read 2026-12-29):** exists, 5.0 stars, veteran-owned.
+  Google Maps shows it as "Epique Realty Vail/Beaver Creek - Colorado Mountain
+  Collective"; Lofty reads the same profile as "EpiVail - Epique Realty Vail".
+  Final name: ASK CHARLES (must match real-world signage and licence; no added
+  keywords or city). See `../AI-VISIBILITY-36.md`
 
 ## Service area (from the seller lead desk)
 
@@ -34,10 +37,10 @@ Gypsum, Minturn, Wolcott, Red Cliff. Main corridor: Vail to Beaver Creek.
 
 - **Website:** his Lofty website (reach it with the Lofty site tools:
   `search_site_*`, `manage_site_blog`, `manage_feature_areas`,
-  `manage_page_seo`). Domain: ASK CHARLES
-- **Phone for the profile and citations:** ASK CHARLES
-- **Email for the profile:** ASK CHARLES
-- **Office address, or service-area-only (address hidden):** ASK CHARLES
+  `manage_page_seo`). Domain: https://charlesharrison.epiquerealty.com/
+- **Phone for the profile and citations:** 970-904-0600 (on the profile and site)
+- **Email for the profile:** charlesharrison@epique.me (on the site)
+- **Office address:** 30 Benchmark Rd, Avon, CO 81620 (on the profile and site)
 - **Hours:** ASK CHARLES
 - **Colorado broker licence number (only if he wants it shown):** ASK CHARLES
 
