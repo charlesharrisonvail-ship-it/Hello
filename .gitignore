@@ -9,3 +9,7 @@ epivail/local-seo/.env
 
 # REcolorado exports for the seller lead desk; MLS data never committed
 epivail/mls-exports/
+
+# This repo is public: bank files, invoices and meeting transcripts never committed
+finance-private/
+meetings/
