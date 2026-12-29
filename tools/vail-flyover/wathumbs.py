@@ -2,8 +2,8 @@ import json,subprocess,sys,os
 S='/tmp/claude-0/s/406922691083/scratchpad'
 INFO={'cr':('Crystal Mountain, Washington','Washington Top 5 · #1: beside Mount Rainier','▶ Gondola to 6,827 feet · 4.3 miles','S'),
 'sx':('Stevens Pass, Washington','Washington Top 5 · #2: front side and Mill Valley','▶ Double Diamond to 5,587 feet · 3.9 miles','N'),
-'mbk':('Mt. Baker, Washington','Washington Top 5 · #3: the North Cascades','▶ Chair 6 to 4,987 feet · 3.5 miles','E'),
-'sqm':('The Summit at Snoqualmie','Washington Top 5 · #4: Snoqualmie Pass','▶ Central Express to 3,884 feet · 3.4 miles','E')}
+'mbk':('Mt. Baker, Washington','Washington Top 5 · #3: the North Cascades','▶ Chair 6 to 4,987 feet · 3.5 miles','S'),
+'sqm':('The Summit at Snoqualmie','Washington Top 5 · #4: Snoqualmie Pass','▶ Central Express to 3,884 feet · 3.4 miles','S')}
 for t in sys.argv[1:]:
     T,sub,badge,side=INFO[t]; os.chdir(f'{S}/{t}')
     s=open(f'{S}/jh/mkthumb_jh.py').read().replace('ski/jh.html',f'ski/{t}.html').replace('ski/thumb_jh.html',f'ski/thumb_{t}.html')
@@ -14,6 +14,6 @@ for t in sys.argv[1:]:
     cx,cy=(min(xs)+max(xs))/2,(min(ys)+max(ys))/2; span=max(max(xs)-min(xs),max(ys)-min(ys)); d=1.15*span
     h=1.25*d; cam={'S':[cx,cy-d,z+h],'E':[cx+d,cy,z+h],'N':[cx+0.35*d,cy+d,z+h]}[side]
     html=open(f'{t}.html').read(); i=html.index('const LB=['); LB=eval(html[i+9:html.index(';',i)].replace('true','True'))
-    v=json.dumps([[cam,[cx,cy,z+250],99999,[] if t in ('cr',) else [l[0] for l in LB][:1]]])
+    v=json.dumps([[cam,[cx,cy,z+250],99999,[] if t in ('cr','mbk','sqm') else [l[0] for l in LB][:1]]])
     subprocess.run(['node','thumbr2.js',v,'tk1'],cwd='ski',env=dict(os.environ,SCENE=f'thumb_{t}.html'),check=True,stdout=subprocess.DEVNULL)
     print(t,'ok',flush=True)
