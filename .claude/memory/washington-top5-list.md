@@ -14,3 +14,7 @@ now refuses a work dir whose dl/ already holds files. Tags used for WA: cr (Crys
 `ls $S/<tag>` before picking one.
 LESSON 2: an apostrophe in a START pin name (Kehr's) broke the scene script and it hung at load with no error.
 portwa.py now escapes it as &#39;. If a scene never gets ready, extract its module script and run `node --check`.
+
+Progress 2026-12-29: Crystal and Stevens delivered. Baker, Snoqualmie (tag `sqm`) and Mission Ridge (tag `mi`)
+rendering in that order via `$S/small/waq2-4.sh`. Thumbnails: `tools/vail-flyover/wathumbs.py <tag>` — use side
+'S' and no label for E-W routes, or the label lands on the title.
