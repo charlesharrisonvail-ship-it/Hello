@@ -270,9 +270,9 @@ const shade=document.getElementById('shade');const pinT=document.querySelector('
  const k=Math.cos(47.3*Math.PI/180),s=Math.min(500/((124.73-116.92)*k),400/(49.0-45.55)),cx=290,cy=330,mlon=-120.825,mlat=47.27;
  const P=(lon,lat)=>[cx+(lon-mlon)*k*s,cy-(lat-mlat)*s];
  let svg=`<path d="M${NM.map(q=>P(...q).map(v=>v.toFixed(1)).join(' ')).join('L')}Z" fill="#e9dfc9" stroke="#0a1628" stroke-width="5" stroke-linejoin="round"/>`;
- for(const [n,la,lo,hi] of PL){const [x,y]=P(lo,la);const r=hi?17:11;
+ for(const [n,la,lo,hi,sd] of PL){const [x,y]=P(lo,la);const r=hi?17:11;
   svg+=`<circle class="mpin" data-i="${hi}" cx="${x}" cy="${y}" r="${r}" fill="${hi?'#c9a84c':'#0a1628'}" stroke="#fff" stroke-width="5"/>`+
-   `<text class="mpin" data-i="${hi}" x="${hi?x+28:x+18}" y="${y+(hi?12:9)}" text-anchor="start" font-family="Inter" font-weight="${hi?900:700}" font-size="${hi?34:26}" fill="#0a1628" stroke="#f5f0e8" stroke-width="7" paint-order="stroke">${n}</text>`;}
+   `<text class="mpin" data-i="${hi}" x="${hi?x:(x>420||sd=='L'?x-18:x+18)}" y="${y+(hi?52:9)}" text-anchor="${hi?'middle':(x>420||sd=='L'?'end':'start')}" font-family="Inter" font-weight="${hi?900:700}" font-size="${hi?34:26}" fill="#0a1628" stroke="#f5f0e8" stroke-width="7" paint-order="stroke">${n}</text>`;}
  document.getElementById('mapsvg').innerHTML=svg;}
 const MC=document.getElementById('mapcard'),FL=document.getElementById('flash');
 function mapFx(f){

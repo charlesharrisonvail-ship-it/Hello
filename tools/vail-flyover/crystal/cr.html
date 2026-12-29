@@ -266,13 +266,13 @@ const shade=document.getElementById('shade');const pinT=document.querySelector('
 
 // Map card (EpiVail Reel Effects style): real state outline and real coordinates
 {const NM=[[-124.73,48.38],[-123.95,48.17],[-123.24,48.28],[-123.25,48.7],[-123.0,48.83],[-123.32,49.0],[-117.03,49.0],[-117.04,46.43],[-116.92,46.0],[-118.98,46.0],[-119.6,45.92],[-120.5,45.7],[-121.2,45.6],[-121.9,45.65],[-122.25,45.55],[-122.76,45.65],[-122.8,46.0],[-123.2,46.2],[-123.55,46.26],[-124.05,46.27],[-124.08,46.7],[-124.1,47.3],[-124.43,47.8]];
- const PL=[["Crystal", 46.935, -121.475, 1], ["Seattle", 47.606, -122.332, 0], ["Spokane", 47.659, -117.426, 0], ["Yakima", 46.602, -120.505, 0]];
+ const PL=[["Crystal", 46.935, -121.475, 1], ["Seattle", 47.606, -122.332, 0], ["Spokane", 47.659, -117.426, 0]];
  const k=Math.cos(47.3*Math.PI/180),s=Math.min(500/((124.73-116.92)*k),400/(49.0-45.55)),cx=290,cy=330,mlon=-120.825,mlat=47.27;
  const P=(lon,lat)=>[cx+(lon-mlon)*k*s,cy-(lat-mlat)*s];
  let svg=`<path d="M${NM.map(q=>P(...q).map(v=>v.toFixed(1)).join(' ')).join('L')}Z" fill="#e9dfc9" stroke="#0a1628" stroke-width="5" stroke-linejoin="round"/>`;
- for(const [n,la,lo,hi] of PL){const [x,y]=P(lo,la);const r=hi?17:11;
+ for(const [n,la,lo,hi,sd] of PL){const [x,y]=P(lo,la);const r=hi?17:11;
   svg+=`<circle class="mpin" data-i="${hi}" cx="${x}" cy="${y}" r="${r}" fill="${hi?'#c9a84c':'#0a1628'}" stroke="#fff" stroke-width="5"/>`+
-   `<text class="mpin" data-i="${hi}" x="${hi?x+28:x+18}" y="${y+(hi?12:9)}" text-anchor="start" font-family="Inter" font-weight="${hi?900:700}" font-size="${hi?34:26}" fill="#0a1628" stroke="#f5f0e8" stroke-width="7" paint-order="stroke">${n}</text>`;}
+   `<text class="mpin" data-i="${hi}" x="${hi?x:(x>420||sd=='L'?x-18:x+18)}" y="${y+(hi?52:9)}" text-anchor="${hi?'middle':(x>420||sd=='L'?'end':'start')}" font-family="Inter" font-weight="${hi?900:700}" font-size="${hi?34:26}" fill="#0a1628" stroke="#f5f0e8" stroke-width="7" paint-order="stroke">${n}</text>`;}
  document.getElementById('mapsvg').innerHTML=svg;}
 const MC=document.getElementById('mapcard'),FL=document.getElementById('flash');
 function mapFx(f){
