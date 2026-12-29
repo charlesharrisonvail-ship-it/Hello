@@ -5,6 +5,7 @@ lat/lon filters and file tags are rewritten. Route, steps, labels and texts are 
 import sys, os, re, shutil
 from pyproj import Transformer
 slug,tag,bE,bN,tl,bu,lo,work=sys.argv[1:9]
+if os.path.isdir(os.path.join(work,"dl")) and os.listdir(os.path.join(work,"dl")): sys.exit(f"newreel: {work} already holds downloads from another reel; pick an unused tag/work dir")
 EPSG=os.environ.get('EPSG','26913')
 X0,Y0=round(float(bE))-2093,round(float(bN))-2052
 src=os.path.join(os.path.dirname(os.path.abspath(__file__)),'purgatory')
