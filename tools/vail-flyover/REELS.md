@@ -1,7 +1,7 @@
 # EpiVail ski reels: every state, start to now
 
-Updated 2026-12-28. Finished videos and Lofty thumbnails are in `output/`; each reel's folder holds its caption
-(`caption.md`), notes and scripts. **88 videos, 8 states.**
+Updated 2026-12-29. Finished videos and Lofty thumbnails are in `output/`; each reel's folder holds its caption
+(`caption.md`), notes and scripts. **89 videos, 9 states.**
 
 | State | Reels | Dates |
 |---|---|---|
@@ -13,6 +13,7 @@ Updated 2026-12-28. Finished videos and Lofty thumbnails are in `output/`; each 
 | Wyoming | Top 5 | Dec 27 |
 | Montana | Top 5 | Dec 27 – Dec 28 |
 | Idaho | Top 5 | Dec 28 |
+| Washington | Top 5 (in progress) | Dec 29 |
 
 ## 1. Colorado
 
@@ -129,8 +130,11 @@ New Mexico is the first series built with the quality fixes (run labels, fuller 
 4. Tamarack (Dec 28)
 5. Brundage (Dec 28)
 
+## 9. Washington Top 5 (Dec 29), in progress
+1. Crystal Mountain (Dec 29)
+
 ## Route check
-Since Dec 26, every ski leg must pass `downhill_check.py`. The California, Nevada, New Mexico, Wyoming, Montana and Idaho reels have all been
+Since Dec 26, every ski leg must pass `downhill_check.py`. The California, Nevada, New Mexico, Wyoming, Montana, Idaho and Washington reels have all been
 checked; only Taos had a problem, and it is fixed. The Colorado and Utah reels were built in earlier sessions, and
 their route data is no longer on this machine, so they have not been checked yet. Checking them means rebuilding
 each route from its saved script first.
