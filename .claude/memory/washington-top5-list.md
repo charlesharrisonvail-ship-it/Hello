@@ -18,3 +18,8 @@ portwa.py now escapes it as &#39;. If a scene never gets ready, extract its modu
 Progress 2026-12-29: Crystal and Stevens delivered. Baker, Snoqualmie (tag `sqm`) and Mission Ridge (tag `mi`)
 rendering in that order via `$S/small/waq2-4.sh`. Thumbnails: `tools/vail-flyover/wathumbs.py <tag>` — use side
 'S' and no label for E-W routes, or the label lands on the title.
+
+COMPLETE 2026-12-29: all five delivered (93 videos, 9 states). Map card fix: Spokane's label was clipped at the
+card's right edge and resort names crowded Seattle. `portwa.py` now centres the resort name under its dot and
+reads east-edge labels leftward; a 5th PL element "L" forces a left label. The card frames (150-316) of the first
+three reels were re-rendered (`fxcards.sh`) and spliced in (`splice.sh`) and the corrected files re-sent.
