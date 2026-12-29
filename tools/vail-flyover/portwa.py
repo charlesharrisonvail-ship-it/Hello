@@ -24,6 +24,11 @@ R("START &amp; 🏁 FINISH · Great Escape'","START &amp; 🏁 FINISH · "+sp['s
 i=s.index('const PL=['); j=s.index('];',i)+2
 s=s[:i]+'const PL='+json.dumps(sp['pl'],ensure_ascii=False)+';'+s[j:]
 R("' of 5.3'",f"' of {sp['miles']}'"); R('const dim=(f>1390&&f<1895)',f'const dim=(f>{sp["dim"]}&&f<1895)')
+# map labels: resort name centred under its dot, labels near the east edge read leftward (2026-12-29: Spokane was clipped)
+a='`<text class="mpin" data-i="${hi}" x="${hi?x+28:x+18}" y="${y+(hi?12:9)}" text-anchor="start"'
+b='`<text class="mpin" data-i="${hi}" x="${hi?x:(x>420||sd==\'L\'?x-18:x+18)}" y="${y+(hi?52:9)}" text-anchor="${hi?\'middle\':(x>420||sd==\'L\'?\'end\':\'start\')}"'
+assert a in s; s=s.replace(a,b)
+c='for(const [n,la,lo,hi] of PL)'; assert c in s; s=s.replace(c,'for(const [n,la,lo,hi,sd] of PL)')
 open(t+'.html','w').write(s)
 for w in ['Schweitzer','Stella','Great Escape','Kaniksu','Sandpoint','IDAHO','_sw']:
     if w in s: print('LEFT',w)

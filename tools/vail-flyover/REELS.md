@@ -1,7 +1,7 @@
 # EpiVail ski reels: every state, start to now
 
 Updated 2026-12-29. Finished videos and Lofty thumbnails are in `output/`; each reel's folder holds its caption
-(`caption.md`), notes and scripts. **91 videos, 9 states.**
+(`caption.md`), notes and scripts. **92 videos, 9 states.**
 
 | State | Reels | Dates |
 |---|---|---|
@@ -134,6 +134,7 @@ New Mexico is the first series built with the quality fixes (run labels, fuller 
 1. Crystal Mountain (Dec 29)
 2. Stevens Pass (Dec 29)
 3. Mt. Baker (Dec 29)
+4. The Summit at Snoqualmie (Dec 29)
 
 ## Route check
 Since Dec 26, every ski leg must pass `downhill_check.py`. The California, Nevada, New Mexico, Wyoming, Montana, Idaho and Washington reels have all been
