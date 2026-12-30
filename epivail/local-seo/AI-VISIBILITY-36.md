@@ -120,10 +120,11 @@ values already appear on the site's own About page.
 
 ## Before publishing HD
 
-The live homepage and `main` are two different versions (checked 2026-12-29). The live
-page loads a stylesheet dated 2026-12-28 and has no Cargo Ridge film or Dx City menu
-link; `main` has both, plus the fuller search markup. Publishing `main` replaces the
-live layout, so Charles picks the version first.
+Checked 2026-12-30: the live homepage is an early-December copy with the Army veteran
+line added on 2026-12-28, so it took the newer page (photoreal film, Cargo Ridge, Dx
+City menu, fuller search markup) offline. The veteran line is now added to the newer
+page on branch `claude/dazzling-noether-6m0b79`, ready to merge to `main` and publish on
+Charles's "publish".
 
 ## How we will know it works
 
