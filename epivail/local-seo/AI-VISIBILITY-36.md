@@ -15,8 +15,8 @@ verify and recommend. The gain comes from doing the few that matter.
 | Finding | Business | Fix |
 |---|---|---|
 | Google Maps shows the profile as "Epique Realty Vail/Beaver Creek - Colorado Mountain Collective". That is close to the banned name, and it carries place names Google does not allow in a business name | EpiVail | Charles renames it in Google |
-| The home page tells search engines its social profiles are facebook.com, linkedin.com and instagram.com, the bare front pages, not his | EpiVail | Schema below, on his word |
-| The site's `llms.txt` (the guide for AI) lists dead addresses: `/sellers`, `/featured-listings` and `/join-epique` return 404 | EpiVail | Regenerate the file in Lofty, on his word, then re-check |
+| The home page tells search engines its social profiles are facebook.com, linkedin.com and instagram.com, the bare front pages, not his | EpiVail | **Done 2026-12-30**, live: Facebook, LinkedIn and the Avon address |
+| The site's `llms.txt` (the guide for AI) lists dead addresses: `/sellers`, `/featured-listings` and `/join-epique` return 404 | EpiVail | **Partly done 2026-12-30.** Regenerating removed the dead links but also the Vail wording and contact details, and added system pages (`/test`, `/unfind`, about 120 compliance pages). Do not regenerate again. Replace it with `epique-site-llms.txt` (in this folder); the Lofty tools here cannot upload it |
 | Bing Webmaster Tools connection has expired and was never verified | EpiVail | Charles reconnects it in Lofty |
 | Home page headline speaks to agents ("The brokerage model that finally works for you"), so AI has little reason to name him for home buyers or sellers | EpiVail | One buyer and seller page per town: `/local:service-page` |
 | harrisondev.org is missing the fuller business facts, services, towns and FAQ markup already written in `main` | HD | See "Before publishing HD" |
@@ -100,7 +100,7 @@ profile. Wait until HD has its own number and real-world presence.
 
 No paid press, badge or listing services. Every item marked Do has a free route.
 
-## Ready to apply: EpiVail home page schema
+## Applied 2026-12-30: EpiVail home page schema
 
 Page id 11393268. Only the `sameAs` and the missing street address change; both
 values already appear on the site's own About page.
