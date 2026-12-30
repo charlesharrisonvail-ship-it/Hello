@@ -19,8 +19,8 @@ verify and recommend. The gain comes from doing the few that matter.
 | The site's `llms.txt` (the guide for AI) lists dead addresses: `/sellers`, `/featured-listings` and `/join-epique` return 404 | EpiVail | **Partly done 2026-12-30.** Regenerating removed the dead links but also the Vail wording and contact details, and added system pages (`/test`, `/unfind`, about 120 compliance pages). Do not regenerate again. Replace it with `epique-site-llms.txt` (in this folder); the Lofty tools here cannot upload it |
 | Bing Webmaster Tools connection has expired and was never verified | EpiVail | Charles reconnects it in Lofty |
 | Home page headline speaks to agents ("The brokerage model that finally works for you"), so AI has little reason to name him for home buyers or sellers | EpiVail | One buyer and seller page per town: `/local:service-page` |
-| harrisondev.org is missing the fuller business facts, services, towns and FAQ markup already written in `main` | HD | See "Before publishing HD" |
-| harrisondev.org sends its sitemap labeled as a download, not XML | HD | Fixed in the repo; live at the next publish |
+| harrisondev.org is missing the fuller business facts, services, towns and FAQ markup already written in `main` | HD | **Done 2026-12-30**, live |
+| harrisondev.org sends its sitemap labeled as a download, not XML | HD | **Done 2026-12-30**, live |
 | Web searches by name did not bring up EpiVail, Harrison Development or AiRE Estate Academy. (One search tool; not a Google rank check) | All | The steps below |
 | Look-alike names: Marc Harrison, a Vail agent; "AIRE AI for Real Estate Agents", a paid Skool group | EpiVail, AiRE | Use the full name everywhere, spelled the same |
 
@@ -118,13 +118,11 @@ values already appear on the site's own About page.
 "sameAs":["https://www.facebook.com/CharlesHarrisonVail","https://www.linkedin.com/in/charlesharrisonvail/"]}
 ```
 
-## Before publishing HD
+## HD published 2026-12-30
 
-Checked 2026-12-30: the live homepage is an early-December copy with the Army veteran
-line added on 2026-12-28, so it took the newer page (photoreal film, Cargo Ridge, Dx
-City menu, fuller search markup) offline. The veteran line is now added to the newer
-page on branch `claude/dazzling-noether-6m0b79`, ready to merge to `main` and publish on
-Charles's "publish".
+An early-December copy with the Army veteran line had gone live on 2026-12-28 and hidden
+the newer homepage. The newer page plus the veteran line is now on `main` (PR #113) and
+live, checked file by file against `main`.
 
 ## How we will know it works
 
