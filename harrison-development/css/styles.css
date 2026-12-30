@@ -793,3 +793,10 @@ html.motion-paused .vbc-phone{animation:none}
 .crf-ask{color:var(--paper);font-weight:600}
 .crf-note{flex-basis:100%;margin:4px 0 0;color:#9AA3AB;font-size:14px}
 @media(max-width:700px){.crf-head{grid-template-columns:1fr}.crf-film .crf-wide{display:none}.crf-film .crf-tall{display:block}.crf-film{max-width:420px;margin:0 auto}}
+
+/* 2026-12-28: Army veteran line in About */
+.vet{display:flex;align-items:center;gap:10px;margin-top:22px;padding:12px 16px;border-radius:14px;background:#1A2026;border:1px solid rgba(238,241,243,.1);width:fit-content}
+.vet img{height:39px;width:auto;filter:drop-shadow(0 3px 6px rgba(0,0,0,.45));transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.vet:hover img{transform:translateY(-2px) rotate(-3deg)}
+.vet span{display:flex;flex-direction:column;margin-left:4px;font-size:.9rem;color:rgba(238,241,243,.72);line-height:1.35}
+.vet strong{color:#EEF1F3;font-weight:500}
