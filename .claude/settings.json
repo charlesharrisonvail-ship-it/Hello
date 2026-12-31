@@ -41,6 +41,24 @@
         "source": "github",
         "repo": "Leonxlnx/cinetic"
       }
+    },
+    "hyperframes": {
+      "source": {
+        "source": "github",
+        "repo": "heygen-com/hyperframes"
+      }
+    },
+    "ffmpeg-skill": {
+      "source": {
+        "source": "github",
+        "repo": "kajisho5/ffmpeg-skill"
+      }
+    },
+    "bang-motion": {
+      "source": {
+        "source": "github",
+        "repo": "bangtutorial/bang-motion"
+      }
     }
   },
   "enabledPlugins": {
@@ -50,7 +68,10 @@
     "cli-anything@cli-anything": true,
     "mobbin@mobbin": true,
     "stewdio@stewdio": true,
-    "cinetic@cinetic": true
+    "cinetic@cinetic": true,
+    "hyperframes@hyperframes": true,
+    "ffmpeg-skill@ffmpeg-skill": true,
+    "bang-motion@bang-motion": true
   },
   "hooks": {
     "SessionStart": [
