@@ -1,6 +1,6 @@
 ---
 name: arizona-top3-list
-description: Arizona Top 3 ski reel series (started 2027-01-01) — order, tags, UTM zone, route plans
+description: Arizona Top 3 ski reel series, COMPLETE 2027-01-01 — order, tags, UTM zone, route plans
 ---
 Charles asked "Do the Arizona Top 3" on 2027-01-01. Arizona has four ski areas in OpenSkiMap; Elk Ridge (Williams)
 was left out (one lift, shown as abandoned in OpenSkiMap, opens only in good snow years).
@@ -17,3 +17,4 @@ Claim Jumper/George's Gorge, Clarence again, Lemmon Drop/The Sluice home.
 - enc.sh waits for `! pgrep -f "node render.js"`. Any of my own shells whose command text contains "node render.js"
   (e.g. a re-render chained with `bash enc.sh` in one command) blocks every encode. Run the re-render and the encode
   as separate commands. Resort map label can sit left of its dot: 5th pl element "L" in spec (portaz.py).
+- All three delivered 2027-01-01 (video, thumbnail, caption together). Thumbnails: `tools/vail-flyover/azthumbs.py` with a per-resort zoom (5th INFO value).

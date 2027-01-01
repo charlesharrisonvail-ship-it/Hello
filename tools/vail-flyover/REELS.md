@@ -1,7 +1,7 @@
 # EpiVail ski reels: every state, start to now
 
 Updated 2027-01-01. Finished videos and Lofty thumbnails are in `output/`; each reel's folder holds its caption
-(`caption.md`), notes and scripts. **93 videos, 9 states.**
+(`caption.md`), notes and scripts. **96 videos, 10 states.**
 
 | State | Reels | Dates |
 |---|---|---|
@@ -14,6 +14,7 @@ Updated 2027-01-01. Finished videos and Lofty thumbnails are in `output/`; each 
 | Montana | Top 5 | Dec 27 – Dec 28 |
 | Idaho | Top 5 | Dec 28 |
 | Washington | Top 5 | Dec 29 |
+| Arizona | Top 3 | Jan 1 |
 
 ## 1. Colorado
 
@@ -137,8 +138,15 @@ New Mexico is the first series built with the quality fixes (run labels, fuller 
 4. The Summit at Snoqualmie (Dec 29)
 5. Mission Ridge (Dec 29)
 
+## 10. Arizona Top 3 (Jan 1), complete
+1. Arizona Snowbowl (Jan 1)
+2. Sunrise Park Resort (Jan 1)
+3. Mount Lemmon Ski Valley (Jan 1)
+
+Elk Ridge (Williams) left out: one lift, shown as abandoned in OpenSkiMap.
+
 ## Route check
-Since Dec 26, every ski leg must pass `downhill_check.py`. The California, Nevada, New Mexico, Wyoming, Montana, Idaho and Washington reels have all been
+Since Dec 26, every ski leg must pass `downhill_check.py`. The California, Nevada, New Mexico, Wyoming, Montana, Idaho, Washington and Arizona reels have all been
 checked; only Taos had a problem, and it is fixed. The Colorado and Utah reels were built in earlier sessions, and
 their route data is no longer on this machine, so they have not been checked yet. Checking them means rebuilding
 each route from its saved script first.
