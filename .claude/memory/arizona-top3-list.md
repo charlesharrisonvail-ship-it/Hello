@@ -14,3 +14,6 @@ Express, GCE up, Lower Ridge/Phoenix/Agassiz home. Sunrise — Sunrise High Spee
 Fort Apache, Fort Apache + Geronimo to Apache Peak, Red Valley/Apache Drum home. Mount Lemmon — Clarence Chairlift,
 Claim Jumper/George's Gorge, Clarence again, Lemmon Drop/The Sluice home.
 - Route scripts ported from Washington carry `Transformer.from_crs(4326,26910`; change it to 26912 for Arizona.
+- enc.sh waits for `! pgrep -f "node render.js"`. Any of my own shells whose command text contains "node render.js"
+  (e.g. a re-render chained with `bash enc.sh` in one command) blocks every encode. Run the re-render and the encode
+  as separate commands. Resort map label can sit left of its dot: 5th pl element "L" in spec (portaz.py).

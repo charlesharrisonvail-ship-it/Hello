@@ -266,13 +266,13 @@ const shade=document.getElementById('shade');const pinT=document.querySelector('
 
 // Map card (EpiVail Reel Effects style): real state outline and real coordinates
 {const NM=[[-114.81,32.5],[-114.72,32.72],[-114.47,32.84],[-114.5,33.03],[-114.67,33.04],[-114.7,33.41],[-114.52,33.7],[-114.5,34.0],[-114.13,34.27],[-114.44,34.7],[-114.63,34.87],[-114.57,35.18],[-114.7,35.6],[-114.66,35.87],[-114.74,36.1],[-114.4,36.15],[-114.05,36.19],[-114.05,37.0],[-109.05,37.0],[-109.05,31.33],[-111.07,31.33]];
- const PL=[["Sunrise Park Resort", 33.99, -109.55, 1], ["Phoenix", 33.448, -112.074, 0], ["Tucson", 32.222, -110.975, 0], ["Flagstaff", 35.198, -111.651, 0]];
+ const PL=[["Sunrise Park Resort", 33.99, -109.55, 1, "L"], ["Phoenix", 33.448, -112.074, 0], ["Tucson", 32.222, -110.975, 0], ["Flagstaff", 35.198, -111.651, 0]];
  const k=Math.cos(34.2*Math.PI/180),s=Math.min(500/((114.82-109.05)*k),400/(37.0-31.33)),cx=290,cy=330,mlon=-111.93,mlat=34.17;
  const P=(lon,lat)=>[cx+(lon-mlon)*k*s,cy-(lat-mlat)*s];
  let svg=`<path d="M${NM.map(q=>P(...q).map(v=>v.toFixed(1)).join(' ')).join('L')}Z" fill="#e9dfc9" stroke="#0a1628" stroke-width="5" stroke-linejoin="round"/>`;
  for(const [n,la,lo,hi,sd] of PL){const [x,y]=P(lo,la);const r=hi?17:11;
   svg+=`<circle class="mpin" data-i="${hi}" cx="${x}" cy="${y}" r="${r}" fill="${hi?'#c9a84c':'#0a1628'}" stroke="#fff" stroke-width="5"/>`+
-   `<text class="mpin" data-i="${hi}" x="${hi?x:(x>420||sd=='L'?x-18:x+18)}" y="${y+(hi?52:9)}" text-anchor="${hi?'middle':(x>420||sd=='L'?'end':'start')}" font-family="Inter" font-weight="${hi?900:700}" font-size="${hi?34:26}" fill="#0a1628" stroke="#f5f0e8" stroke-width="7" paint-order="stroke">${n}</text>`;}
+   `<text class="mpin" data-i="${hi}" x="${hi?(sd=='L'?x-28:x):(x>420||sd=='L'?x-18:x+18)}" y="${y+(hi?(sd=='L'?12:52):9)}" text-anchor="${hi?(sd=='L'?'end':'middle'):(x>420||sd=='L'?'end':'start')}" font-family="Inter" font-weight="${hi?900:700}" font-size="${hi?34:26}" fill="#0a1628" stroke="#f5f0e8" stroke-width="7" paint-order="stroke">${n}</text>`;}
  document.getElementById('mapsvg').innerHTML=svg;}
 const MC=document.getElementById('mapcard'),FL=document.getElementById('flash');
 function mapFx(f){

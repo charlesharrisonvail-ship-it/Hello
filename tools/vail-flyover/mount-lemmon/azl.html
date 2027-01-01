@@ -232,7 +232,7 @@ function cr(arr,f){let i=0;while(i<KF.length-2&&f>KF[i+1])i++;
 const LB=[["Top of Clarence Chairlift · 9,039 ft", [2105, 1424], 60, [[440, 530], [990, 1065]], 2]];
 const lbox=document.getElementById('labels');
 const lels=LB.map(([t,,,,big])=>{const d=document.createElement('div');d.className='lbl'+(big===1?' big':'');d.textContent=t;if(big>1){d.className='lbl stem';d.innerHTML=t+`<div class=st style=height:${big===3?170:70}px></div><div class=dot></div>`;}lbox.appendChild(d);return d;});
-const ST=[[335, 525, "<b>①</b> START at the base: Clarence Chairlift up to 9,039 feet"], [530, 805, "<b>②</b> Ski Claim Jumper and George's Gorge back to the base"], [810, 1065, "<b>③</b> Clarence Chairlift up again to 9,039 feet"], [1070, 1835, "<b>④</b> Ski Lemmon Drop and The Sluice home to the FINISH"]];
+const ST=[[335, 525, "<b>①</b> START at the base: Clarence Chairlift up to 9,039 feet"], [530, 805, "<b>②</b> Ski Claim Jumper and George's Gorge back to the base"], [810, 1065, "<b>③</b> Back up Clarence to 9,039 feet"], [1070, 1835, "<b>④</b> Ski Lemmon Drop and The Sluice home to the FINISH"]];
 const sbox=document.getElementById('steps');
 const sels=ST.map(([a,b,h])=>{const d=document.createElement('div');d.className='step';d.innerHTML=h;sbox.appendChild(d);return d;});
 const T=[[14, 140, "Mount Lemmon", "Arizona Top 3 · #3"], [1950, 2100, "Mount Lemmon, Arizona.", "Above Tucson · 2.4 miles", true]];
@@ -272,7 +272,7 @@ const shade=document.getElementById('shade');const pinT=document.querySelector('
  let svg=`<path d="M${NM.map(q=>P(...q).map(v=>v.toFixed(1)).join(' ')).join('L')}Z" fill="#e9dfc9" stroke="#0a1628" stroke-width="5" stroke-linejoin="round"/>`;
  for(const [n,la,lo,hi,sd] of PL){const [x,y]=P(lo,la);const r=hi?17:11;
   svg+=`<circle class="mpin" data-i="${hi}" cx="${x}" cy="${y}" r="${r}" fill="${hi?'#c9a84c':'#0a1628'}" stroke="#fff" stroke-width="5"/>`+
-   `<text class="mpin" data-i="${hi}" x="${hi?x:(x>420||sd=='L'?x-18:x+18)}" y="${y+(hi?52:9)}" text-anchor="${hi?'middle':(x>420||sd=='L'?'end':'start')}" font-family="Inter" font-weight="${hi?900:700}" font-size="${hi?34:26}" fill="#0a1628" stroke="#f5f0e8" stroke-width="7" paint-order="stroke">${n}</text>`;}
+   `<text class="mpin" data-i="${hi}" x="${hi?(sd=='L'?x-28:x):(x>420||sd=='L'?x-18:x+18)}" y="${y+(hi?(sd=='L'?12:52):9)}" text-anchor="${hi?(sd=='L'?'end':'middle'):(x>420||sd=='L'?'end':'start')}" font-family="Inter" font-weight="${hi?900:700}" font-size="${hi?34:26}" fill="#0a1628" stroke="#f5f0e8" stroke-width="7" paint-order="stroke">${n}</text>`;}
  document.getElementById('mapsvg').innerHTML=svg;}
 const MC=document.getElementById('mapcard'),FL=document.getElementById('flash');
 function mapFx(f){
