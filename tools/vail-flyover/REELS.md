@@ -1,6 +1,6 @@
 # EpiVail ski reels: every state, start to now
 
-Updated 2026-12-29. Finished videos and Lofty thumbnails are in `output/`; each reel's folder holds its caption
+Updated 2027-01-01. Finished videos and Lofty thumbnails are in `output/`; each reel's folder holds its caption
 (`caption.md`), notes and scripts. **93 videos, 9 states.**
 
 | State | Reels | Dates |
@@ -116,7 +116,7 @@ New Mexico is the first series built with the quality fixes (run labels, fuller 
 4. Snowy Range (Dec 27)
 5. White Pine (Dec 27)
 
-## 7. Montana Top 5 (Dec 27 – Dec 28)
+## 7. Montana Top 5 (Dec 27 – Dec 28), complete
 1. Big Sky (Dec 27)
 2. Whitefish (Dec 27)
 3. Bridger Bowl (Dec 27)
