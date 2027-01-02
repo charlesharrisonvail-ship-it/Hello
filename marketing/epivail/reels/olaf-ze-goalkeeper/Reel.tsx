@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Audio, Composition, Easing, OffthreadVideo, Sequence, Still, continueRender, delayRender, interpolate, random, registerRoot, spring, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Audio, Composition, Easing, OffthreadVideo, Sequence, Still, continueRender, delayRender, Img, interpolate, random, registerRoot, spring, staticFile, useCurrentFrame} from 'remotion';
 
 const h = delayRender('fonts');
 Promise.all([['Bebas', 'bebas'], ['Corm', 'corm'], ['DM', 'dm']].map(([n, f]) => new FontFace(n, `url(${staticFile(f + '.woff2')})`)).map((x) => x.load().then((y) => (document as any).fonts.add(y)))).then(() => continueRender(h));
@@ -61,10 +61,10 @@ const Reel: React.FC = () => { const f = useCurrentFrame(); const t = f / FPS; c
       {CUES.map((q) => <Sequence key={q[0]} from={F(q[0])} durationInFrames={F(q[1]) - F(q[0])}><div style={{position: 'absolute', top: 1370, width: 1080, textAlign: 'center'}}><Caption cue={q} /></div></Sequence>)}<Board /></Sequence>
     <Sequence from={F(END)}><End /></Sequence>
     <Sequence from={F(END) - 8} durationInFrames={16}><Wipe /></Sequence>{f < F(END) && <Mark />}
-    <Audio src={staticFile('sfx/drums.wav')} volume={(x) => interpolate(x, [0, F(9.3), F(9.7), F(21), F(21.2), TOTAL - 20, TOTAL], [0.22, 0.22, 0, 0, 0.32, 0.32, 0], cl)} />
-    <Audio src={staticFile('sfx/murmur.wav')} loop volume={(x) => interpolate(x, [0, F(9.5), F(10), F(15), F(16.6), F(16.7)], [0.16, 0.16, 0.05, 0.05, 0.12, 0], cl)} />
-    {SFX.map(([a, s, v], i) => <Sequence key={i} from={F(a)} durationInFrames={110}><Audio src={staticFile(`sfx/${s}.wav`)} volume={v} /></Sequence>)}
+    <Audio src={staticFile('sfx/drums.wav')} volume={(x) => interpolate(x, [0, F(9.3), F(9.7), F(21), F(21.2), TOTAL - 20, TOTAL], [0.42, 0.42, 0, 0, 0.7, 0.7, 0], cl)} />
+    <Audio src={staticFile('sfx/murmur.wav')} loop volume={(x) => interpolate(x, [0, F(9.5), F(10), F(15), F(16.6), F(16.7)], [0.34, 0.34, 0.1, 0.1, 0.26, 0], cl)} />
+    {SFX.map(([a, s, v], i) => <Sequence key={i} from={F(a)} durationInFrames={110}><Audio src={staticFile(`sfx/${s}.wav`)} volume={v * 2.1} /></Sequence>)}
   </AbsoluteFill>; };
-const Cover: React.FC<{sq?: boolean}> = ({sq}) => <AbsoluteFill style={{background: c.navy}}><AbsoluteFill style={{height: 1920, top: sq ? -420 : 0}}><OffthreadVideo src={staticFile('olaf.mp4')} startFrom={F(2.5)} muted /></AbsoluteFill><AbsoluteFill style={{background: 'linear-gradient(180deg,rgba(10,22,40,.3),rgba(10,22,40,0) 30%,rgba(10,22,40,0) 55%,rgba(10,22,40,.7))'}} />
+const Cover: React.FC<{sq?: boolean}> = ({sq}) => <AbsoluteFill style={{background: c.navy}}><AbsoluteFill style={{height: 1920, top: sq ? -330 : 0}}><Img src={staticFile('cover.jpg')} style={{width: 1080, height: 1920}} /></AbsoluteFill><AbsoluteFill style={{background: 'linear-gradient(180deg,rgba(10,22,40,.3),rgba(10,22,40,0) 30%,rgba(10,22,40,0) 55%,rgba(10,22,40,.7))'}} />
   <div style={{position: 'absolute', top: sq ? 700 : 1260, width: 1080, textAlign: 'center'}}><div style={{display: 'inline-block', transform: 'rotate(-4deg)', background: c.bright, color: c.navy, fontFamily: 'Bebas', fontSize: 196, lineHeight: 0.9, padding: '26px 44px 8px', boxShadow: `14px 14px 0 ${c.navy}`}}>ZE GOALKEEPER</div><br /><div style={{display: 'inline-block', background: c.navy, color: c.cream, fontFamily: 'Corm', fontStyle: 'italic', fontSize: 72, padding: '8px 36px 18px', marginTop: 22}}>No ham hits ze floor.</div></div>{!sq && <Mark />}</AbsoluteFill>;
 registerRoot(() => <><Composition id="Reel" component={Reel} durationInFrames={TOTAL} fps={FPS} width={1080} height={1920} /><Still id="Cover" component={Cover} width={1080} height={1920} /><Still id="Square" component={() => <Cover sq />} width={1080} height={1080} /></>);
