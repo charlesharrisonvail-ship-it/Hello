@@ -1,7 +1,7 @@
 # EpiVail ski reels: every state, start to now
 
 Updated 2027-01-01. Finished videos and Lofty thumbnails are in `output/`; each reel's folder holds its caption
-(`caption.md`), notes and scripts. **96 videos, 10 states.**
+(`caption.md`), notes and scripts. **101 videos, 11 states.**
 
 | State | Reels | Dates |
 |---|---|---|
@@ -15,6 +15,7 @@ Updated 2027-01-01. Finished videos and Lofty thumbnails are in `output/`; each 
 | Idaho | Top 5 | Dec 28 |
 | Washington | Top 5 | Dec 29 |
 | Arizona | Top 3 | Jan 1 |
+| Oregon | Top 5 | Jan 2 |
 
 ## 1. Colorado
 
@@ -145,8 +146,17 @@ New Mexico is the first series built with the quality fixes (run labels, fuller 
 
 Elk Ridge (Williams) left out: one lift, shown as abandoned in OpenSkiMap.
 
+## 11. Oregon Top 5 (Jan 2), complete
+1. Mt. Bachelor (Jan 2)
+2. Mt. Hood Meadows (Jan 2)
+3. Timberline (Jan 2)
+4. Mt. Hood Skibowl (Jan 2)
+5. Mount Ashland (Jan 2)
+
+Close #6: Willamette Pass.
+
 ## Route check
-Since Dec 26, every ski leg must pass `downhill_check.py`. The California, Nevada, New Mexico, Wyoming, Montana, Idaho, Washington and Arizona reels have all been
+Since Dec 26, every ski leg must pass `downhill_check.py`. The California, Nevada, New Mexico, Wyoming, Montana, Idaho, Washington, Arizona and Oregon reels have all been
 checked; only Taos had a problem, and it is fixed. The Colorado and Utah reels were built in earlier sessions, and
 their route data is no longer on this machine, so they have not been checked yet. Checking them means rebuilding
 each route from its saved script first.
